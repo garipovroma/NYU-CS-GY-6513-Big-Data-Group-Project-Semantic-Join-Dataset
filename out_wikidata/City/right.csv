@@ -1,0 +1,6563 @@
+id,title
+0,Berne
+1,Berna
+2,city of Bern
+3,Augusta
+4,Lunden
+5,LDN
+6,Londinium
+7,Kathmandu Valley
+8,Yen
+9,Katmandu
+10,Yambu
+11,Cadmendu
+12,Catmandir
+13,Catmeduour
+14,City of Temples
+15,Kadmendu
+16,Kasthamandap
+17,Káthmándú
+18,Kathmandu Metropolitan City
+19,Katmandir
+20,Katmandou
+21,Khatmandu
+22,The Garden City
+23,City of Promise
+24,The Planned City
+25,"Canberra, Australia"
+26,"Palermo, Italy"
+27,Sienna
+28,Urbinus
+29,Videm
+30,City of the Kings
+31,Kitu
+32,"Quito, Ecuador"
+33,La Plata
+34,Chuquisaca
+35,Charcas
+36,The Illustrious and Heroic Sucre
+37,Assumption
+38,Asu
+39,Asuncion
+40,Kreisfreie Stadt Würzburg
+41,Wörtzburch
+42,Wuerzburg
+43,Parbo
+44,Ulm alb-Donau
+45,Bouchara
+46,Bokhara
+47,Bokhàra
+48,Boukhara
+49,Buxoro
+50,Avignoun
+51,Avinhon
+52,Dampierre-les-Dunes
+53,Saint-Pierre-lès-Calais (réunie à Calais)
+54,ANT
+55,Attalia
+56,Adalia
+57,AYT
+58,Erhuu
+59,Erhüü
+60,Yala
+61,Patana
+62,Ciudad de Panama
+63,Ciudad de Panamá
+64,Zara
+65,City of Zadar
+66,Aquila
+67,Aquila degli Abruzzi
+68,Rabbat
+69,City of New York
+70,Empire City
+71,Center of the Universe
+72,"New York, NY"
+73,NY City
+74,New York (city)
+75,"New York, N.Y."
+76,"New York City, New York"
+77,Capital of the World
+78,city of New York
+79,"N. Y., N. Y."
+80,New York (NY)
+81,New York City (NYC)
+82,"New York City, New York, United States"
+83,"New York City, NY"
+84,Nuk
+85,Van Diemen's Land
+86,"Darwin, Australia"
+87,"Darwin, Northern Territory"
+88,"Darwin, Northern Territory, Australia"
+89,Garramilla
+90,Municipality of Tianjin
+91,Tianjin Municipality
+92,Tien-tsin
+93,Tientsin
+94,LHR
+95,Rajcote
+96,"Rajcote, India"
+97,"Rajkot, India"
+98,"Glasgow, Scotland"
+99,"Glasgow, UK"
+100,"Arusha, Tanzania"
+101,Nawab of Farrukhabad
+102,Farukhabad
+103,Nawab of Farkhabad
+104,Navi surat
+105,Sūrat
+106,Western Presidency
+107,"Barquisimeto, Venezuela"
+108,Bqto
+109,Colon
+110,La Villa del Undoso
+111,"Adelaide, South Australia"
+112,"Adelaide, Australia"
+113,"Adelaide, S. Aust."
+114,"Adelaide, SA"
+115,"Makhachkala, Dagestan"
+116,"Makhachkala, Russia"
+117,Altena/Westfalen
+118,Tolbiac
+119,City of Oaks
+120,"Durban, eThekwini"
+121,"Durban, KwaZulu-Natal"
+122,"Durban, South Africa"
+123,Moon city
+124,Lome
+125,"Lome, Togo"
+126,"Lomé, Togo"
+127,Ajashe
+128,Hogbonu
+129,Philadelphia
+130,Aman
+131,"Amman, Jordan"
+132,Mint of Philadelphia
+133,ʿAmmān
+134,Yaounde
+135,Ongola
+136,"Yaounde, Cameroon"
+137,"Yaoundé, Cameroon"
+138,Al Iskandariya
+139,"Alexandria, Egypt"
+140,Iskandariyya
+141,Mediterranean's Bride
+142,Pearl of the Mediterranean
+143,The Six
+144,Hogtown
+145,City of Toronto
+146,T-O
+147,The 416
+148,"Toronto, Canada"
+149,"Toronto, ON"
+150,"Toronto, Ontario"
+151,Krasnogvardeysk
+152,Lindemannstadt
+153,White House
+154,Anfa
+155,Dar el-Beida
+156,ad-Dār al-Bayḍāʾ
+157,Bedawa
+158,الدار البيضاء
+159,Chisinau
+160,Chisnau
+161,Keshenev
+162,Keshinov
+163,Khisinau
+164,Kischiniov
+165,Kiscinev
+166,Kishinef
+167,Kishinëv
+168,Kişinev
+169,Kišinìv
+170,Kiszyniów
+171,Kyshyniv
+172,Lîdje
+173,Franckf. an der Oder
+174,Franckforth
+175,Frankfurt a. d. Oder
+176,Frankfurt on the Oder
+177,"Frankfurt, Brandenburg"
+178,Santa Isabel
+179,Port Clarence
+180,"Libreville, Gabon"
+181,Combarbala
+182,Usumbura
+183,Buja
+184,Concon
+185,al-Manāmah
+186,"New York City, United States"
+187,"New York City, United States of America"
+188,"New York City, USA"
+189,"New York, New York, USA"
+190,"NY, NY"
+191,the five boroughs
+192,Chach
+193,Shosh
+194,Binkath
+195,Choch
+196,Shash
+197,Tashkand
+198,Toshkent
+199,Beit Lahm
+200,Mint of Petra
+201,"Petra, Jordan"
+202,Aksum
+203,Mint of Axum
+204,Axum town
+205,ኣኽሱም?
+206,Kabol
+207,Cabul
+208,Cabool
+209,Caubul
+210,Kaboul
+211,Lasa
+212,Barantola
+213,Lhasa City
+214,Lhása
+215,Lhasa Prefecture
+216,Lhasa Prefecture-Level City
+217,"Lhasa, Tibet"
+218,Lhassa
+219,Lla-Ssa
+220,Raishov
+221,Raysha
+222,Rayshe
+223,Reisha
+224,Řesov
+225,Řešov
+226,Riashiv
+227,Rzeszow
+228,Žesova
+229,Žešova
+230,Zheshov
+231,Zheshuv
+232,Zhezhov
+233,"Dubai, United Arab Emirates"
+234,Trinovantum
+235,Big Smoke
+236,"London, England"
+237,Lond.
+238,Londinio
+239,"London, United Kingdom"
+240,Kaerlud
+241,Karelundein
+242,Llan Dian
+243,Llyn Dain
+244,Loñ
+245,Lon.
+246,Loñ.
+247,Londini
+248,Londiniensium
+249,Londinion
+250,London U.K.
+251,London UK
+252,"London, UK"
+253,Loniniensi
+254,Lundenburgh
+255,Lundenburh
+256,Lundenwic
+257,the Big Smoke
+258,Lagos City
+259,"Belgrade, Serbia"
+260,City of Belgrade
+261,City of Banjul
+262,Naarm
+263,Greater Melbourne
+264,"Melbourne, AUS"
+265,"Melbourne, Australia"
+266,"Melbourne, VIC"
+267,"Melbourne, VIC, Australia"
+268,"Melbourne, Victoria"
+269,"Melbourne, Victoria, Australia"
+270,Melbs
+271,Narrm
+272,"Perth, Australia"
+273,"Perth, Western Australia"
+274,Boorloo
+275,"Boorloo, Western Australia"
+276,"Perth, AUS"
+277,"Perth, W.A."
+278,Chóśebuz
+279,Panamá
+280,Capital of Revolution
+281,P’yŏng-yang
+282,Pyeongyang
+283,Puka
+284,Fort Salisbury
+285,"Salisbury, Rhodesia"
+286,"Salisbury, Zimbabwe"
+287,Port-Louis
+288,Polwi
+289,Porlwi
+290,Windhuk
+291,Otjomuise
+292,Windhök
+293,ǀAi-ǁGams
+294,Port Victoria
+295,"Victoria, Seychelles"
+296,Lüttich
+297,Luik
+298,Luuk
+299,Luca
+300,"Lecce, Italy"
+301,"Latina, Lazio"
+302,Taras
+303,Tarentum
+304,Monteleone di Calabria
+305,Sàsser
+306,Tàtari
+307,Messana
+308,"Canberra, Australian Capital Territory"
+309,Warrane
+310,Port Jackson
+311,Eora
+312,"Sydney, New South Wales"
+313,Gadi
+314,Greater Sydney
+315,Emerald City
+316,"Sydney, New South Wales, Australia"
+317,Gadigal
+318,Harbour City
+319,"Sydney, Australia"
+320,"Sydney, N. S. W."
+321,"Sydney, N.S.W."
+322,"Sydney, NSW"
+323,"Sydney, NSW, Australia"
+324,Augusta Treverorum
+325,Triers
+326,Lourenço Marques
+327,Cam Phumo
+328,Loanda
+329,"Loanda, Angola"
+330,"Luanda, Angola"
+331,Saint Paul of Loanda
+332,Saint Paul of Luanda
+333,São Paulo da Assunção de Loanda
+334,Sao Paulo de Loanda
+335,São Paulo de Loanda
+336,"Sao Paulo, Angola"
+337,"São Paulo, Angola"
+338,St Paul of Loanda
+339,St Paul of Luanda
+340,St. Paul of Loanda
+341,St. Paul of Luanda
+342,"Moroni, Comoros"
+343,Mbabané
+344,Junagarh
+345,Djunagarh
+346,Badouda
+347,Banyan City
+348,Capital Of Gujarat
+349,Chandan Vati
+350,Sayaji Nagari
+351,Vadpadrak
+352,Vatpatrak
+353,Alacant
+354,Tichau
+355,"Miranda, Burgos"
+356,Vila Real
+357,Villareal
+358,Saint Paul
+359,St. Paul
+360,Sao Paulo
+361,City of São Paulo
+362,Vilnyus
+363,Vilnia
+364,Viļņa
+365,Vilnė
+366,Viĺnia
+367,Vilno
+368,Gdingen
+369,Gdiniô
+370,Ballaarat
+371,"Ballarat, Victoria"
+372,"Ballarat, Victoria, Australia"
+373,Greater Ballarat
+374,"Palmerston, Northern Territory"
+375,Doolish
+376,"Douglas, Isle of Man"
+377,Central of Albania
+378,Rreshen
+379,Godthåb
+380,Nûk
+381,Naestved
+382,Sonderborg
+383,Sonderburg
+384,Soenderborg
+385,Fredriksodde
+386,Frederiksodde
+387,Koge
+388,Kjoge
+389,Chişinău
+390,Kischinew
+391,Kishinev
+392,Tarabulus
+393,Shapinuwa
+394,Polican
+395,Rrajca
+396,Kuçova
+397,Erseka
+398,Erseke
+399,Ryugyong
+400,Baki
+401,Baky
+402,City of Winds
+403,Thimpu
+404,ཐིམ་ཕུ་
+405,Malé City
+406,Tombouctou
+407,Timbuctoo
+408,Timbuktoo
+409,Tumbutu
+410,Remunj
+411,Turmeric City
+412,Hellimond
+413,Héllimond
+414,Lisàndria
+415,Lisondria
+416,Lisòndria
+417,Lissandria
+418,Lissàndria
+419,Lissändria
+420,Östermyra
+421,Seinajoki
+422,"Coventry, Warwickshire"
+423,"Coventry, England, UK"
+424,"Coventry, England, United Kingdom"
+425,"Coventry, West Midlands"
+426,St. Albans
+427,Uchquduq
+428,Coswig (Saxony)
+429,Coswig/Saxony
+430,Coswig near Dresden
+431,Palma de Mallorca
+432,Malaga
+433,Cancún
+434,Cancoon
+435,"Cancun, Mexico"
+436,"Cancun, Quintana Roo"
+437,Comuna de San Pedro de la Paz
+438,Buesum
+439,"Salem, Tamil Nadu"
+440,Kovai
+441,Cotton City
+442,Koyambuthur
+443,Koyampuththur
+444,Haerlem
+445,"Haarlem, North Holland"
+446,Lalita
+447,Baddan
+448,Lalitpura
+449,Lalita Patan
+450,Lalitpur (Nepal)
+451,Lalitpur Metropolitan City
+452,"Lalitpur, Nepal"
+453,Manigal
+454,Nekbal
+455,Nekbal City
+456,Nepal City
+457,Pātan
+458,Patan Lalitpur
+459,Pātana
+460,Pāṭana
+461,Crotona
+462,Castellamare
+463,Lugano TI
+464,Hansestadt Wismar
+465,Lahr
+466,Trotsk
+467,Khotchino
+468,Giumurdzina
+469,Gümülcine
+470,Bingöl City
+471,Peremyschl
+472,Peremyshl
+473,Peremyshl'
+474,Mint of Constantinople
+475,Constantinopolis
+476,The City of the World's Desire
+477,Czargrad
+478,Tsargorod
+479,Tsarigrad
+480,Tzargrad
+481,Libohova
+482,Isola
+483,Lindau
+484,Alsólendva
+485,Lendva
+486,Medlinge
+487,Muraszombat
+488,SI-080
+489,Sobota
+490,Szombat
+491,Mysuru
+492,Beal Feirste
+493,Béal Feirste
+494,"Belfast, Northern Ireland"
+495,"Cardiff, South Glamorgan"
+496,"Cardiff, UK"
+497,"Cardiff, United Kingdom"
+498,"Cardiff, Wales"
+499,Garden City of the Caribbean
+500,"Georgetown, British Guiana"
+501,Mājro
+502,"Majuro, Marshall Islands"
+503,Hualpen
+504,Lepidum Regium
+505,Regium Lepidi
+506,Regium Lepidum
+507,Forli
+508,"Swansea, Wales"
+509,Snits
+510,"Bristol, England"
+511,"Bristol, Gloucestershire"
+512,"Bristol, UK"
+513,Merida
+514,"Mérida, Venezuela"
+515,Mèrida
+516,Santiago de los Caballeros de Merida
+517,Santiago de los Caballeros de Mérida
+518,Missina
+519,Syracusa
+520,Siracusa
+521,Syracus
+522,Syracusae
+523,"Syracuse, Sicily"
+524,Agrigentum
+525,Tarrasa
+526,Voerde (Niederrhein)
+527,Castelló de la Plana
+528,Castello de la Plana
+529,Castellon de la Plana
+530,Aelia Capitolina
+531,J'lem
+532,Gabs
+533,Gaberones
+534,Motse-Mshate
+535,Narmadapur
+536,Malange
+537,Himara
+538,Aqsu
+539,"Aksu, Kazakhstan"
+540,Ghardaïa
+541,"Ljubljana, Slovenia"
+542,Labacum
+543,Lublana
+544,Trst
+545,Lodz
+546,Bendakaaluru
+547,Silicon Valley of India
+548,Kerak
+549,Charakmoba
+550,Ma'aan
+551,Maʻān
+552,Adelberg
+553,Vendbeszterce
+554,Windisch-Feistritz
+555,Windischfeistritz
+556,Windischgrätz
+557,Windischgraz
+558,Leer/Ostfriesland
+559,Sham Chun
+560,Sant Adria de Besos
+561,Sant Joan Despi
+562,"Badajoz, Spain"
+563,"Abinsk, Russia"
+564,Priština
+565,Prishtinë
+566,Priştina
+567,Lodsch
+568,Lodž
+569,Lodz'
+570,Lodzh
+571,Łodzi
+572,"Bonn, Germany"
+573,"Bonn, West Germany"
+574,Federal City of Bonn
+575,Kattowitz
+576,Reichshof
+577,Risha
+578,J-Town
+579,Resovia
+580,Mokum
+581,"Amsterdam, Netherlands"
+582,A'dam
+583,"Amsterdam, NL"
+584,"Amsterdam, North Holland"
+585,Bialystok
+586,Biełastok
+587,Balstogė
+588,Baltstogė
+589,Bjalistok
+590,Byalistok
+591,Byelastok
+592,Byelostok
+593,Ivangrad
+594,Träskända
+595,Jarvenpaa
+596,crocodile city
+597,Borzhomi
+598,Dubai (city)
+599,Dubai city
+600,"Dubai, Emirate of Dubai"
+601,"Dubai, UAE"
+602,City of Bergamo
+603,Venetia
+604,"Venice, Italy"
+605,Serenissima
+606,Venexia
+607,Sharm El Sheikh
+608,Sharm
+609,Sharm el-Cheikh
+610,Sharm el-Sheik
+611,Sharm esh Sheikh
+612,Asioot
+613,Siout
+614,Chengtu
+615,Chengdu Shi
+616,Baghshūr
+617,Cheng-tu
+618,Cheng-tu Shih
+619,Chengdou
+620,Chingtu-fu
+621,Sin-din-fu
+622,Sindafu
+623,Tchengtou
+624,Tchingtou
+625,Heredia Centro
+626,Heredia District
+627,Turon
+628,Da Nang City
+629,Tourane
+630,Akra
+631,Mint of Damascus
+632,Jasmine city
+633,Sham city
+634,Esslingen
+635,Esslingen/Neckar
+636,Burguriçe
+637,Capital of Montenegro
+638,La Valleta
+639,"Jamestown, Saint Helena"
+640,"Hamilton, Bermuda"
+641,"Plymouth, Montserrat"
+642,Abovian
+643,Waihōpai
+644,Rodriguez
+645,"Las Cruces, NM"
+646,Jullundur
+647,Robaais
+648,Robeke
+649,"Brockville, ON"
+650,"Brockville, Ontario"
+651,The Imperial City
+652,"Sarnia, ON"
+653,"Sarnia, Ontario"
+654,"Thunder Bay, Ontario"
+655,"Thunder Bay, ON"
+656,Funafuti Island
+657,The Corporation of the City of Brantford
+658,"Brantford, ON"
+659,"Brantford, Ontario"
+660,City of Brantford
+661,"Barrie, ON"
+662,"Barrie, Ontario"
+663,"Oxford, England"
+664,Capo d'Istria
+665,Capodistria
+666,Bombay
+667,Esch-Uelzecht
+668,Esch/Alzette
+669,"Nanaimo, BC"
+670,"Nanaimo, British Columbia"
+671,Pusan
+672,Busan Metropolitan City
+673,Fuzan
+674,Pusan Metropolitan City
+675,Nankin
+676,Jiangning
+677,Nan Jing
+678,Kiang-ning
+679,Kiangning
+680,Nan-king
+681,Silein
+682,Sillein
+683,Zilina
+684,Żylina
+685,Drontheim
+686,Kaupangen
+687,Trondhem
+688,Trondhjem
+689,Peking Shi
+690,Haishenwei
+691,Port-May
+692,Vladyvostok
+693,Tiflis
+694,"Tbilisi, Georgia"
+695,Tbilissi
+696,Tpilisi
+697,Tpilissi
+698,Tal Kalakh
+699,Tel Kalakh
+700,Tell Kalakh
+701,City of Liverpool
+702,"Liverpool, England"
+703,"Liverpool, Merseyside"
+704,"Liverpool, UK"
+705,Prishtina
+706,"Cartago, Costa Rica"
+707,Nuevo Cartago
+708,Santiago de Cartago
+709,Puerto Limón
+710,Cuddapah
+711,"Kingston, Norfolk Island"
+712,Paso Santa María
+713,Langenöls
+714,Mittel Langenöls
+715,Horoll
+716,Dharanagara
+717,"Apollo Beach, FL"
+718,"Apollo Beach, Florida"
+719,Apologu emporion
+720,Ἀπολόγου ἐμπόριον
+721,"Swift Current, Saskatchewan"
+722,"Swift Current, SK"
+723,"Celina, Texas"
+724,"Celina, TX"
+725,"Dover, DE"
+726,"Dover, Delaware"
+727,Tel Aviv-Yafo
+728,TLV
+729,Tel aviv
+730,Tel Aviv City
+731,Tel Aviv Jaffa
+732,Tel Aviv-Jaffa
+733,Tel Aviv-Jafo
+734,Tel Aviv-Yaffo
+735,"Tel Aviv, Israel"
+736,Tel-aviv
+737,Tel-Aviv
+738,Tel-Aviv Jaffa
+739,Asmera
+740,N'Djaména
+741,NDjamena
+742,Niamey Urban Community
+743,Capital of Mauritania
+744,Nawakshut
+745,Nawākshūṭ
+746,Nouakchot
+747,"Nouakchott, Mauritania"
+748,Noukchott
+749,Nuwākshūṭ
+750,Peremyšl
+751,Praemislia
+752,Premishla
+753,Premisle
+754,Premissel
+755,Premslau
+756,Prezhemisel
+757,Przemysl
+758,Pshemishel
+759,Pshemishl
+760,Pshemysl
+761,Narda
+762,Mīstīr
+763,"Burlington, ON"
+764,"Burlington, Ontario"
+765,"Belleville, ON"
+766,"Belleville, Ontario"
+767,Roffa
+768,Rotjeknor
+769,R'dam
+770,Hafn
+771,Kobenhavn
+772,Köbenhavn
+773,Kbh.
+774,Sthlm
+775,STHLM
+776,Hesa
+777,Helsingia
+778,Helsingin kaupunki
+779,Stadi
+780,Hanyang
+781,Gyeongseong
+782,Keijō
+783,Wiryeseong
+784,Hanseong
+785,Keijou
+786,Namgyeong
+787,Seoul Special City
+788,Sŏul T'ŭkpyŏlsi
+789,Upsala
+790,"Rotorua, Bay of Plenty"
+791,"Rotorua, New Zealand"
+792,Toluca
+793,"Ely, Cambridgeshire"
+794,Zimbabye
+795,Girkonjárga
+796,Girkonjarga
+797,Kirkkoniemi
+798,Bosna-Serai
+799,City of Sarajevo
+800,Hedona
+801,Hetauda Submetropolitan City
+802,Hetauda Upmahanagarpalika
+803,Hitounda
+804,Tel-Aviv Yafo
+805,San Remo
+806,Pirano
+807,City of Mexico
+808,"Mexico City, Mexico"
+809,Mexico D.F.
+810,Capital of Malta
+811,Citta Umilissima
+812,Città Umilissima
+813,Il-Belt Valletta
+814,Sanz
+815,Sants
+816,Nay Sants
+817,Naya Sandets
+818,Neisantz
+819,Neu-Sandez
+820,Novi Sach
+821,Novi Sansh
+822,Nový Sacz
+823,Nový Sadec
+824,Nowy Sacz
+825,Nowy Soncz
+826,Sandec
+827,Sandets
+828,Sandz
+829,Tsants
+830,Tzanz
+831,Újszandec
+832,New Sandec
+833,Ust-Abakanskoe
+834,BJ
+835,Chi
+836,Khanbalik
+837,Khanbaliq
+838,Ji
+839,Pekin
+840,Shun-t'ien
+841,Beiping
+842,Jicheng
+843,Shuntian
+844,Beijing Shi
+845,Pei-p'ing
+846,Peip'ing
+847,Peiping
+848,KuGompo City
+849,Gangra
+850,Mint of Gangra
+851,Kassa
+852,Batoum
+853,Solna
+854,Zsolna
+855,Chungtu
+856,Shuntian Fu
+857,Bākgīng
+858,Beeijing
+859,Chung-tu
+860,Pak-kiann
+861,Pe-king
+862,Pei-ching
+863,Pei-ping
+864,Poh-cin
+865,Shun-tien
+866,Shuntianfu
+867,Yan-ching
+868,Yanking
+869,Chi-ch'eng
+870,Chi-ch’êng
+871,Chi-cheng
+872,Bei Jing Shi
+873,"Johannesburg, South Africa"
+874,eGoli
+875,Jo'burg
+876,joburg
+877,"Johannesburg, Gauteng"
+878,"Johannesburg, Gauteng, South Africa"
+879,ZAJNB
+880,Al Qamishli
+881,Kamishli
+882,Qamishlo
+883,Qamişlo
+884,"Drama, Greece"
+885,Verny
+886,Vernyy
+887,Almati
+888,Fort Vernoe
+889,Fort Verny
+890,Vernoe
+891,Almáti
+892,City of Almaty
+893,Fort Vernyi
+894,Fort Zailiyskoe
+895,V́ernîy
+896,Vernoye
+897,Vyernoe
+898,Vyernoye
+899,Vyernyi
+900,Zailiyskoe
+901,Roeskilde
+902,Zahle
+903,Elsinore
+904,Helsingor
+905,Helsingör
+906,Esseg
+907,MD
+908,Innsbruck Stadt
+909,Landeshauptstadt Innsbruck
+910,Kopenhagen
+911,CPH
+912,KBH
+913,"Copenhagen, Denmark"
+914,Taipak
+915,Tâi-pak
+916,Thòi-pet
+917,Thoipet
+918,Khartum
+919,Isnā
+920,Esné
+921,"Ararat, Victoria"
+922,"Ararat, Victoria, Australia"
+923,Bolimow
+924,Bolimuw
+925,Çankırı City
+926,Kengiri
+927,"Edessa, Greece"
+928,Edessa (Greece)
+929,Vodena
+930,Vodina
+931,Flardingue
+932,Juan Bautista de Ambato
+933,San Juan Bautista de Ambato
+934,San Juan de Ambato
+935,"Barcelona, Spain"
+936,B'na
+937,Barcelona City
+938,"Barcelona, Catalonia"
+939,City of Barcelona
+940,Nagpore
+941,Nagpoor
+942,Abū Dhabi
+943,Abudhabi
+944,Dort
+945,Dordt
+946,Sweet Lake City
+947,Imperial City of Offenburg
+948,Puducherry
+949,Banforo
+950,Arnswalde
+951,Soldin
+952,San Domingo
+953,Santo Domingo de Guzman
+954,"Santo Domingo, Dominican Republic"
+955,Al Bāḩah
+956,Al-Baha
+957,Tatta
+958,Thattha
+959,Tata
+960,Darma
+961,al-‘Ula
+962,al-‘Ulā
+963,Al-`Ula
+964,Guatemala (Guatemala)
+965,New Guatemala of Assumption
+966,Nueva Guatemala de la Asunción
+967,Habana
+968,"Havana, Cuba"
+969,La Habana
+970,Carracas
+971,CCS
+972,Santiago de León de Caracas
+973,Poona
+974,Oxford of the East
+975,Poonah
+976,"Pune, India"
+977,Queen of the Deccan
+978,City of Guatemala
+979,Guate
+980,Mint of Aelia Capitolina
+981,Stavropol
+982,Togliatti
+983,Stavropol-on-Volga
+984,Tol'yatti
+985,Stavropol-na-Volge
+986,Bangalore
+987,Yozgat City
+988,ME-13
+989,Плав
+990,Ausiait
+991,Egedesminde
+992,Axalcʻixe
+993,Lomsia
+994,Aigion
+995,Vostitsa
+996,Vostizza
+997,"Brisbane, Queensland"
+998,"Brisbane, QLD"
+999,Magandjin
+1000,Maganjin
+1001,Meaanjin
+1002,La Santísima Trinidad
+1003,La Santisima Trinidad
+1004,"Lismore, New South Wales"
+1005,"Lismore, New South Wales, Australia"
+1006,City of Tarija
+1007,Saint Bernard of Tarija
+1008,Saint Bernardo of the Border
+1009,Town of Saint Bernard on the Border of Tarija
+1010,Town of Saint Bernard on the Border of Tarixa
+1011,town of tarija
+1012,"Kochi, India"
+1013,Kukes
+1014,Potosi
+1015,Villa Imperial de Potosi
+1016,Villa Imperial de Potosí
+1017,Al Kuwait
+1018,al-Kuwait
+1019,Kasansay
+1020,Lisko
+1021,"lae, PNG"
+1022,Preußen-Reede
+1023,"Queenstown, New Zealand"
+1024,Tāhuna
+1025,Qabridahare
+1026,al-Bīr al-Ḥulw
+1027,El Bir Lehlou
+1028,"Ho, Ghana"
+1029,Angostura
+1030,Nabatiye etازدد
+1031,Jounie
+1032,Tyrnau
+1033,Nagyszombat
+1034,Lule
+1035,Luulaja
+1036,City of Kisii
+1037,Kisumu City
+1038,Port Florence
+1039,Bamiyan
+1040,varmayana
+1041,Bandirma
+1042,Panormos
+1043,Reykjavik
+1044,Reykjavikurborg
+1045,Reykjavíkurborg
+1046,1942–1945 Schemmensee
+1047,Skepe
+1048,"Dagana, Senegal"
+1049,Gilit
+1050,Gilt
+1051,Geelt
+1052,Gileet
+1053,Baisun
+1054,טעלענעשטי
+1055,Lanzarote Arrecife
+1056,Kuba
+1057,Quba
+1058,Qurghonteppa
+1059,Cap Haïtien
+1060,St John's
+1061,St. John's City
+1062,"Saint John's, Antigua and Barbuda"
+1063,City of Calgary
+1064,"Calgary, AB"
+1065,"Calgary, Alberta"
+1066,"Calgary, Canada"
+1067,Thừa Thiên Huế Province
+1068,Frobisher Bay
+1069,"Iqaluit, NU"
+1070,"Iqaluit, Nunavut"
+1071,"Whitehorse, YT"
+1072,"Whitehorse, Yukon"
+1073,"Yellowknife, Northwest Territories"
+1074,"Yellowknife, NWT"
+1075,"Edmonton, Alberta"
+1076,City of Edmonton
+1077,"Edmonton, AB"
+1078,"Regina, Saskatchewan"
+1079,"Regina, SK"
+1080,"Charlottetown, Prince Edward Island"
+1081,"Charlottetown, PEI"
+1082,KL
+1083,Federal Territory of Kuala Lumpur
+1084,K.L.
+1085,Taihoku
+1086,City of Taipei
+1087,Tai Pei
+1088,Taibei
+1089,Taipei City
+1090,Tanshoui
+1091,The City of Azaleas
+1092,Kelme
+1093,Koutsikari
+1094,Land of three Ls
+1095,Nicolai
+1096,Nikolai
+1097,Mikulov
+1098,Mikołůw
+1099,"Ripon, North Yorkshire"
+1100,Vitoraz
+1101,"Flin Flon, Manitoba"
+1102,"Flin Flon, MB"
+1103,"Flin Flon, Saskatchewan"
+1104,"Flin Flon, SK"
+1105,Culiacan de Rosales
+1106,Culiacán de Rosales
+1107,Culiacan Rosales
+1108,Culiacán Rosales
+1109,Bartın City
+1110,Burdur City
+1111,Bayburt City
+1112,"Oshawa, ON"
+1113,"Oshawa, Ontario"
+1114,Thua Thien - Hue Province
+1115,Thừa Thiên - Huế Province
+1116,Thua Thien Hue Province
+1117,Granite City
+1118,The Silver City
+1119,"Aberdeen, Scotland"
+1120,Aiberdeen
+1121,Aiberdein
+1122,Obar Dheathain
+1123,Drama (city)
+1124,"New Plymouth, New Zealand"
+1125,Bareli
+1126,Bareily
+1127,Bareli Sharif
+1128,Ukmerge
+1129,Ukmergė (Lithuania)
+1130,Vilkmerge
+1131,Vilkmergė
+1132,Wiłkomierz
+1133,Wilkomir
+1134,Вількамір
+1135,Укмерге
+1136,Lahtis
+1137,Akreyri
+1138,Akureyrarkaupstaður
+1139,Bechar
+1140,Colomb-Bechar
+1141,Colomb-Béchar
+1142,Meseritz
+1143,"Waterloo, ON"
+1144,"Waterloo, Ontario"
+1145,Kibuga mu Uganda
+1146,Mu kyondo
+1147,Ntebe
+1148,Rose City
+1149,Knowledge City
+1150,Palmy
+1151,Palmy North
+1152,Student City
+1153,Te Papaioea
+1154,Condjeveram
+1155,Conjeevaram
+1156,Conjeveram
+1157,Kancheepuram
+1158,Kempen
+1159,Xırdalan
+1160,Khirdalan
+1161,Ostrzeszow
+1162,Cnel. Marcelino Maridueña
+1163,Crnel. Marcelino Maridueña
+1164,Marcelino Maridueña
+1165,"Busselton, W.A."
+1166,"Busselton, Western Australia"
+1167,"Busselton, Western Australia, Australia"
+1168,Permet
+1169,El Puyo
+1170,Nuestra Señora del Rosario de Pompeya de Puyo
+1171,"Puyo, Pastaza"
+1172,Ziegenhals
+1173,Ouesso
+1174,Ocotlan
+1175,"Saint Ann's Bay, Jamaica"
+1176,St Ann's Bay
+1177,Leiah
+1178,Santa Cruz de Mar Pequeña
+1179,Dusmareeb
+1180,Ngiva
+1181,Ondijiva
+1182,Chumphon Town Municipality
+1183,Vila Pery
+1184,Argyroupoli
+1185,Gümüşhane City
+1186,Caliphate City of Medina Azaharaa
+1187,Delimitación de Madinat al-Zahra
+1188,Medina Azahara
+1189,Plevlje
+1190,"Santa Clara, Cuba"
+1191,Culiacan
+1192,"Bangkok, Thailand"
+1193,Krung Thep
+1194,Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit
+1195,Sia-Yut'hia
+1196,Wollin
+1197,San Antonio de Machala
+1198,"Jaffna, Sri Lanka"
+1199,Yalpanam
+1200,Yalpanapattinam
+1201,St David's
+1202,St. Davids
+1203,Mynyw
+1204,Menevia
+1205,St. David's
+1206,Tyddewi
+1207,Yenagoa
+1208,Xazorasp
+1209,Ratnapuri
+1210,Vore
+1211,"Auckland, New Zealand"
+1212,Alajuela District
+1213,"Lund, Scania"
+1214,Arica (1540–1929)
+1215,Arica (Peru)
+1216,"Arica, Peru"
+1217,Peruvian Arica
+1218,Xamar
+1219,Maqadīshū
+1220,"Mogadishu, Somalia"
+1221,The Seat of the Shah
+1222,La Haye
+1223,Den Haag
+1224,Guaimaro
+1225,1942–1945 Schloß Goßlershausen
+1226,Jablonowo
+1227,Jablonowo in Pommern
+1228,Prausnitz
+1229,Ucar
+1230,Telenesht
+1231,Telenesht'-Tyrg
+1232,Teleneshty
+1233,Teleneşti
+1234,Telenesti Sat
+1235,Teleneşti Târg
+1236,Teleneszty
+1237,טעלענעשט
+1238,Il-Mosta
+1239,B'Kara
+1240,BKara
+1241,Lublino
+1242,Lyublin
+1243,Nay Pyi Taw
+1244,Naypyitaw
+1245,Fruits-Sucrés
+1246,Gaie-Vallée
+1247,Peu-de-Fonds
+1248,Åbo
+1249,Colonia Piamontesa
+1250,Andrichau
+1251,Andrichov
+1252,Andrikhov
+1253,Andrychow
+1254,Yandrichov
+1255,Yendrikhev
+1256,Yendrikhov
+1257,Xinabahul
+1258,Johannisburg
+1259,Jańsbork
+1260,Gurban Almatu
+1261,Gurban-almatu
+1262,Bayda
+1263,Corke
+1264,Corcaigh
+1265,Cork City
+1266,Cork Liberties
+1267,Corke Lib.
+1268,Corke Liberties
+1269,Corke Libts.
+1270,Beltsy
+1271,Bălţi
+1272,Bălţi (Moldova)
+1273,Baltsy
+1274,Bel'tsi
+1275,Bel'tsy
+1276,Belts'
+1277,Beltzy
+1278,Belzy
+1279,Bielce
+1280,Bieltsi
+1281,Byelcy
+1282,בלץ (מולדובה)
+1283,Jarachewo
+1284,"Jaraczewo, Jarocin County"
+1285,Gitarama
+1286,"Arroyito, Cordoba"
+1287,"Arroyito, Córdoba"
+1288,City of Prince Albert
+1289,"Prince Albert, Saskatchewan"
+1290,"Prince Albert, SK"
+1291,Sedhiou
+1292,Sodo
+1293,Soddo
+1294,Wolayita Sodo
+1295,Wolayta Sodo
+1296,Cerro Pasco
+1297,Blue City
+1298,Chaouen
+1299,Shafshawan
+1300,Krappitz
+1301,Mlava
+1302,Mlawa
+1303,Mielau
+1304,Mlave
+1305,Makow Mazowiecki
+1306,Tebessa
+1307,Riesenburg
+1308,Greiffenberg
+1309,Greiffenberg in Schlesien
+1310,Gryfów
+1311,Gryphimontium
+1312,Nea Kokkinia
+1313,"Luba, Equatorial Guinea"
+1314,Gier
+1315,Ger
+1316,Gur
+1317,Gora Kalwaria
+1318,Góra Kalwarja
+1319,Gura-Kal'varya
+1320,Brest
+1321,Katharinenfeld
+1322,Brzozow
+1323,Cieszanow
+1324,Iwonicz-Zdroj
+1325,Hissar
+1326,Gissar
+1327,Hissor
+1328,"Ensenada, Baja California"
+1329,"Touba, Senegal"
+1330,Chitre
+1331,Rosenberg in Westpreußen
+1332,Rößel
+1333,Chhoti Sadadi
+1334,Chhoti Sadari
+1335,Chhotisadadi
+1336,Chhotisadari
+1337,Chhotisadri
+1338,Choti Sadadi
+1339,Choti Sadari
+1340,Choti Sadri
+1341,Chotisadadi
+1342,Chotisadari
+1343,Chotisadri
+1344,Pshedech
+1345,Neustadt
+1346,Kujawisch Brest
+1347,Brwinow
+1348,City of Lloydminster
+1349,Skogar
+1350,Dabayork
+1351,"Socopó, Venezuela"
+1352,Adana City
+1353,An-Nasiriyah
+1354,Naserya
+1355,Nuku'alofa
+1356,Abo
+1357,Aboa
+1358,Mint of Adana
+1359,Bodö
+1360,Bodo
+1361,Bådåddjo
+1362,Citta Hompesch
+1363,Città Hompesch
+1364,Haz-Zabbar
+1365,Ħaż-Żabbar
+1366,Zabbar
+1367,Panjim
+1368,Nova Goa
+1369,Pangim
+1370,Ponnje
+1371,Johannesburg/Soweto
+1372,"Soweto, Gauteng"
+1373,"Soweto, Johannesburg"
+1374,"Soweto, South Africa"
+1375,Çeşme Municipality
+1376,Gonder
+1377,Diogo Soares
+1378,Diego Suarez
+1379,Antseranana
+1380,Diego-Suarez
+1381,Diégo-Suarez
+1382,Nellai
+1383,Tinnevelli
+1384,Tinnevelly
+1385,Shechem
+1386,Mint of Neapolis
+1387,Nabulus
+1388,Iznik
+1389,Ismaïlia
+1390,Assouan
+1391,Syene
+1392,ʾAswān
+1393,City of Nassau
+1394,Sana
+1395,Ṣanʿāʾ
+1396,Sana'a
+1397,San'a'
+1398,Ṣanʻāʼ
+1399,Calicut
+1400,Neustadt in Oberschlesien
+1401,A.A Town
+1402,እስታሃዶይመ
+1403,An Caisleán Nua
+1404,"Newcastle West, Ireland"
+1405,"Newcastle, County Limerick"
+1406,Skoczow
+1407,Godetz
+1408,Sierakow
+1409,Phìn-tûng
+1410,Pîn-tong
+1411,A-kâu
+1412,Basoda
+1413,Ganjbasoda
+1414,Ban Hwei Sai
+1415,Houayxay
+1416,Houei Sai
+1417,Ban Houayxai
+1418,Ban Houei Sai
+1419,Ban Huei Sai
+1420,Ban Hueu Sai
+1421,Fort Carnot
+1422,Hovei Sai
+1423,Hūaisāi
+1424,Huoei Sai
+1425,Muang Ban Houayxay
+1426,Van Houei Sai
+1427,Friedeberg
+1428,Rosenberg
+1429,Bad Ziegenhals
+1430,San Pedro de Macoris
+1431,Macoris del Mar
+1432,Macorís del Mar
+1433,Sultana del Este
+1434,San Francisco de Macoris
+1435,"San Francisco de Macorís, Dominican Republic"
+1436,Nyslott
+1437,Lomzha
+1438,Lomzhe
+1439,Râbnița
+1440,Rîbnița
+1441,Rangoon City
+1442,Yangon City
+1443,Yangon Region
+1444,Najin Sŏnbong-si
+1445,Rajin-Sŏnbong
+1446,Namibe
+1447,Mugla
+1448,Mogador
+1449,al-Sawira
+1450,aṣ-Ṣawīra
+1451,Magador
+1452,Saouira
+1453,"Gladstone, QLD"
+1454,"Gladstone, Queensland"
+1455,Torquay
+1456,Formby
+1457,"Devonport, Tasmania"
+1458,"Devonport, Tasmania, Australia"
+1459,"Formby, Tasmania"
+1460,"Torquay, Tasmania"
+1461,"Mildura, Victoria"
+1462,"Mildura, Victoria, Australia"
+1463,"Warrnambool, Victoria"
+1464,"Warrnambool, Victoria, Australia"
+1465,Greater Whyalla
+1466,"Whyalla, South Australia"
+1467,"Whyalla, South Australia, Australia"
+1468,"Dubbo, New South Wales"
+1469,"Dubbo, New South Wales, Australia"
+1470,Artyomovsk
+1471,Artemovsk
+1472,Artemovskiy
+1473,Artyomivsk
+1474,Cumucurapo
+1475,Port-of-Spain
+1476,Puerto España
+1477,Lago Agrio
+1478,New Loja
+1479,Vík
+1480,Asad Abad
+1481,Tanjore
+1482,"Tanjore, Thanjai"
+1483,Saint George's
+1484,Saint Georges
+1485,"Saint George's, Grenada"
+1486,"Saint Georges, Granada"
+1487,"St Georges, Granada"
+1488,"St. George's, Grenada"
+1489,Tuticorin
+1490,"La Romana, Dominican Republic"
+1491,"La Romana, La Romana"
+1492,Broussa
+1493,Sukhumi
+1494,Dioscurias
+1495,Dioskourias
+1496,Sohumkale
+1497,Souchoum Kale
+1498,Suhum-Kale
+1499,"Fort William, Ontario"
+1500,Freija
+1501,Tribhuvan Nagar
+1502,Tribhuvannagar
+1503,Tribhuwannagar
+1504,"Nyanga, Zimbabwe"
+1505,"Malerkotla, India"
+1506,"Malerkotla, Punjab"
+1507,bhatkal
+1508,Rāmpur
+1509,Ciudad de La Banda
+1510,"La Banda, Santiago del Estero"
+1511,Tānsen
+1512,Tansen Municipality
+1513,Tansen Nagarpalika
+1514,"Tansen, Nepal"
+1515,Tanshing
+1516,Tansing
+1517,Tensing
+1518,Fort-Foureau
+1519,Kousseri
+1520,Arqalyq
+1521,Miaoli
+1522,Miauli
+1523,Myauli
+1524,Arroyo Concepcion
+1525,"Mackay, Queensland"
+1526,"Mackay, Queensland, Australia"
+1527,Hlubčice
+1528,Zielenzig
+1529,Sulecin
+1530,Be'er Sheva
+1531,Beer Sheva
+1532,Beer Sheba
+1533,Bir al-Sabi
+1534,Port Safaga
+1535,Safāgā
+1536,Safājā
+1537,Cardenas
+1538,Almalyk
+1539,Tskhumi
+1540,Banġāzī
+1541,Moulmein
+1542,Maulmain
+1543,Moulmayn
+1544,"Chivilcoy, Andorra"
+1545,Kasala
+1546,Cassala
+1547,Casala
+1548,Casallah
+1549,Kasallah
+1550,كسلا
+1551,كسلا (مدينة)
+1552,كسلا القاش
+1553,Rapperswil SG
+1554,Dubasari
+1555,Dubossary
+1556,Canas
+1557,Aghjacciu
+1558,Aiaccio
+1559,Mazatlan
+1560,Tapachula
+1561,Tapachula de Cordova y Ordonez
+1562,Parchwitz
+1563,Patschkau
+1564,Nakło
+1565,Nakel
+1566,Nakel an der Netze
+1567,Dasharathchanda
+1568,Soubre
+1569,Harta Sheekh
+1570,Hartishek
+1571,Bouafle
+1572,Charikot (former name)
+1573,Garbsen-Havelse
+1574,Mint of Seleuceia Pieria
+1575,Seleuceia Pieria
+1576,Seleucia by the Sea
+1577,Seleucia in Pieria
+1578,Suedia
+1579,"Horsham, Victoria"
+1580,"Horsham, Victoria, Australia"
+1581,Famailla
+1582,Lokichoggio
+1583,Lokichokio
+1584,Miejska Gorka
+1585,Tuliszkow
+1586,Newcastle upon Tyne (parish)
+1587,Magnesia ad Maeandrum
+1588,Mint of Magnesia ad Maeandrum
+1589,"Tamworth, New South Wales"
+1590,"Tamworth, New South Wales, Australia"
+1591,Rajamahendri
+1592,Rajamahnendravaram
+1593,Rajamandri
+1594,"Hyderabad, Pakistan"
+1595,"Hyderabad, Sindh"
+1596,Neroon Kot
+1597,Nerun Kot
+1598,Nerunkot
+1599,Manta (Ecuador)
+1600,"Manta, Ecuador"
+1601,San Pablo de Manta
+1602,Husavik
+1603,Dnestrovsk
+1604,Mazagão
+1605,Al-Breyja
+1606,Al-Jadida
+1607,al-Mahdouma
+1608,El-Jadida
+1609,Mazagan
+1610,Mazighan
+1611,Mazighen
+1612,Maziɣen
+1613,Reetz
+1614,Bernstein
+1615,Pelczyce
+1616,Cordoba
+1617,Kallies
+1618,Freystadt in Westpreußen
+1619,Tütz
+1620,Kogon
+1621,Ayopaya
+1622,Leywhollot
+1623,"Portland, Vic."
+1624,"Portland, Victoria"
+1625,Itahari Upmahanagarpalika
+1626,Ezra'a
+1627,Maiquetia
+1628,Jessore
+1629,Rakiszki
+1630,Rokiskis
+1631,Rokishok
+1632,CapitaThe Economic
+1633,"Pointe-Noire, Congo-Brazzaville"
+1634,Zouerat
+1635,Tskaltubo
+1636,"Murray Bridge, South Australia"
+1637,"Murray Bridge, South Australia, Australia"
+1638,"Woodstock, ON"
+1639,"Woodstock, Ontario"
+1640,"El Oued, Algeria"
+1641,Oued Souf
+1642,Tarhunah
+1643,Tarhoona
+1644,The City of Lotus
+1645,Kelbajar
+1646,Kəlbəcər
+1647,Yucumeña
+1648,Yucumeño
+1649,Bobo Dioulasso
+1650,Commune de Bobo Dioulasso
+1651,Commodore Rivadavia
+1652,"Comodoro Rivadavia, Argentina"
+1653,"Comodoro Rivadavia, Chubut"
+1654,Cape Cormorin
+1655,Kanniyākumāri
+1656,Kanyākumārī
+1657,Musical capital of Colombia
+1658,Peshkopia
+1659,Thule
+1660,Tammerfors
+1661,Tampere (municipality)
+1662,the land of dawn-lit mountains
+1663,Mingzhou
+1664,Ming-chou
+1665,Mingchow
+1666,Nhingpo
+1667,Nimpo
+1668,Ning-po
+1669,Ningpo
+1670,Yin Hsien
+1671,Yin-hsien
+1672,Yinxian
+1673,Darhan
+1674,Darkhan City
+1675,Ghali
+1676,Alebbo
+1677,Bromberg
+1678,Bydgostia
+1679,"Nottingham, Nottinghamshire"
+1680,"Nottingham, East Midlands"
+1681,"Nottingham, England"
+1682,Santa Cruz del Quiche
+1683,Porth Baquerizo Moreno
+1684,Ad Diwaniyah
+1685,Hômer
+1686,Pollnow
+1687,Woldenberg
+1688,Neuwedell
+1689,Nowi Wedell
+1690,Jakobshagen
+1691,Vohimarina
+1692,Iharan̈a
+1693,"Nadiad, Gujarat"
+1694,Pyritz
+1695,Löwenberg
+1696,Löwenberg in Schlesien
+1697,Hayfa
+1698,Hefa
+1699,H̱aifa
+1700,Deir ez Zor
+1701,Behdet
+1702,Idfu
+1703,Idfū
+1704,Kitwe-Nkana
+1705,"Bayonet Point, FL"
+1706,"Bayonet Point, Florida"
+1707,Naklo nad Notecia
+1708,Zanow
+1709,Wirsitz
+1710,Mohrin
+1711,Mohrin in der Neumark
+1712,Hammermühle
+1713,Гал
+1714,Solāpur
+1715,Dar‘ā
+1716,al-ʿArīš
+1717,el-ʻArīsh
+1718,ʻArish
+1719,Güemes
+1720,Dobre Miasto (Poland)
+1721,"Rockford, WA"
+1722,"Rockford, Washington"
+1723,Yapacani
+1724,"Garfield, WA"
+1725,"Garfield, Washington"
+1726,Kipoo
+1727,Kripur
+1728,Kritipur
+1729,Urë Vajgurore
+1730,Gath-Carmel
+1731,Teatro Romano
+1732,Bhairawa
+1733,"Grange Hill, Jamaica"
+1734,"Taree, New South Wales"
+1735,"Taree, New South Wales, Australia"
+1736,Guediawaye
+1737,San Fernando Apure
+1738,Pogozhela
+1739,Raszkow
+1740,Reppen
+1741,Dievenow
+1742,Ansan-si
+1743,"Sheffield, England"
+1744,"Sheffield, South Yorkshire"
+1745,Jorvik
+1746,Eburācum
+1747,Jórvík
+1748,Bärwalde
+1749,Bärwalde in der Neumark
+1750,Zwara
+1751,At Willul
+1752,Zuara
+1753,Gurugram
+1754,Dayr az-Zawr
+1755,Dayr al-Zūr
+1756,Der Ezzor
+1757,Der-ez-Zor
+1758,Bistžica Klodzka
+1759,Habelschwerdt
+1760,Hoabeschwerde
+1761,Kopliku
+1762,Srbica
+1763,Skenderaj
+1764,Chimore
+1765,Nizāmābād
+1766,Mint of Oricus
+1767,Oricus
+1768,Orikon
+1769,Mbarara
+1770,Kobdo
+1771,Khovd City
+1772,"Shepparton, Victoria"
+1773,"Shepparton, Victoria, Australia"
+1774,"Bathinda, India"
+1775,"Bathinda, Punjab"
+1776,Gungnae Fortress
+1777,Baramula
+1778,Pingdong
+1779,Pingtung
+1780,Heitō
+1781,Akō
+1782,Pingdung
+1783,ابيبا
+1784,NoliNoli
+1785,Walfish Bay
+1786,Ramlah
+1787,Remle
+1788,Ramle
+1789,White Horizon
+1790,"Agra, India"
+1791,Agrah
+1792,Haerbin
+1793,Har-bin
+1794,Halab
+1795,Alep
+1796,Aleppo City
+1797,"Aleppo, Aleppo"
+1798,"Aleppo, Mount Simeon"
+1799,"Aleppo, Syria"
+1800,Arvayheer
+1801,Namslau
+1802,Militsch
+1803,Trebnitz
+1804,Leobschütz
+1805,Nungu
+1806,Bingo
+1807,Bengu
+1808,Bengou
+1809,Fada N'gourma
+1810,Fada N'Gourma
+1811,Fada Ngourma
+1812,Noungu
+1813,Shefa-'Amer
+1814,Shefa-'Amr
+1815,Shefa-ʻAmr
+1816,Shfar'am
+1817,Zhezkazgan
+1818,"Linden, Guyana"
+1819,Piasetchna
+1820,Pisetsne
+1821,Pyasechno
+1822,Ballshi
+1823,Janova
+1824,Janow
+1825,Janów
+1826,Yanova
+1827,Janowo
+1828,Janowa
+1829,Ianovo
+1830,Ionava
+1831,Janau
+1832,Janovo
+1833,Janow nad Wilia
+1834,Janów nad Wilią
+1835,Jonavos Miestelis
+1836,Juonava
+1837,Yanove
+1838,Yonava
+1839,Karimganj
+1840,Khagrachhari
+1841,Cambay
+1842,Khar
+1843,"Khar, Bajaur"
+1844,Kilamba Kiaxi
+1845,Lahan Municipality
+1846,Lahan Nagarpalika
+1847,"Lahan, Nepal"
+1848,"Lahan, Siraha"
+1849,Ramnugur
+1850,Bhadrapur Municipality
+1851,Bhadrapur Nagarpalika
+1852,Orán
+1853,San Ramon de la Nueva Oran
+1854,Holguín
+1855,Coal capital
+1856,Dhanbād
+1857,Kutkashen
+1858,Gudava
+1859,Bhavnagar is peace of City
+1860,Bhāvnagar
+1861,Gheend
+1862,Mormugão
+1863,Baragua
+1864,Ili
+1865,Iliysk
+1866,Fort Ili
+1867,Ilijsk
+1868,Illiisk
+1869,Kapchagai
+1870,Kapchagaï
+1871,Kapchagay
+1872,Kapshagai
+1873,Kapshagaï
+1874,Kapshagay
+1875,Konaev
+1876,Novoilijsk
+1877,Novoiliysk
+1878,Qonaev
+1879,Rio Tercero
+1880,"Sterling, VA"
+1881,"Sterling, Virginia"
+1882,"Rangpur, Bangladesh"
+1883,Idenao
+1884,Kpalime
+1885,"Lithgow, New South Wales"
+1886,"Lithgow, New South Wales, Australia"
+1887,Tonala
+1888,La Belgica
+1889,La Libertad (Ecuador)
+1890,"La Libertad, Ecuador"
+1891,"Mandeville, Jamaica"
+1892,Yamuna Nagar
+1893,San Juan de los dos ríos de Tena
+1894,Tena (Ecuador)
+1895,"Tena, Ecuador"
+1896,Trebizond
+1897,Trebisonda
+1898,Trapezous
+1899,Trapezus
+1900,Trapezunt
+1901,Tarabossan
+1902,Terabesoun
+1903,Trabizond
+1904,Trabuzan
+1905,Trapesunta
+1906,Trapezounta
+1907,Trapisonda
+1908,Trapizon
+1909,Aussa
+1910,asamankese
+1911,Asamankese Constituency
+1912,"Asbury Lake, FL"
+1913,"Asbury Lake, Florida"
+1914,Ascencion de Guarayos
+1915,Pruszkow
+1916,Jezhuw
+1917,Arra
+1918,Maaret al-Numan
+1919,Mutgari
+1920,Gomez Palacio
+1921,"Goioerê, Paraná"
+1922,Guttentag
+1923,Sarandi Grande
+1924,"Windsor, Connecticut"
+1925,"Windsor, CT"
+1926,Deja's Ford
+1927,Zuwarah
+1928,"Geelong, Victoria"
+1929,"Geelong, Australia"
+1930,Capital Folklore of Peru
+1931,City Puno
+1932,Folklore Peruvian
+1933,"Bangor, Gwynedd"
+1934,Garden City
+1935,The Spring
+1936,Biała Prudnicka
+1937,Zuelz
+1938,Zülz
+1939,"Traralgon, Victoria"
+1940,"Traralgon, Victoria, Australia"
+1941,Falkenburg
+1942,Falkenburg in Pommern
+1943,Zangеlan
+1944,Rashid
+1945,Bolbitine
+1946,Bolbythia
+1947,"Rosetta, Egypt"
+1948,Hilla
+1949,Al Hillah
+1950,Pinar del Rio
+1951,Andrievitsa
+1952,Bhilai Nagar
+1953,Tremblay
+1954,Tremblay-les-Gonesse
+1955,Tremblay-lès-Gonesse
+1956,Tremblay-sans-Culottes
+1957,Abeche
+1958,Candahar
+1959,Bone
+1960,Bona
+1961,Bon
+1962,Aleksandrovka
+1963,Stalin
+1964,Stalino
+1965,Hughesovka
+1966,Yuzovka
+1967,Trebesun
+1968,Trebizonde
+1969,Tribisonde
+1970,Heraut
+1971,Alexandria Ariana
+1972,Edirne City
+1973,The city beautiful
+1974,Tschechnitz
+1975,Gularia
+1976,Gulariya Municipality
+1977,Gulariya Nagarpalika
+1978,Tulsīpur
+1979,Tulsipur Upmahanagarpalika
+1980,As-Samu'
+1981,Isfana
+1982,سر پل
+1983,"Stony Hill, Jamaica"
+1984,Raniya
+1985,Haz-Zebbug
+1986,Ħaż-Żebbuġ
+1987,Schwientochlowitz
+1988,Swietochlowice
+1989,Śwjyntochlowice
+1990,Adrianopolis
+1991,"Derby, England"
+1992,"Derby, Derbyshire"
+1993,"Derby, East Midlands"
+1994,"Derby, United Kingdom"
+1995,"Vaughan, Ontario"
+1996,"Vaughan, ON"
+1997,City of Markham
+1998,"Markham, ON"
+1999,"Markham, Ontario"
+2000,"Brampton, ON"
+2001,"Brampton, Ontario"
+2002,City of Brampton
+2003,"Paraná, Argentina"
+2004,"Paraná, Entre Ríos"
+2005,Jujuy
+2006,"San Luis, Argentina"
+2007,Zejtun
+2008,GYE
+2009,Santiago de Guayaquil
+2010,Haldwani-cum-Kathgodam
+2011,Gateway of Kumaon
+2012,Haldwani City
+2013,GONDIYA
+2014,Gokāk (India)
+2015,Nasca
+2016,Naska
+2017,Panevezys
+2018,"Kambia, Sierra Leone"
+2019,Petit Paris
+2020,the martyr city
+2021,Pailon
+2022,Tkvarchali
+2023,Tqvarchali
+2024,"Broken Hill, New South Wales"
+2025,"Broken Hill, New South Wales, Australia"
+2026,Jedrzejow
+2027,Saint Pierre de La Réunion
+2028,"Saint Pierre, Réunion"
+2029,Saint-Pierre de La Réunion
+2030,"Saint-Pierre, Réunion"
+2031,Rishtan
+2032,"Rishton, Uzbekistan"
+2033,"Wa, Ghana"
+2034,Gyah
+2035,Kodai
+2036,"Kodaikanal, Tamil Nadu"
+2037,Princess of Hill Stations
+2038,City of Beaumont
+2039,"Beaumont, AB"
+2040,"Beaumont, Alberta"
+2041,Rummelsburg (Pommern)
+2042,Jammu City
+2043,Schlichtingsheim
+2044,Halinow
+2045,Rehden
+2046,Radzyn Chelminski
+2047,Karceva
+2048,Karčeva
+2049,Grande Baie
+2050,Grand Bay
+2051,Grand-Baie
+2052,Kútɔ̀nú
+2053,Leyden
+2054,Caesarea Mazaca
+2055,Eusebia at the Argaeus
+2056,Kaisariyah
+2057,Hodeda
+2058,Hodeida
+2059,Hodeidah
+2060,Hudaida
+2061,Tutera
+2062,NTPC
+2063,Taipei County
+2064,Xinbei City
+2065,Cerkezkoey
+2066,Cerkezkoy
+2067,Cungus
+2068,Cuengues
+2069,Chunkoosh
+2070,Chunkoush
+2071,Hardwár
+2072,Saint Louis
+2073,Taichū
+2074,Taizhong
+2075,Taichung City
+2076,Tâi-tiong
+2077,Thòi-chûng
+2078,Musanze
+2079,Striegau
+2080,Mint of Chios
+2081,Pokkhar
+2082,Poshkur
+2083,Jirjā
+2084,"Astor, FL"
+2085,"Astor, Florida"
+2086,Angerburg
+2087,Ungura
+2088,Unguris
+2089,"Bunbury, W.A."
+2090,"Bunbury, Western Australia"
+2091,"Bunbury, Western Australia, Australia"
+2092,Goomburrup
+2093,Busko-Zdroj
+2094,"La Higuera, Bolivia"
+2095,"La Higuera, Vallegrande"
+2096,Birzebbuga
+2097,"Moga, Punjab"
+2098,Gargzdai
+2099,Krynica-Zdroj
+2100,"Castlemaine, Victoria"
+2101,"Castlemaine, Victoria, Australia"
+2102,Margelan
+2103,Marghilon
+2104,Marguelane
+2105,Mampon Asante
+2106,Zobten am Berge
+2107,Canth
+2108,Kanth
+2109,Bancroft
+2110,Ocniţa
+2111,"Germiston, Gauteng"
+2112,"Germiston, South Africa"
+2113,Mardān
+2114,Loubomo
+2115,Polkwitz
+2116,Frankenstein
+2117,Ząbkowice
+2118,Podujevë
+2119,Besiana
+2120,Besianë
+2121,Podjeva
+2122,Podjevë
+2123,"Timmins, Ontario"
+2124,"Timmins, ON"
+2125,"Corner Brook, Newfoundland and Labrador"
+2126,"Corner Brook, NL"
+2127,Carmen
+2128,Wartenberg
+2129,Vandsburg
+2130,Janow Lubelski
+2131,Bône
+2132,Creteil
+2133,Esbo
+2134,Espoon kaupunki
+2135,1939-1945 Petrikau
+2136,"North Battleford, Saskatchewan"
+2137,"North Battleford, SK"
+2138,Guigue
+2139,Moquegua city
+2140,Rewah
+2141,Riwa
+2142,Baqouba
+2143,Dushet
+2144,Guwahati Tea Auction Centre
+2145,Matanza
+2146,Bostra
+2147,Uroševac
+2148,Gilan
+2149,Gnjilane
+2150,Belagavi
+2151,Belgaon
+2152,Al-Muḥarraq
+2153,Tkvarcheli
+2154,Asela
+2155,Miyako
+2156,Kioto
+2157,Meaco
+2158,Kyō
+2159,Kyō no Miyako
+2160,Miaco
+2161,Debre Zeit
+2162,Gueckedougou
+2163,City of Stratford
+2164,"Stratford, ON"
+2165,"Stratford, Ontario"
+2166,Dzhezkazgan
+2167,Chestermere Lake
+2168,"Chestermere, AB"
+2169,"Chestermere, Alberta"
+2170,Katscher
+2171,"Manga, Burkina Faso"
+2172,Schubin
+2173,Krasnobrod
+2174,Pakosch
+2175,Pakosc'
+2176,Piotrkowo
+2177,Piotrkow Kujawski
+2178,Piotrkuw Kujawski
+2179,"Stamford, Connecticut"
+2180,"Stamford, CT"
+2181,"Middletown, Connecticut"
+2182,"Middletown, CT"
+2183,Newton (MA)
+2184,Newton ma
+2185,"Newton, MA"
+2186,"Newton, Mass"
+2187,"Newton, Mass."
+2188,"Newton, Massachusetts"
+2189,"Newtown, Massachusetts"
+2190,UN/LOCODE:USNTN
+2191,Uleaborg
+2192,Uleåborg
+2193,Encarnacion
+2194,Encarnación de Itapua
+2195,Whangarei
+2196,Whangārei (New Zealand)
+2197,Whangas
+2198,Odolanow
+2199,Goba Town
+2200,Ngaoundere
+2201,Petroşani
+2202,Petroschen
+2203,Petrozsény
+2204,Leontopolis
+2205,Rakka
+2206,ar-Rakka
+2207,ar-Raqa
+2208,ar-Raqqa
+2209,ar-Raqqah
+2210,Raqa
+2211,Raqqah
+2212,San Cristobal Verapaz
+2213,palime
+2214,Dyhernfurth
+2215,Holje by
+2216,Capital de la velocidad y Ciudad del mango.
+2217,mi pueblito
+2218,Landsberg
+2219,Tulcan
+2220,San Miguel de Tulcán
+2221,Orahovac
+2222,Rahoveci
+2223,"Filadelfia, Paraguay"
+2224,Kedainiai
+2225,Kiejdany
+2226,Prnjavor (Bosnia and Herzegovina)
+2227,Bystrovka
+2228,Opatowek
+2229,Przedborz
+2230,Haka
+2231,Halkha
+2232,Akyab
+2233,"Bumba, RDC"
+2234,"Bumba, República Democrática del Congo"
+2235,Drossen
+2236,Rabka-Zdroj
+2237,Konstadt
+2238,Konstadt am Stober
+2239,Sternberg
+2240,Sternberg in der Neumark
+2241,Vourla
+2242,"Port Orford, OR"
+2243,"Port Orford, Oregon"
+2244,"Turmero, Aragua"
+2245,"Turmero, Venezuela"
+2246,Bu'aale
+2247,"Buale, Bu'ale"
+2248,Wangerin
+2249,Wegorzyno
+2250,Dèlma
+2251,ʻazza
+2252,ʕazza
+2253,Thorn
+2254,Torun
+2255,Guhrau
+2256,Tsaribrod
+2257,Caribrod
+2258,Zerdab
+2259,Madryn
+2260,Amsee
+2261,Navoiy Shahri
+2262,Ilesha
+2263,Dardana
+2264,Kosovska Kamenica
+2265,Qobustan
+2266,Asba Littoria
+2267,Chiro Town
+2268,Ciroo
+2269,Uzgend
+2270,Ozgon
+2271,Uzgen
+2272,"Kaya, Burkina Faso"
+2273,Lambayeque city
+2274,St. Louis
+2275,Ndar
+2276,"Saint-Louis, Senegal"
+2277,"Niagara Falls, ON"
+2278,"Niagara Falls, Ontario"
+2279,Massauah
+2280,Massowa
+2281,Massowah
+2282,Masuah
+2283,Miṣṣiwa
+2284,Mitsiwa
+2285,Mossowah
+2286,"Azaz, Aleppo"
+2287,"Azaz, Syria"
+2288,I'zaz
+2289,I‘zāz
+2290,I`zaz
+2291,The Extinct Town of Schirwindt
+2292,Klosi
+2293,Iasus
+2294,Mint of Iasos
+2295,Iassos
+2296,Karge
+2297,Unruhstadt
+2298,Yavatmāl
+2299,Exin
+2300,Khanaqeen
+2301,Schoden
+2302,"Frankenmuth, MI"
+2303,"Frankenmuth, Michigan"
+2304,Kratie
+2305,Laranda
+2306,Karaman City
+2307,Czechowitz-Dzieditz
+2308,Czechowitz-Dziedzitz
+2309,Husquarna
+2310,Chan Junis
+2311,Khan Younes
+2312,Khan Younis
+2313,Khartoum Bahri
+2314,Geokchay
+2315,al-Thawrah
+2316,al-Tabqa
+2317,al-Tabqah
+2318,"Lionel Town, Jamaica"
+2319,Lipcany
+2320,Lipkany
+2321,Lipkon
+2322,"Lisburn, Northern Ireland"
+2323,Bidur Municipality
+2324,Bidur Nagarpalika
+2325,Gyvrag
+2326,Qivraq
+2327,Qaratau
+2328,Kurdemir
+2329,Pangani Town
+2330,"Ondo, Nigeria"
+2331,"Ondo, Ondo State"
+2332,Polnisch Lissa
+2333,Neumarkt
+2334,Schroda
+2335,"Richmond Hill, ON"
+2336,"Richmond Hill, Ont."
+2337,"Richmond Hill, Ontario"
+2338,Town of Richmond Hill
+2339,"San Pedro, Buenos Aires"
+2340,Nueva Valencia del Rey
+2341,"Valencia, Venezuela"
+2342,Menat Khufu
+2343,Leucus Limen
+2344,San Jose de las Lajas
+2345,Santa Ana de Cotacachi
+2346,Santiago del Torno
+2347,"Southport, Queensland"
+2348,"Southport, Queensland, Australia"
+2349,Donji Milanovac (Serbia)
+2350,Izbitz
+2351,Mühlental (1940-1945)
+2352,Safita (Syria)
+2353,Koidutown-Sefadu
+2354,Sefadu
+2355,"Rubio, Venezuela"
+2356,Punitz
+2357,Landsberg in Oberschlesien
+2358,Mallmitz
+2359,Malomice
+2360,Lautenburg
+2361,Schlawa
+2362,Friedland
+2363,Friedland in Oberschlesien
+2364,"Mississauga, ON"
+2365,"Mississauga, Ontario"
+2366,San Pedro Mártir de Cariamanga
+2367,CUE
+2368,Santa Ana de los Rios de Cuenca
+2369,La Laguna
+2370,"La Laguna, Spain"
+2371,Puerto Iguazu
+2372,Palpala
+2373,"Newcastle, New South Wales, Australia"
+2374,Lugau/Erzgebirge
+2375,"Palo Alto, California"
+2376,"Palo Alto, CA"
+2377,Ush
+2378,Oš
+2379,Uš
+2380,Gaza
+2381,Azza
+2382,Ġazzah
+2383,Ghazzah
+2384,Madīnat al Mukallā
+2385,Mukalla City District
+2386,Al Mukalla District
+2387,Al Mukalla
+2388,Al-Kheesa
+2389,Al-Mukalla
+2390,Al-Mukalla District
+2391,Bandar Al-Naqeeb
+2392,Bandar Ghalib
+2393,Bandar Omar
+2394,Bandar Yaqoub
+2395,Al-Bab
+2396,al-Bab City
+2397,"al-Bab, Aleppo"
+2398,"al-Bab, Syria"
+2399,Al-Wakrah
+2400,Meyadin
+2401,Oberweissbach
+2402,Mint of Pompeiopolis
+2403,"Meadow Lake, Saskatchewan"
+2404,"Meadow Lake, SK"
+2405,"Melfort, Saskatchewan"
+2406,"Melfort, SK"
+2407,"Weyburn, Saskatchewan"
+2408,"Weyburn, SK"
+2409,Rajgrod
+2410,Vashilkova
+2411,Vashilkuv
+2412,Vashlkove
+2413,Vasil'kuv
+2414,Vasilkov
+2415,Wasilkow
+2416,al-Hasaka
+2417,al-Ḥasaka
+2418,al-Hasakah
+2419,Hasaka
+2420,Hassaké
+2421,Hassakeh
+2422,Al Bīrah
+2423,Narin
+2424,Fort Narin
+2425,Fort Naryn
+2426,Ft. Narin
+2427,Ft. Naryn
+2428,Narin (city)
+2429,Narin (town)
+2430,Naryn (city)
+2431,Naryn (town)
+2432,Mahalletülkübrâ
+2433,Hal
+2434,Uppernavik
+2435,Surendranagar Dudhrej
+2436,Mewe
+2437,Gméw
+2438,Chekotchkin
+2439,Šcekocini
+2440,Ščekocini
+2441,Schtschekotzin
+2442,Shchekochin
+2443,Shchekotsini
+2444,Shchekotsiny
+2445,Shtekechin
+2446,Shtekishin
+2447,Shtekotchin
+2448,Shtekotshin
+2449,Shtshekotshin
+2450,Plathe
+2451,Raanana
+2452,AMBA
+2453,Área Metropolitana de Buenos Aires
+2454,Buenos Aires Metropolitan Area
+2455,Dera Ghazi Khan City
+2456,Zebinki
+2457,Ziebingen
+2458,Leverkusen-Opladen
+2459,Makharadze
+2460,Macharadze
+2461,Bahawal Pur
+2462,Choybalsan
+2463,Kherlen Sum is City
+2464,Filford
+2465,Vilvorde
+2466,Vilvorde-lez-Bruxelles
+2467,Radviliskis
+2468,Coringa
+2469,Cocanada
+2470,Kakinandiwada
+2471,Theranda
+2472,Suhareka
+2473,Bugia
+2474,Bejaia
+2475,Bougie
+2476,Ascalon
+2477,Mint of Ascalon
+2478,Ashqelon
+2479,Petion-Ville
+2480,"Buena Vista, Bolivia"
+2481,Buenos Aires de Buenos Aires
+2482,"Buenos Aires District, Buenos Aires"
+2483,Ifran
+2484,San Antonio de Pale
+2485,"Dieppe, NB"
+2486,"Dieppe, New Brunswick"
+2487,Löwen
+2488,San Pedro de Guaranda
+2489,Glatz
+2490,Kladsko
+2491,Muyupampa
+2492,la ciudad de las orquídeas
+2493,Krienek
+2494,Krinek
+2495,Krinki
+2496,Krinok
+2497,Imias
+2498,Tuphium
+2499,Ad Da `en
+2500,Ad Du'ayn
+2501,Ed Da'ein
+2502,Ed Da` ein
+2503,Caibarien
+2504,Santa Rosa de Atacames
+2505,"Avellaneda, Buenos Aires"
+2506,Cius
+2507,Atbara
+2508,Żnin (Poland)
+2509,Aleksandrow Kujawski
+2510,Dobrin an der Drewenz
+2511,Gollub und Dobrin
+2512,Point de Galle
+2513,Santa Inés de Cumaná
+2514,Sedl'tse
+2515,Sedlce
+2516,Sedlets
+2517,Shedlets
+2518,Shedlits
+2519,Shedlitz
+2520,Tskhakaya
+2521,Sanaki
+2522,Tskhakaia
+2523,Manikgunj
+2524,Abad Bin Jaiyad
+2525,"Franklin, Arkansas"
+2526,Pilon
+2527,"Amancio, Las Tunas"
+2528,Divjaka
+2529,Ostrow Lubelski
+2530,Suchedniow
+2531,Zagorz
+2532,Ajitgarh
+2533,S.A.S. Nagar
+2534,Sahibzada Ajit Singh Nagar
+2535,SAS Nagar
+2536,Home of Champions
+2537,Rājśāhī
+2538,Prijedor (Bosnia and Herzegovina)
+2539,Nema
+2540,Citta Vittoriosa
+2541,Città Vittoriosa
+2542,Vittoriosa
+2543,Mikha Tskhakaia
+2544,Akhali Senaki
+2545,Akhalsenaki
+2546,Santiago Apostol
+2547,Scoresbysund
+2548,Illoqqortoormiut
+2549,Quilon
+2550,Tarshish
+2551,Coylan
+2552,Coylang
+2553,Desinganadu
+2554,"Kollam, India"
+2555,"Kollam, Kerala"
+2556,Land of Cashewnuts
+2557,Abdallar
+2558,Abdalyar
+2559,Lachyn
+2560,Yahud
+2561,Toshek
+2562,Tost
+2563,Proskau
+2564,Groß Wartenberg
+2565,Hawaasa/Hawassa
+2566,sidaamu afoo
+2567,Bailesti
+2568,Băileşti
+2569,San Juan de la Frontera de los Chachapoyas
+2570,Bormla
+2571,Attapeu
+2572,Attopu
+2573,Chreba
+2574,Cxinval
+2575,Krtskhilvani
+2576,Krtskhinvali
+2577,Staliniri
+2578,Tskhinval
+2579,Sweida
+2580,As-Suwayda
+2581,Al-Suwayda
+2582,Al-Suwaydā’
+2583,Suweida
+2584,Swaida
+2585,Gedaref
+2586,El Fasher town
+2587,Al Fashir
+2588,El Fasher
+2589,Hasakeh
+2590,Ḥasake
+2591,"Brandon, Manitoba"
+2592,"Brandon, MB"
+2593,Nelluru
+2594,Vikrama Simhapuri
+2595,New Bombay
+2596,New Mumbai
+2597,Czerwionka
+2598,Leschczin
+2599,Lubien' Kujawski
+2600,Ostrorog
+2601,Lwowek
+2602,Borek
+2603,Lodja otetela
+2604,Piriapolis
+2605,Palghat
+2606,Opatov
+2607,Apt
+2608,Apta
+2609,Opatow
+2610,Al Mafraq
+2611,Varka
+2612,Vorke
+2613,Vurka
+2614,Vurke
+2615,Warka (Poland)
+2616,Dariyya
+2617,Dereyeh
+2618,Ad-Diriyah
+2619,AdDiriyah
+2620,Al-Diriyah
+2621,AlDiriyah
+2622,A'zaz
+2623,A'zāz
+2624,A‘zāz
+2625,A`azaz
+2626,A`zaz
+2627,Aazaz
+2628,Azaz City
+2629,"Salford, Greater Manchester"
+2630,City of Eternal Spring
+2631,"Special District of Science, Technology and Innovation of Medellín"
+2632,Municipality of Medellín
+2633,"Medellín, Special District of Science, Technology and Innovation"
+2634,Town of Our Lady of Candelaria of Medellín
+2635,Caesarea in Cappadocia
+2636,Mazaca
+2637,Eusebia
+2638,Mazaka
+2639,Al Kut
+2640,Kut El Amara
+2641,Damanhour
+2642,Kafr ash Shaykh
+2643,Kafr el Sheij
+2644,Kohlfurt
+2645,Jadow
+2646,Al Manamah
+2647,Al Manāmah
+2648,Manamah
+2649,Manāmah
+2650,منامة (عجمان)
+2651,Fort Johnston
+2652,Mapimi
+2653,Simno
+2654,"Windham, Connecticut"
+2655,"Windham, CT"
+2656,Scutari
+2657,"Mount Gambier, South Australia"
+2658,"Mount Gambier, South Australia, Australia"
+2659,Kiryat Shemona
+2660,Qiryat Shemona
+2661,Malaca
+2662,Kota Melaka
+2663,Bandaraya Melaka
+2664,Malacca City
+2665,Melaka City
+2666,Köslin
+2667,Kòszalëno
+2668,Cawnpore
+2669,Manchester of the East
+2670,Kānpur
+2671,Katampur
+2672,Leather City of India
+2673,Cawnpoor
+2674,"Zug, ZG"
+2675,San Jose de Barlovento
+2676,Piaski Luterskie
+2677,"Rudny, Kazakhstan"
+2678,"Colac, Victoria"
+2679,"Colac, Victoria, Australia"
+2680,N'Guebela
+2681,Selibaby
+2682,Klaustur
+2683,Salfeet
+2684,Campbellpur
+2685,Santo Tomas
+2686,"Santo Tomás, Peru"
+2687,Ağstafa
+2688,Er Rachidia
+2689,Medea
+2690,Myslenice
+2691,Tuchel
+2692,Tëchòlô
+2693,Dramburg
+2694,Dramburg in Pommern
+2695,Treptow
+2696,Treptow an der Rega
+2697,Banaras
+2698,Kashi
+2699,Benaras
+2700,Murowana Goslin
+2701,Kali
+2702,Santiago de Cali
+2703,"Cali, Columbia"
+2704,Kurnik
+2705,Kornik
+2706,Gnesna
+2707,Colmar
+2708,Chodziesen
+2709,Kodschesen
+2710,Sining
+2711,Xining Fu
+2712,Xining Shi
+2713,Hsi-ning
+2714,Hsi-ning Shih
+2715,Hsi-ning-fu
+2716,Qingtang cheng
+2717,Sining-fu
+2718,Xiningfu
+2719,Hassan Abdal
+2720,Vitry
+2721,Port-à-l'Anglais (village de Vitry-sur-Seine)
+2722,Port-de-Marat
+2723,"Portsmouth, Hampshire"
+2724,"Portsmouth, England"
+2725,Quartier Militaire
+2726,Ḩattā
+2727,Al Ḥagarein
+2728,Al Ḩajarayn
+2729,Hajarain
+2730,Ḩajarayn
+2731,Hajrain
+2732,Cua
+2733,"Cua, Miranda"
+2734,"Cua, Venezuela"
+2735,Boumerdes
+2736,"Harem, Syria"
+2737,Malik
+2738,Maliqi
+2739,Bad Polzin
+2740,Acapulco
+2741,Acapulco de Juarez
+2742,Olmütz
+2743,Bayt Ḩānūn
+2744,Leganes
+2745,"Montrose, AR"
+2746,"Montrose, Arkansas"
+2747,Kreuzburg
+2748,Muradabad
+2749,Ilha de Moçambique
+2750,"Albury, New South Wales"
+2751,"Albury, New South Wales, Australia"
+2752,Mekelle
+2753,Mek'elē
+2754,Meqele
+2755,Mek’ele
+2756,Segou
+2757,Naushaera
+2758,Naushahr
+2759,Naushahra
+2760,Shabuh
+2761,"Sadagóra, Ukraine"
+2762,Sadiger
+2763,Străşeni
+2764,Vilanculos
+2765,Axus
+2766,Axos
+2767,Mint of Axus
+2768,Petit-Goave
+2769,Ti Gwav
+2770,Olalomi
+2771,Ofa
+2772,Ibolo kingdom
+2773,Iyeru okin
+2774,Ofa-ile
+2775,Neudamm
+2776,Madīnat Ma’rib
+2777,Thorlakshofn
+2778,Madīnat Sittah Uktūbar
+2779,Czchow
+2780,Medzibor
+2781,Neumittelwalde
+2782,Seghedin
+2783,Segedin
+2784,Segedín
+2785,Segedo
+2786,Segedyn
+2787,Seghedino
+2788,Szegedin
+2789,Fodfwans
+2790,Fort de France
+2791,Fort of France
+2792,Fort-Royal
+2793,"Christchurch, New Zealand"
+2794,Bartschin
+2795,Fort Sask.
+2796,"Fort Saskatchewan, AB"
+2797,"Fort Saskatchewan, Alberta"
+2798,Ft. Saskatchewan
+2799,Rrogozhina
+2800,Rrogozhine
+2801,Kelcyre
+2802,"Florencia, Ciego de Ávila"
+2803,Kreuzburg in Oberschlesien
+2804,"Southampton, Hampshire"
+2805,Soton
+2806,"Southampton, UK"
+2807,Mint of Iconium
+2808,Houn
+2809,Saatlı
+2810,"Beled Xaawo,Beled Hawo,Balad Hawo,Beledxaawo,Buuloxaawo"
+2811,Karyagino
+2812,Guerrero
+2813,Ciudad Guerrero
+2814,"Mariluz, Paraná"
+2815,Nowshehra
+2816,"Valera, Trujillo"
+2817,"Valera, Trujillo, Venezuela"
+2818,"Valera, Venezuela"
+2819,Ezbet el-Borg
+2820,Tsiteltsqaro
+2821,Dedoplistskaro
+2822,Tsiteltskaro
+2823,Neviot
+2824,Pataliputra
+2825,Batana
+2826,Pātaliputra
+2827,Pataliputta
+2828,Pātaliputta
+2829,Patnā
+2830,Pisco City
+2831,Icolo e Bengo
+2832,Bengo (municipality)
+2833,"Bengo, Angola"
+2834,Icolo
+2835,Icolo and Bengo
+2836,Olgii (city)
+2837,Velu
+2838,Muzaffar Garh
+2839,Halenj
+2840,Ujest
+2841,Liebau
+2842,Strelno
+2843,Festenberg
+2844,Twardogura
+2845,Sahasram
+2846,Sasseram
+2847,Mrauk-U
+2848,Mrohaung
+2849,Myohaung
+2850,Tlajomulco
+2851,Tlajomulco de Zuniga
+2852,Dajabon
+2853,Ben Slimane
+2854,Tepelene
+2855,Geeza
+2856,Ghizeh
+2857,Gizah
+2858,Jiza
+2859,Jīzah
+2860,Mehtar Lam
+2861,Mehtarlam
+2862,Mehterlam
+2863,Mihtar Lam
+2864,Dymond
+2865,"Temiskaming Shores, ON"
+2866,"Temiskaming Shores, Ontario"
+2867,Banī Suhaylā
+2868,Agsu
+2869,Aghjabedi
+2870,Aghdash
+2871,Evínayong
+2872,Belokan
+2873,Quevedo (Ecuador)
+2874,"Quevedo, Ecuador"
+2875,Adama Special Zone
+2876,Nazreth
+2877,Concordia (Argentina)
+2878,"Concordia, Entre Ríos"
+2879,San Antonio de Padua de la Concordia
+2880,Gualeguaychu
+2881,San Jose de Gualeguaychu
+2882,San José de Gualeguaychú
+2883,Grätz
+2884,Kesselberg
+2885,Jarotschin
+2886,Kalisch
+2887,Lissen
+2888,Wolfram
+2889,Volbrom
+2890,Volbroma
+2891,Wohlborn
+2892,Wolbrum
+2893,Wolbrům
+2894,Nowogrod
+2895,Tuchow
+2896,Ozharuw
+2897,Anantapur
+2898,Bhīlwāra
+2899,Broach
+2900,Bargosa
+2901,Baroach
+2902,Barygaza
+2903,Bhadoch
+2904,Bharoch
+2905,Bharūch
+2906,Bharukaccha
+2907,Bharutkutccha
+2908,Bhrgukaccha
+2909,Velykyi Tokmak
+2910,Bolshoi Tokmak
+2911,Baugelepoor
+2912,Baugelpoor
+2913,Bhaugulpore
+2914,Boglipore
+2915,"Nieuw Amsterdam, Suriname"
+2916,"Nw. Amsterdam, CM, SR"
+2917,Gambella
+2918,Gambēla
+2919,Comilla
+2920,Mymensingh City
+2921,Mymunsing
+2922,Gadjipur
+2923,Gauspur
+2924,Gazipoor
+2925,Ghazeepore
+2926,Ghazipoor
+2927,Ghazipour
+2928,Saugor
+2929,Sego
+2930,Segu
+2931,Xela
+2932,Xelaju
+2933,Xelajú
+2934,La Pointe
+2935,Lapwent
+2936,Pointe à Pitre
+2937,Pwentapit
+2938,Kalgoorlie-Boulder
+2939,Kal
+2940,"Kalgoorlie, Western Australia"
+2941,"Kalgoorlie-Boulder, Western Australia"
+2942,"Kalgoorlie, W.A."
+2943,Gollnow
+2944,Kotah
+2945,"Fes, Morocco"
+2946,"Fez, Morocco"
+2947,City of Lakes
+2948,Bhoopal
+2949,Bhupal
+2950,Bhojpal
+2951,Primkenau
+2952,Colonnowska
+2953,Kafr ad Dawwār
+2954,Ćmieliuw
+2955,Sahr
+2956,Rochelle
+2957,Zempelburg
+2958,Zempelburg in Westpreußen
+2959,Stasova
+2960,Stashev
+2961,Stashuv
+2962,Stašova
+2963,Staszow
+2964,Poddembice
+2965,Poddembitz
+2966,Wandalenbrück
+2967,Wieruszow
+2968,Gyergyoszentmiklos
+2969,Gyergyószentmiklós
+2970,Niklasmarkt
+2971,"Wethersfield, CT"
+2972,"Wethersfield, Connecticut"
+2973,Dese
+2974,Dessye
+2975,Dixan
+2976,Kybarten
+2977,Podbrodzie
+2978,"Güzelyurt, Aksaray"
+2979,Kara Balta
+2980,"Dolores, Buenos Aires"
+2981,Rincon (Bonaire)
+2982,Chemmis
+2983,Panopolis
+2984,Akhmīm
+2985,Labischin
+2986,1940-1945 Lüderitz
+2987,Raipoor
+2988,Ryepoor
+2989,Delvino
+2990,Delvina
+2991,Chujand
+2992,Judzhand
+2993,Juyand
+2994,Khodjent
+2995,Khojent
+2996,Khudzhand
+2997,Leninabad
+2998,Mainake
+2999,Óscar Osvaldo diez
+3000,Óscar Osvaldo Diez
+3001,holapapu
+3002,Penang City
+3003,Campeche
+3004,Chihuahua
+3005,San Francisco de Cuellar
+3006,Guanajuato City
+3007,Ciudad de Colima
+3008,Colima City
+3009,Latur City
+3010,Kelo
+3011,Raurkela
+3012,Nisib
+3013,Вульчанешты
+3014,Ado-Ekiti
+3015,Al-Amarah
+3016,Nova Varos
+3017,Samborondon
+3018,Pujili
+3019,Kalymnos (town)
+3020,Pothaea
+3021,Pothaia
+3022,"Quivicán, Cuba"
+3023,"Rada'a, Al-Bayda"
+3024,Ras Al Khaimah (RAK)
+3025,Ras ul Khuma
+3026,"Shah, Ras al-Khaimah"
+3027,"Parchment, MI"
+3028,"Parchment, Michigan"
+3029,Rustāq
+3030,Kong Oscars Havn
+3031,Ammassalik
+3032,Angmagssalik
+3033,Oscarshavn
+3034,Mosūl
+3035,"Leicester, England"
+3036,"Almere, Netherlands"
+3037,"Almere, Flevoland"
+3038,Goiania
+3039,Durres
+3040,Çadır
+3041,Ceadar-Lunga
+3042,Ceadâr-Lunga
+3043,Ceadir-Lunga
+3044,Ciadar Lunga
+3045,Ciadâr Lunga
+3046,Ciadir-Lunga
+3047,Ciadîr-Lunga
+3048,Grossmöllen
+3049,Culfa
+3050,Jolfa
+3051,"Julfa, Azerbaijan (city)"
+3052,Gravisca Emporion
+3053,Graviscae
+3054,Floreşti
+3055,"Sorman, Mother of spring"
+3056,Croix des Bouquets
+3057,"Balboa, Panama"
+3058,Falesht'
+3059,Faleshti
+3060,Faleshty
+3061,Falesti
+3062,Făleşti
+3063,Feleshti
+3064,Foleshty
+3065,Agnéby
+3066,Dzamyn Üüd
+3067,Замын-Үүд сум
+3068,Cotui
+3069,Petre
+3070,Baranow Sandomierski
+3071,City from Serra da Mantiqueira | City of Roses
+3072,Wartenburg in Ostpreußen
+3073,Wartha
+3074,Berlinchen
+3075,San Vicente Mártir de Latacunga
+3076,V'yekshnyay
+3077,Veckshna
+3078,Veiksne
+3079,Vėikšnē
+3080,Vekshne
+3081,Vekshni
+3082,Vekshnya
+3083,Vekshnyay
+3084,Vieksni
+3085,Viekšņi
+3086,Vieksniai
+3087,Vieksniu
+3088,Viekšnių
+3089,Viyekshnyay
+3090,Vyekshnya
+3091,Wiekschnen
+3092,Wieksznie
+3093,"Alexandria, Imathia"
+3094,Gidas
+3095,Calarasi
+3096,Calarasi Sat
+3097,Călărasi-Târg
+3098,Kalaras
+3099,Kalarash
+3100,Kałarasz
+3101,Kelerashi-Tyrg
+3102,Tuzara
+3103,Tuzora
+3104,קאַלאַראַש
+3105,Khulm
+3106,Tashkurghan
+3107,Cố đô Huế
+3108,Jiguani
+3109,Manati
+3110,Khurda
+3111,Batesville
+3112,Bates
+3113,"Erda, UT"
+3114,"Erda, Utah"
+3115,Rangamati
+3116,"Udaipur, Tripura"
+3117,Sangerei
+3118,Sângerei
+3119,Lilybaeum
+3120,Mint of Lilybaeum
+3121,"Chelsea, OK"
+3122,"Chelsea, Oklahoma"
+3123,Mint of Entella
+3124,Mirbashir
+3125,"Cochrane, Ontario"
+3126,"Cochrane, ON"
+3127,"Milligan, NE"
+3128,"Milligan, Nebraska"
+3129,Gorzów
+3130,Lãdzberch
+3131,Callao city
+3132,Stolp
+3133,Slupsk
+3134,Stôłpsk
+3135,"Bagdad, FL"
+3136,Amid
+3137,Mint of Amid
+3138,Diarbekir
+3139,"Bee Ridge, FL"
+3140,"Bee Ridge, Florida"
+3141,Bid
+3142,Bekabad
+3143,Belet Weyne
+3144,Beled Weyne
+3145,Belet Huen
+3146,Belet Uen
+3147,Neiße
+3148,Neisse
+3149,Babak
+3150,Biała Waka
+3151,Chaidarkan
+3152,Khaidarkan Sb-Hg deposit
+3153,"Peach Orchard, AK"
+3154,"Peach Orchard, AR"
+3155,"Peach Orchard, Arkansas"
+3156,"Pakenham, Victoria"
+3157,"Pakenham, Victoria, Australia"
+3158,Panauti̇̄
+3159,Paso de Carrasco
+3160,Sedes
+3161,Sosnovets
+3162,Sosnovice
+3163,Sosnovits
+3164,Sosnovitz
+3165,Sosnovitze
+3166,Sosnovyets
+3167,Sosnowez
+3168,Gleiwitz
+3169,Pindi
+3170,Rawal Pindi
+3171,Chrzanow
+3172,Chrzanůw
+3173,Krenau
+3174,Kshanov
+3175,Iraqi Judaism state
+3176,Batinah
+3177,Batina
+3178,Batnah
+3179,Bātnah
+3180,Bethna
+3181,Mukha
+3182,"Mokha, Yemen"
+3183,المخاء
+3184,"Launceston, Tasmania"
+3185,"Launceston, Tas."
+3186,San Cristobal City (Cordiality City)
+3187,New Dongola
+3188,Garoe
+3189,Groe
+3190,Garoowe
+3191,Garove
+3192,Medias
+3193,Medgyes
+3194,Mediaş
+3195,Mediasch
+3196,Janine
+3197,Jenine
+3198,Ginai
+3199,Gema
+3200,Ginaia
+3201,Janin
+3202,Bedy-Goazon
+3203,Nakamti
+3204,Naqamtee
+3205,Chatga
+3206,Chattala
+3207,Chattogram
+3208,Lututow
+3209,Pegu
+3210,"Bairnsdale, Victoria"
+3211,"Bairnsdale, Victoria, Australia"
+3212,Bayt Lahiya
+3213,Adowa
+3214,Adwa town
+3215,Sudbury
+3216,"Sudbury, Ontario"
+3217,city of Sudbury
+3218,"Sudbury, ON"
+3219,Carlsbad
+3220,City of Kawartha Lakes
+3221,"Kawartha Lakes, ON"
+3222,"Kawartha Lakes, Ontario"
+3223,Kawarthas
+3224,"Brant, ON"
+3225,"Brant, Ontario"
+3226,Brant County
+3227,"Brant County, Ontario"
+3228,"Bellview, FL"
+3229,"Bellview, Florida"
+3230,Kuilenburg
+3231,Gemeente Culemborg
+3232,Kuylenburgh
+3233,Hofn
+3234,Dwaraka
+3235,Dvaraka
+3236,Muktsar
+3237,Morvi
+3238,عين البيضاء
+3239,ⵜⴰⵍⴰ ⵜⴰⵎⵍⵍⴰⵍⵜ
+3240,La ville sucrière
+3241,Madinat Hamad
+3242,"Andrews, Florida"
+3243,"Andrews, FL"
+3244,Veinticinco de Mayo
+3245,"Veinticinco de Mayo, Buenos Aires"
+3246,"25 de Mayo, Buenos Aires"
+3247,"Norfolk County, Ontario"
+3248,"Norfolk, ON"
+3249,"Norfolk, Ontario"
+3250,Gimma
+3251,Jima
+3252,Jimma Special Town
+3253,"Pickering, ON"
+3254,"Pickering, Ontario"
+3255,Wolborz
+3256,Torreon
+3257,Steinau
+3258,Dajtki
+3259,"Van, Turkey"
+3260,Bitlis City
+3261,Simla
+3262,Queen of Hills
+3263,Xinjing
+3264,Landsberg an der Warthe
+3265,Puerto de Ordaz
+3266,"Chalatenango, Chalatenango"
+3267,Tunuyan
+3268,Philippeville
+3269,Bad Königsdorff-Jastrzemb
+3270,Sebastia
+3271,Sebasteia
+3272,Ennaḍor
+3273,Masyad
+3274,"Gisenyi, Rwanda"
+3275,city of rubavu
+3276,Tacuarembo
+3277,Bohinj Basin
+3278,Roavvenjárga
+3279,Roavenjarga
+3280,Roavenjárga
+3281,Roavvenjarga
+3282,Ruäʹvnjargg
+3283,Ruavinjarga
+3284,Ruávinjargâ
+3285,Sangolqui
+3286,"Bellair-Meadowbrook Terrace, FL"
+3287,"Bellair-Meadowbrook Terrace, Florida"
+3288,Michalova
+3289,Michalowo
+3290,Michaleve
+3291,Michalovas
+3292,Michalowo-Niezbudka
+3293,Michałowo-Niezbudka
+3294,Mihalovo
+3295,Mikhalovah
+3296,Nezbodka
+3297,Givat Zeev
+3298,Saravan
+3299,"Salavan, Laos"
+3300,"Saravan, Laos"
+3301,Magdala
+3302,Calpee
+3303,Mint of Sidyma
+3304,Dudurga Asari
+3305,Yehuda
+3306,Juda / Jude
+3307,Juttah
+3308,Yutta
+3309,Zamora (Ecuador)
+3310,Zamora de los Alcaides
+3311,"Zamora, Ecuador"
+3312,Bielsko-Biala
+3313,Aintab
+3314,Ain-Tab
+3315,Antep
+3316,Abb
+3317,San Jose de Chiquitos
+3318,Al ‘Ayzarīyah
+3319,Al 'Eizariya
+3320,Yirga Alem
+3321,Yirgalem
+3322,Hacıqabul
+3323,Hajiqabul
+3324,Salcedo
+3325,Aneho
+3326,Anèho
+3327,Great City of the South
+3328,Kampung Pasir Udang
+3329,Thākhǣk
+3330,San Martin de los Andes
+3331,"Rybnik, Silesian Voivodeship"
+3332,Dvarika
+3333,Dvarka
+3334,Mji wa Shinyanga
+3335,Limbé
+3336,Kupiskis
+3337,San Cristobal
+3338,Sammundri
+3339,San Nicolas de los Arroyos
+3340,"Maryborough, Queensland"
+3341,"Maryborough, Queensland, Australia"
+3342,Janakpur
+3343,Janak Pur
+3344,Janakpur Dham
+3345,Janakpur Upmahanagarpalika
+3346,Janakpurdham Upmahanagarpalika
+3347,"Janakpurdham, Province No. 2, Nepal"
+3348,Hohensalza
+3349,Jungbreslau
+3350,Baligram (old name)
+3351,"Winkler, Manitoba"
+3352,"Winkler, MB"
+3353,Mbour
+3354,Reydarfjordur
+3355,Stykkisholmur
+3356,Sveitarfélagið Stykkishólmur
+3357,Pluzine
+3358,Shamkhor
+3359,Annenfeld
+3360,Shamkir
+3361,Soleczniki
+3362,Grojec
+3363,"Knobel, AR"
+3364,"Knobel, Arkansas"
+3365,Kampong Speu
+3366,Malaut
+3367,City of Mollendo
+3368,Kedabek
+3369,Budionnivka
+3370,Novomykolaivska
+3371,Neumark an der Pilitza
+3372,Nowe Miasto nad Pilicą (Poland)
+3373,Marandellas
+3374,Yasinovataya
+3375,Salvaleón de Higüey
+3376,Vartashen
+3377,Nawab Shah
+3378,Chiniotis
+3379,Qax
+3380,"Cold Lake, AB"
+3381,"Cold Lake, Alberta"
+3382,Gubadli
+3383,Qubadli
+3384,"Owen Sound, ON"
+3385,"Owen Sound, Ontario"
+3386,Cluj
+3387,Kluyzenburg
+3388,Kluž
+3389,Kluzh
+3390,Kolozhvar
+3391,Kolozvar
+3392,Muang Kone
+3393,Muang Kuan
+3394,Napoca
+3395,Casnewydd
+3396,Newport-on-Usk
+3397,"Newport, Gwent"
+3398,"Newport, Monmouthshire"
+3399,"Newport, South Wales"
+3400,Schwiebus
+3401,Swiebodzin
+3402,Schönau an der Katzbach
+3403,Varena
+3404,Naujoji Akmene
+3405,Thiruppur
+3406,Tirupur
+3407,"Rivadavia, Salta"
+3408,"Portage la Prairie, Manitoba"
+3409,"Portage la Prairie, MB"
+3410,"Bakel, Senegal"
+3411,Ketmaldy
+3412,Banda del Rio Sali
+3413,Banpo Site
+3414,Beuthen
+3415,Beuthen in Oberschlesien
+3416,Miškovec
+3417,Neumarkt in Schlesien
+3418,Schweidnitz
+3419,Snaefellsbaer
+3420,Patreksfjordur
+3421,Patrix Fjord
+3422,Basim
+3423,Wasim
+3424,Vasim
+3425,Vatsagulma
+3426,Wāshīm
+3427,Sakeb
+3428,"Swan Hill, Victoria"
+3429,"Swan Hill, Victoria, Australia"
+3430,"Apolo, La Paz"
+3431,Sivas City
+3432,Samassia
+3433,Wenden
+3434,Shadova
+3435,Szadów
+3436,Harbor Island
+3437,Eleuthera & Harbour Island
+3438,Harbour Island Bahamas
+3439,"Harbour Island, Bahamas"
+3440,Sulukta
+3441,Site of Qin Capital of Xianyang
+3442,Site of Qin Palace at Xianyang
+3443,Asientos
+3444,Ar-Rusayfah
+3445,Ar-Russeifa
+3446,Rusayfah
+3447,San Juan Bautista de Sangolquí
+3448,Rîşcani
+3449,Chócue
+3450,Chokwé
+3451,Taibeh
+3452,Taybeh
+3453,Tayibe
+3454,Tayibeh
+3455,City of Brighton and Hove
+3456,The City of Brighton and Hove
+3457,Akmene
+3458,Wielun
+3459,Kel'tse
+3460,Kel'tsy
+3461,Kelts
+3462,Keltz
+3463,Kilts
+3464,Kiltz
+3465,Khachmaz
+3466,Mergui
+3467,Tavoy
+3468,Nurek
+3469,Kolberg
+3470,Colberg
+3471,Kolobrzeg
+3472,Mwanza City
+3473,Waldenburg
+3474,Davachi
+3475,Suhag
+3476,Sawhaj
+3477,Suhaj
+3478,Shamakhy
+3479,Shamakha
+3480,Tete City
+3481,Husi
+3482,Huşi
+3483,Hussburg
+3484,Huszvaros
+3485,Huszváros
+3486,Akwa Akpa
+3487,Canaan City
+3488,Stone Town of Zanzibar
+3489,Mji Mkongwe
+3490,Phuket Town
+3491,Phuket City Municipality
+3492,"Bo, Sierra Leone"
+3493,Sokode
+3494,Bandar
+3495,Masulipatnam
+3496,Masulipatam
+3497,Masulipathnam
+3498,Ruda in Oberschlesien
+3499,Cill Chainnigh
+3500,Namp'o
+3501,Nampho
+3502,Nampho City
+3503,Nampho-si
+3504,Nampo-si
+3505,"Orillia, ON"
+3506,"Orillia, Ontario"
+3507,Ksar Sghir
+3508,Aït Melloul
+3509,Ayt Mallūl
+3510,Sergiopol
+3511,Ayakoz
+3512,Jabrail
+3513,Jebrail
+3514,Jebrayil
+3515,Totonicapan
+3516,Olite
+3517,Erriberri
+3518,Chaoge
+3519,Shibarghan
+3520,Sheberghān
+3521,Shebirghan
+3522,Shibirghan
+3523,"found in northern province,in gicumbi district"
+3524,Širvintai
+3525,Svencioneliai
+3526,Bärwalde in Pommern
+3527,Românești
+3528,Romanovca
+3529,"Bathurst, NB"
+3530,"Bathurst, New Brunswick"
+3531,"Bay Hill, FL"
+3532,"Bay Hill, Florida"
+3533,"Bay Pines, FL"
+3534,"Bay Pines, Florida"
+3535,Balize
+3536,Dombrowa
+3537,Ruda
+3538,Ruda Ślionska
+3539,Lad Karanja
+3540,Zaklikow
+3541,Zaklikuw
+3542,Sei'un
+3543,Magkoufana
+3544,Rupar
+3545,Ropar
+3546,Shepietowo
+3547,"Knobel, AK"
+3548,Elbing
+3549,Plock
+3550,Hindenburg
+3551,Hindenburg/Oberschlesien
+3552,Zobrze
+3553,Chorzow
+3554,Königshütte
+3555,Peć
+3556,Pejë
+3557,"Chatham-Kent, ON"
+3558,"Chatham-Kent, Ontario"
+3559,Municipality of Chatham-Kent
+3560,"Bayfield, WI"
+3561,"Bayfield, Wisconsin"
+3562,City of Bayfield
+3563,"Bayport, FL"
+3564,"Bayport, Florida"
+3565,"Bayshore Gardens, FL"
+3566,"Bayshore Gardens, Florida"
+3567,Baia Farta
+3568,años de Agua Santa
+3569,Baños (Ecuador)
+3570,"Banos, Ecuador"
+3571,"Baños, Ecuador"
+3572,Zychlin
+3573,Sychlin
+3574,Szichlin
+3575,Zakhlin
+3576,Zekhlin
+3577,Zhichlin
+3578,Zhikhlin
+3579,Zichlin
+3580,Zshikhlin
+3581,Zykhlin
+3582,Agia Paraskevi Attica
+3583,"Agia Paraskevi, Attica"
+3584,Marsa Matrouh
+3585,Sancti Spiritus
+3586,Espiritu Santo
+3587,Isla
+3588,L-Isla
+3589,"Spanish Town, Saint Catherine"
+3590,Villa de la Vega
+3591,Agrinion
+3592,Vrachori
+3593,"Aguadilla, Puerto Rico"
+3594,Aguadilla Municipio
+3595,Aguadilla PR
+3596,"Aguadilla, PR"
+3597,Machupicchu
+3598,Machupicchu Pueblo
+3599,Wadreag Oasis
+3600,Gonayiv
+3601,Vallarta
+3602,Soroka
+3603,Soroky
+3604,Soroke
+3605,Dindugal
+3606,Dindukkal
+3607,Thindukkal
+3608,Salcedo (Ecuador)
+3609,"Salcedo, Ecuador"
+3610,Chelghoum el Aïd
+3611,San Juan de Yapacani
+3612,San Ramon
+3613,"Burton, Texas"
+3614,"Burton, TX"
+3615,"Burton, Washington County"
+3616,Telsiai
+3617,Zanzibar Town
+3618,"Santa Cruz, Jamaica"
+3619,Santa Fe de Yapacani
+3620,Santa Maria de Ipire
+3621,Budardalur
+3622,Paksan
+3623,Mayari
+3624,Labe
+3625,Nikolskiy
+3626,Satbayev
+3627,Mirpurkhas
+3628,PE
+3629,Port Elizabeth
+3630,iBhayi
+3631,Jesus
+3632,"Jesus, Peru"
+3633,"Jesús, Peru"
+3634,Akka
+3635,Akko
+3636,Zabno
+3637,Zhabno
+3638,Saarau
+3639,Trachenberg
+3640,Gorzno
+3641,1942-45 Görzberg
+3642,Naumburg (Bober)
+3643,Naumburg am Bober
+3644,Maydos
+3645,Kara Suu
+3646,Ra's al-'Ayn
+3647,Ras al-Ain
+3648,Tozkhurmato
+3649,la cota 905
+3650,Salama
+3651,City of San Fernando
+3652,"Altoona, FL"
+3653,Malak Wal
+3654,Malakwāl
+3655,Malikwal
+3656,Alumine
+3657,"Thorold, ON"
+3658,"Thorold, Ontario"
+3659,"Alva, FL"
+3660,"Alva, Florida"
+3661,Alitus
+3662,Musumb
+3663,"Moron, Carabobo"
+3664,"Moron, Venezuela"
+3665,Mint of Amantia
+3666,Pacanow
+3667,Umballa
+3668,Strickau
+3669,Strikov
+3670,Strikova
+3671,Strykow
+3672,Strykuv
+3673,City of Education
+3674,City of Flowers
+3675,Skampis
+3676,Tōshien
+3677,Torhan
+3678,Taoyuan City
+3679,"Taoyuan County, Taiwan"
+3680,Tōen
+3681,Toien
+3682,Thô-hn̂g
+3683,Thohng
+3684,Thò-yèn
+3685,Thoyen
+3686,to rhan
+3687,toˇ ienˇ
+3688,Belzhits
+3689,Belzhitse
+3690,Belzhitza
+3691,Belzhyce
+3692,Belzhytze
+3693,Belzyce
+3694,Belzycy
+3695,Bełżycy
+3696,Donegal Town
+3697,Dún na nGall
+3698,Sjapi
+3699,Antibari
+3700,Stari Bar
+3701,Tivar
+3702,Tivari
+3703,Ciego de Avila
+3704,Corcia
+3705,Coriza
+3706,Korça
+3707,Korcia
+3708,as-Samāra
+3709,Es Semara
+3710,Esmara
+3711,Semara
+3712,Berde
+3713,Bhatgaon
+3714,Bhadgaon
+3715,Bhaktapur Municipality
+3716,Bhaktapur Nagarpalika
+3717,Khvapa
+3718,Khwopa
+3719,Akjawajat
+3720,Kattaqoʻrgʻon
+3721,Orheiu
+3722,Orgeev
+3723,Orgeyev
+3724,Orgieev
+3725,Orgiejew
+3726,Orgijow
+3727,Orgijów
+3728,Orhaiv
+3729,Orhein
+3730,Orheyev
+3731,Orhiiv
+3732,Orkey
+3733,Orkhei
+3734,Orkhey
+3735,"Port Colborne, ON"
+3736,"Port Colborne, Ontario"
+3737,"Welland, ON"
+3738,"Welland, Ontario"
+3739,archaeological site of Dvin
+3740,archaeological site of the city of Dvin
+3741,The archaeological site of the city of Dvin
+3742,Sangali
+3743,Concepcion
+3744,City of Macau
+3745,Sangüesa
+3746,Zangoza
+3747,Villa Vaca Guzman
+3748,City of Dundee
+3749,Dùn Dè
+3750,Dùn Dèagh
+3751,juteopolis
+3752,Miramshah
+3753,"Tijuana, Baja California"
+3754,"Tijuana, Mexico"
+3755,Wasa
+3756,Vasa
+3757,Mustasaari
+3758,Mussor
+3759,Nikolainkaupunki
+3760,Nikolaistad
+3761,St Catharines
+3762,Kars City
+3763,Vanda
+3764,Helsingin pitäjä
+3765,Graudenz
+3766,City of Vantaa
+3767,Helsinge
+3768,Helsinge kommun
+3769,Helsingin maalaiskunta
+3770,Helsinki Rural Municipality
+3771,Hull
+3772,Wadi al-Seer
+3773,Wadi as-Seer
+3774,Jaar
+3775,Sonitpur
+3776,Kamin
+3777,Freienwalde
+3778,Freienwalde in Pommer
+3779,Zachan
+3780,Kreuz
+3781,"Gonda, Uttar Pradesh"
+3782,"Bithlo, FL"
+3783,"Bithlo, Florida"
+3784,Odong
+3785,Udong
+3786,Tiebissou
+3787,Florianów
+3788,Preston City
+3789,"Preston, Connecticut"
+3790,"Preston, CT"
+3791,"Barkhamsted, CT"
+3792,"Blackrock, Dublin"
+3793,Kerana
+3794,Kirana
+3795,Kawlax
+3796,Sukkertoppen
+3797,Joniskis
+3798,Port-Francqui
+3799,Turkiston
+3800,Yasi
+3801,Turkestan
+3802,Türkistan
+3803,Hazrat-i Turkestan
+3804,San Joaquin
+3805,Guayaramerin
+3806,Payta
+3807,Porth Quito
+3808,Kadian
+3809,Qadian Dar-ul-Aman
+3810,Qadian Darul Aman
+3811,Qadiyan
+3812,"Steinbach, Manitoba"
+3813,"Steinbach, MB"
+3814,Wazīrābād
+3815,Jhang Maghiāna
+3816,Jhang Sadar
+3817,Jhang Sadr
+3818,‘Akká
+3819,St. Jean d'Acre
+3820,Yaguaru
+3821,Yirgachefe
+3822,San Antonio del Tachira
+3823,Haasal por
+3824,Mengomeyen
+3825,Bichabichan
+3826,Biyabiyan
+3827,Tepezala
+3828,Tonk
+3829,Mărculeşti
+3830,Dehagh
+3831,Sharan
+3832,"Beverly Hills, FL"
+3833,"Beverly Hills, Florida"
+3834,Vilkaviški
+3835,Tuggurt
+3836,Wadreag
+3837,"Lautoka, Ba"
+3838,"Lautoka, Fiji"
+3839,"Chiang Rai, Thailand"
+3840,Chiang Rai City Municipality
+3841,Sariyer
+3842,"Sarıyer, Istanbul"
+3843,Bielau
+3844,Langenbielau
+3845,Caaguazú
+3846,Caaguazu District
+3847,Jabalipura
+3848,Jalor
+3849,Iionpoor
+3850,Jaunapura
+3851,Jionpoor
+3852,Juanpore
+3853,"Grafton, New South Wales"
+3854,"Grafton, New South Wales, Australia"
+3855,Hveragerdi
+3856,Yardimli
+3857,Yardymly
+3858,Gallway T.
+3859,Gallway Town
+3860,Galway City
+3861,Izmit
+3862,Ismid
+3863,Ismit
+3864,Nicomedia
+3865,Al-Maabadah
+3866,"Norwich, England"
+3867,"Norwich, Norfolk"
+3868,Beni-souef
+3869,"Agogo, Ghana"
+3870,Disūq
+3871,"Wagga Wagga, New South Wales"
+3872,"Wagga Wagga, NSW"
+3873,"Wangaratta, Victoria"
+3874,"Wangaratta, Victoria, Australia"
+3875,Jeltsch-Laskowitz
+3876,Seitenberg
+3877,an-Nāṣira
+3878,Naṣrath
+3879,Natzrat
+3880,"Galcaio, Galkayo"
+3881,Que Que
+3882,Umtali
+3883,Oda
+3884,Khankandi
+3885,Khankendy
+3886,Stepanakert
+3887,Vararakn
+3888,Xankendi
+3889,Gallway
+3890,"Trujillo, Venezuela"
+3891,Haibak
+3892,Aībak
+3893,Rurki
+3894,Cabo
+3895,San Lucas
+3896,San Luis de Otavalo
+3897,Tupambae
+3898,Koupela
+3899,"Santiago, Cuba"
+3900,Nemencine
+3901,Muş City
+3902,Jhelam
+3903,Blazhowa
+3904,Gazipur City
+3905,"Gazipur, Dhaka Division"
+3906,"Rajgarh, Madhya Pradesh"
+3907,"Rajgarh, Rajgarh district"
+3908,Ourossogui
+3909,Pardes Hanna Karkur
+3910,Vilcas Huaman
+3911,Vilcas Huamán
+3912,Vilcashuaman
+3913,"Pickstown, SD"
+3914,"Pickstown, South Dakota"
+3915,M Cl
+3916,Mar'inka
+3917,"Patterson, LA"
+3918,"Patterson, Louisiana"
+3919,Sabzawar
+3920,Gardēz
+3921,Salona
+3922,Amphissa
+3923,Tingis
+3924,Tangiers
+3925,Tanger
+3926,Tingi
+3927,Tánger
+3928,Tangeri
+3929,Ṭanja
+3930,Ṭanjah
+3931,Tinigi
+3932,Juda
+3933,Whydah
+3934,Fort Jameson
+3935,Gbelo
+3936,"Kennebec, SD"
+3937,"Kennebec, South Dakota"
+3938,El Roble de Puntarenas
+3939,Barkoisi
+3940,"Issia, Ivory Coast"
+3941,Chalas
+3942,Chillas
+3943,Ugledar
+3944,Dundo-Chitato
+3945,Mısrate
+3946,Şırnak City
+3947,Meran
+3948,"Hull, England"
+3949,"Hull, Yorkshire"
+3950,Kingston-upon-Hull
+3951,"Carrollton, Texas"
+3952,"Carrollton, TX"
+3953,Yin Xu
+3954,archaeological site of Yin Xu
+3955,Ruins of Yin
+3956,Yin Ruins
+3957,Srihatta nagara
+3958,The city of Srihatta
+3959,Sylhet Mahanagar
+3960,Sylhet town
+3961,Kunow
+3962,Lähn
+3963,Lehnhaus
+3964,Kosow Lacki
+3965,"Józefów, Biłgoraj County"
+3966,Juzefuw
+3967,Nepalganj
+3968,Nepalgunj Upmahanagarpalika
+3969,"Wolverhampton, England"
+3970,"Wolverhampton, Staffordshire"
+3971,"Wolverhampton, United Kingdom"
+3972,"Wolverhampton, West Midlands"
+3973,Kobane
+3974,Kobani
+3975,عين العرب
+3976,Kobanî
+3977,St Kitts
+3978,St. Kitts
+3979,Saint Catharines
+3980,"Moncton, NB"
+3981,"Moncton, New Brunswick"
+3982,Sulechow
+3983,Züllichau
+3984,Masuku
+3985,Besiktas
+3986,Payo Obispo
+3987,Wagga
+3988,Tippi
+3989,Chanab Nagar
+3990,Chenab Nagar
+3991,Nawan Qadian
+3992,Chak Dhaggian
+3993,Chiquian
+3994,"Pembroke, ON"
+3995,"Pembroke, Ontario"
+3996,Kotzenau
+3997,Cheingtung
+3998,Chiang Tung
+3999,Kengtong
+4000,Kyaingtong
+4001,Pôłplëno
+4002,Gurue
+4003,Vila Junqueiro
+4004,Linde
+4005,Groß Born
+4006,Petro-Alexandrovsk
+4007,Petroalexandrovsk
+4008,"Patras, Greece"
+4009,Patra
+4010,Mint of Patrae
+4011,Patrae
+4012,Patrai
+4013,"Frankston, Victoria"
+4014,"Frankston, Victoria, Australia"
+4015,Oyala
+4016,Mint of Thespiae
+4017,Ganchesty
+4018,Hâncești
+4019,Kotovsk
+4020,Kotovskoye
+4021,MZD
+4022,Muzafarabad
+4023,Muzaffar Abad
+4024,Burreli
+4025,City of Whispering Monuments
+4026,Sault Ste Marie
+4027,"Sault Sainte Marie, Ontario"
+4028,"Sault Ste. Marie, ON"
+4029,Bulqiza
+4030,"Bethany, Connecticut"
+4031,"Bethany, CT"
+4032,Jagüey
+4033,Hala'ib
+4034,"Mirpur, Azad Kashmir"
+4035,"Mirpur, Kashmir"
+4036,"Mirpur, Pakistan"
+4037,New Mirpur City
+4038,Hub Chowki
+4039,"Hub, Balochistan"
+4040,Kelat
+4041,Qalāt
+4042,Qilat
+4043,Samux
+4044,Nabiaghali
+4045,Nabiaghaly
+4046,Timargara
+4047,Timer Gara
+4048,Rymanow
+4049,"Mastung, Pakistan"
+4050,Shkodrë
+4051,impfondo city
+4052,Hierapolis
+4053,Manbij City
+4054,"Manbij, Aleppo"
+4055,"Manbij, Syria"
+4056,Lomie
+4057,Camana
+4058,Dzüünharaa
+4059,Al-Iskandariya
+4060,Iskanderiyeh
+4061,Sikandariyeh
+4062,Campana city
+4063,"Campana, Argentina"
+4064,"Campana, Buenos Aires"
+4065,city of Campana
+4066,Dareyya
+4067,Dereyya
+4068,Capital of the Bovine Race
+4069,Levitical Capital of Venezuela
+4070,"Mythical, Magical and Legal City"
+4071,The Athens of Venezuela
+4072,The Great Carora
+4073,The Land of the Adored Sun
+4074,Wine Capital of Venezuela
+4075,World Capital of the Guitar
+4076,Kalaiya Upmahanagarpalika
+4077,La Mana
+4078,Sivrisari
+4079,Villa Simon Bolivar
+4080,Calheta
+4081,Marahara
+4082,Marahra
+4083,Marehara
+4084,Merta
+4085,Ybshm / Iboshim
+4086,Đakovica
+4087,"Beyla, Guinea"
+4088,"Dadu, Pakistan"
+4089,"Dadu, Sindh"
+4090,"Puttur, Karnataka"
+4091,Ita
+4092,"San Antonio, Central Department"
+4093,"San Antonio, Paraguay"
+4094,American city
+4095,city in the USA
+4096,US city
+4097,city in the US
+4098,city in US
+4099,city in USA
+4100,city of the United States
+4101,city of the US
+4102,city of the USA
+4103,city of US
+4104,city of USA
+4105,United States city
+4106,USA city
+4107,San Pedro de Cayambe
+4108,"Cedarburg, WI"
+4109,"Cedarburg, Wisconsin"
+4110,City of Cedarburg
+4111,Andkhōy
+4112,Cestos City
+4113,Hedera
+4114,Chedera
+4115,Haderah
+4116,Hdera
+4117,H̱adera
+4118,Grindavik
+4119,Urganch
+4120,Eivissa
+4121,City of Eivissa
+4122,City of Ibiza
+4123,Ibiza City
+4124,Umarkot
+4125,Amarkot
+4126,Biruinţa
+4127,Ghindeşti
+4128,Singera
+4129,Tvarditsa
+4130,Tvardiţa
+4131,Tvarditza
+4132,"Ariha, Idlib"
+4133,Huancane
+4134,Azangaro
+4135,Shopokov
+4136,Yaguaron
+4137,Sali
+4138,Saly Portudal
+4139,Ponthierville
+4140,Prishib
+4141,Geytepe
+4142,Göytäpä
+4143,Göytepe
+4144,Prishibinsk
+4145,Prishibinskoe
+4146,Prishibinskoye
+4147,Prišib
+4148,Neftezavodsk
+4149,Coco
+4150,Puerto Iradier
+4151,Aconibe
+4152,Ciudad de la Carta Magna
+4153,Niefan
+4154,At Tafilah
+4155,At-Tafilah
+4156,Tafileh
+4157,Rawat Bhata
+4158,Kalol INA
+4159,"Kalol, Gandhinagar"
+4160,"Mowa, Chhattisgarh"
+4161,Faridpur City
+4162,"Gracias, Lempira"
+4163,Dembidolo
+4164,Shriwardhan
+4165,Dogbo
+4166,Araba
+4167,Arabba
+4168,Arrabba
+4169,Arrabe
+4170,Adre
+4171,Zway
+4172,Ziway
+4173,At-Tur
+4174,Al-Tur
+4175,Raithu
+4176,Oshogbo
+4177,Oṣogbo
+4178,Bassein
+4179,Pāṛačinār
+4180,Totkai (old name)
+4181,Tutki
+4182,Helendorf
+4183,Khanlar
+4184,Helenendorf
+4185,Daliyat al-Karmel-Isfiya
+4186,Er HaCarmel
+4187,Ir Carmel
+4188,Ir HaCarmel
+4189,Municipio de Yateras
+4190,"Sale, Victoria"
+4191,"Sale, Australia"
+4192,Niceto Perez
+4193,"Santa Rita, Venezuela"
+4194,"Mercedes, Buenos Aires"
+4195,G'ijduvon
+4196,Ghijduwon
+4197,"Big Coppitt Key, FL"
+4198,"Big Coppitt Key, Florida"
+4199,"Big Pine Key, FL"
+4200,"Big Pine Key, Florida"
+4201,Gantsi
+4202,La Asuncion
+4203,"Dunedin, New Zealand"
+4204,"Dunedin, NZ"
+4205,Urfa
+4206,Zarang
+4207,Dobzhyca
+4208,Bust
+4209,Bost
+4210,Lashkargah
+4211,Puli Khumri
+4212,Pol-e Khomri
+4213,Wahran
+4214,Wahrān
+4215,Kolab
+4216,Kulab
+4217,Kolob
+4218,City of Nissage Saget
+4219,Williamtown
+4220,Willemtown
+4221,Selenice
+4222,Jyvaskyla
+4223,"Exeter, Devon"
+4224,"Exeter, England"
+4225,Duran
+4226,Eloy Alfaro
+4227,Durán (Ecuador)
+4228,"Durán, Ecuador"
+4229,"Beaver Falls, PA"
+4230,"Beaver Falls, Pennsylvania"
+4231,"Cornus, Sardinia"
+4232,Santa Ana de Coro
+4233,Banjaluka
+4234,Old Sarai
+4235,Aktjubinsk
+4236,Aktubinsk
+4237,Aktyubinsk
+4238,Aqtobe
+4239,Taluqan
+4240,Ṫālaqān
+4241,Taleqan
+4242,Ṫāleqān
+4243,Ṫāluqān
+4244,Mszczonow
+4245,Guryev
+4246,Uralsk
+4247,Imakia
+4248,Imakiya
+4249,Imekia
+4250,Jamisch
+4251,Pavldar
+4252,Yamakkiyya
+4253,Yimakiya
+4254,Yimäkiya
+4255,Khakan Kimak
+4256,Khakan-Kimak
+4257,Ferghana
+4258,Farghana
+4259,Farghona
+4260,New Margelan
+4261,Novi Margelan
+4262,Schwarzenau (Posen)
+4263,Edinets
+4264,Edintsy
+4265,Yedintsy
+4266,Alkosh
+4267,Alqush
+4268,"Dandenong, Victoria"
+4269,"Dandenong, Victoria, Australia"
+4270,HU-SF
+4271,Çeltik
+4272,Mazar e Sharif
+4273,Mazar i Sharif
+4274,Mazar-e-Sharif
+4275,Mazari-Sharif
+4276,Quaraghandy
+4277,Chimkent
+4278,Chiva
+4279,Xiva
+4280,Iğdır City
+4281,Karagandy
+4282,Qaraghandy
+4283,Irbil
+4284,Arbela
+4285,Arbil
+4286,Hawler
+4287,Hewler
+4288,Cutha
+4289,Gudua
+4290,Tell Ibrahim
+4291,"Khanna, Ludhiana"
+4292,"Khanna, Punjab"
+4293,Oume
+4294,Wolkite
+4295,Pechaver
+4296,Pekhawar
+4297,Pesháwar
+4298,Peshawer
+4299,Peshawur
+4300,Selcuk
+4301,"Peekskill, New York"
+4302,"Peekskill, NY"
+4303,Hand Loom City
+4304,Tawa
+4305,Huining Prefecture
+4306,Huiningfu
+4307,Hui-ning
+4308,Hui-ning Fu
+4309,Hui-ning Prefecture
+4310,Hui-ning-fu
+4311,Huining Fu
+4312,Etawa
+4313,Ettaia
+4314,Ettawa
+4315,PG
+4316,P.G.
+4317,"Bloomingdale, FL"
+4318,"Bloomingdale, Florida"
+4319,Orrhoe
+4320,Sanliurfa
+4321,Bur Said
+4322,al-Madīna al-Bāsila
+4323,Būr Saʿīd
+4324,Aregua
+4325,Salto del Guaira
+4326,San Pedro de Ycuamandiyu
+4327,City and Borough of Yakutat
+4328,"Yakutat, Alaska"
+4329,"Yakutat, AK"
+4330,Jalal-Abad
+4331,Stoke
+4332,The Potteries
+4333,Santa Elena (Ecuador)
+4334,Santa Elena Ecuador
+4335,"Santa Elena, Ecuador"
+4336,Erzingan
+4337,Erzincan City
+4338,Elopura
+4339,Jesselton
+4340,Nature Resort City
+4341,Schwintzen
+4342,Shventsian
+4343,Shvintzion
+4344,Shvyentsiani
+4345,Shvyetsiani
+4346,Svencionys
+4347,Svencionyz
+4348,Svenciuone
+4349,Švėnčiuonē
+4350,Svenciuonis
+4351,Švėnčiuonis
+4352,Svenconi
+4353,Švenčoņi
+4354,Sventsian
+4355,Sventsiany
+4356,Sventzion
+4357,Svianciany
+4358,Śvianciany
+4359,Svintzian
+4360,Swenziany
+4361,Swieciany
+4362,Święciany
+4363,"Oranjestad, Aruba"
+4364,Misratah
+4365,Misurata
+4366,Misuratah
+4367,M'Banza Kongo
+4368,Mbanza Congo
+4369,M'banza Congo
+4370,M'Banza Congo
+4371,M'banza Kongo
+4372,M'banza-Congo
+4373,M'Banza-Congo
+4374,M'Banza-Kongo
+4375,Mabanza Congo
+4376,Mabanza Kongo
+4377,Mabanza-Congo
+4378,Mabanza-Kongo
+4379,Mbanza Kongo
+4380,Mbanza-Congo
+4381,Mbanza-Kongo
+4382,S. Salvador
+4383,S. Salvador de Congo
+4384,S. Salvador del Congo
+4385,S. Salvador do Congo
+4386,"S. Salvador, Angola"
+4387,San Salvador de Congo
+4388,San Salvador del Congo
+4389,"San Salvador, Angola"
+4390,Sao Salvador do Congo
+4391,São Salvador do Congo
+4392,"Sao Salvador, Angola"
+4393,"São Salvador, Angola"
+4394,Uniejow
+4395,Limerick City
+4396,Limmerick
+4397,Limrick
+4398,Luimneach
+4399,الكفرة
+4400,Mint of Tarsus
+4401,Kökshetaū
+4402,Valasai
+4403,Valasu
+4404,Ganganagar
+4405,Taldyqorghan
+4406,Taldykorgan
+4407,Bernstadt an der Weide
+4408,Bernstadt in Schlesien
+4409,Kermo
+4410,Ge'ermu
+4411,ge'ermu shi
+4412,Geermu
+4413,Golmot
+4414,Golmud Shi
+4415,Ke-erh-mu
+4416,Liopesi
+4417,Dom
+4418,Yesil
+4419,"Moca, Dominican Republic"
+4420,"Moca, Espaillat Province"
+4421,Norresundby
+4422,Khanabad
+4423,Pak Pattan
+4424,Pakpatan
+4425,D. I. Khan
+4426,Ḍera Ismaīl K͟hān
+4427,DI Khan
+4428,Bahawal Nagar
+4429,Rojhanwali
+4430,Khushāb
+4431,Port Lyautey
+4432,San Pedro de Riobamba
+4433,Amuda
+4434,Amouda
+4435,Amudah
+4436,"Emery, UT"
+4437,"Emery, Utah"
+4438,Cupira
+4439,Dembeni
+4440,Diaobe-Kabendou
+4441,Divodurum
+4442,Divodorum
+4443,"Pampatar, Margarita Island"
+4444,El Aioun Sidi Mellou
+4445,Laayoune Sidi Mellouk
+4446,"El Hatillo, Miranda"
+4447,Palm City
+4448,"Palm Springs, California"
+4449,"Palm Springs, CA"
+4450,Groß Strehlitz
+4451,Großstrehlitz
+4452,Madgaon
+4453,Margão
+4454,Fushe-arrez
+4455,Fushë-Arrëz (Albania)
+4456,Faya
+4457,Somnath
+4458,Viraval
+4459,Somnath Veraval
+4460,Verawal
+4461,Shavel
+4462,Šiaulių
+4463,Šauļi
+4464,Schaulen
+4465,Schavli
+4466,Shaulyai
+4467,Shavl
+4468,Shavli
+4469,Shawli
+4470,Shiaulai
+4471,Šiaulē
+4472,Siauliai
+4473,Silaliai
+4474,Szawle
+4475,Blaskogabyggd
+4476,Blonduos
+4477,Dangriga Town
+4478,Chingleput
+4479,Chengalpet
+4480,Bocas Town
+4481,"Bol, Chad"
+4482,Bolungarvik
+4483,Marash
+4484,Germanikeia
+4485,Germanicia Caesarea
+4486,Kahramanmaras
+4487,Kahramanmarash
+4488,Mar'ash
+4489,Maraş
+4490,Markash
+4491,Markasi
+4492,Marqasi
+4493,Biran
+4494,Sokolów Malopolski
+4495,Ulanow
+4496,"Freeport, The Bahamas"
+4497,Phitsanulok City Municipality
+4498,Saltus
+4499,As Salt
+4500,Kambar
+4501,Kambar Ali Khan
+4502,Landverove
+4503,Landwarów
+4504,Landwerau
+4505,Ландварово
+4506,Ляндварова
+4507,לאַנדוועראָווע
+4508,"New Amsterdam, Guyana"
+4509,Krzōnowice
+4510,Sis
+4511,Freystadt
+4512,Freystadt in Schlesien
+4513,ihihihih
+4514,Banska Bystrica
+4515,Qusdar
+4516,Quṣdār
+4517,Ahmadpur East
+4518,Ahmadpur Sharqia
+4519,Ahmedpur Sharqah
+4520,Ahmedpur Sharqia
+4521,Chishtian Shareef
+4522,Chishtian Sharif
+4523,Vihari
+4524,Wah Cantt
+4525,M B.Din
+4526,M.B.Din
+4527,Mandi Baha ud Din
+4528,Mandi Baha-ud-din
+4529,MB.Din
+4530,Khānewāl
+4531,Kot Adu
+4532,گوجرہ
+4533,Dhaulpur
+4534,go
+4535,Ain El Aouda
+4536,Khayrpur
+4537,Dhagaxbuur
+4538,Yaynangyoung
+4539,Simpa
+4540,Winnebah
+4541,Vinnebe
+4542,Catio
+4543,"Man, Ivory Coast"
+4544,Dankpur
+4545,Alashehr
+4546,Kelat-I-Ghilzai
+4547,Qalati Ghilji
+4548,Qalāti Ghilzay
+4549,Qalāti Khaljī
+4550,Qalāti Zābul
+4551,Nibork
+4552,Neidenburg
+4553,Nīdaspils
+4554,Baytuniya
+4555,Beituniya
+4556,Beitunya
+4557,Betounia
+4558,Bituniya
+4559,Bitunya
+4560,Mancora
+4561,Erdenebulgan sum
+4562,Andalgala
+4563,Cidade do Maio
+4564,Kokan
+4565,Khokand
+4566,Cocand
+4567,Kokaun
+4568,Qo'qon
+4569,Qo‘qon
+4570,Qoqon
+4571,Nókis
+4572,Нөкис
+4573,Scucina
+4574,Ščucina
+4575,Stitshin
+4576,Stuchin
+4577,Talkh Ab
+4578,Schönsee
+4579,Ṣalālah
+4580,El Amparo de Apure
+4581,Jaén (Peru)
+4582,Jaén de Bracamoros
+4583,"Jaén, Peru"
+4584,KT
+4585,Ta Dikko
+4586,Mansfield City
+4587,"Mansfield, Connecticut"
+4588,"Mansfield, CT"
+4589,Palmyra
+4590,Tadmor
+4591,Tudmur
+4592,Bildudalur
+4593,Grottkau
+4594,Grodkow
+4595,Besztercebánya
+4596,Neusohl
+4597,Zámostí
+4598,Zamosc
+4599,Zamoscia
+4600,Zamose
+4601,Zamoshch
+4602,Zamoshtch
+4603,Zamoshtsh
+4604,Zamost'
+4605,Zamost'ye
+4606,Zamosti
+4607,Zamostia
+4608,Zamostie
+4609,"Doraha, Ludhiana"
+4610,Birak
+4611,Biraq
+4612,Pillibhit
+4613,Porth Villamil
+4614,Hankow
+4615,Han-kou
+4616,Han-kou Shih
+4617,Han-kow
+4618,Hankou City
+4619,Hankou District
+4620,Hankou Municipality
+4621,Hankou Qu
+4622,Hankou Shi
+4623,Hankou Town
+4624,Hankou Zhen
+4625,Pa-An
+4626,Wrecsam
+4627,"Wrexham, Wales"
+4628,Frauenburg
+4629,Castrum Dominae Nostrae
+4630,Ryswick
+4631,Odienne
+4632,Denguele
+4633,Guayana City
+4634,Astrida
+4635,Huye
+4636,"Las Parejas, Argentina"
+4637,"Las Parejas, Santa Fe"
+4638,Hoshiārpur (India)
+4639,Genitsa
+4640,Wolomin
+4641,Königswalde
+4642,Ibarra (Ecuador)
+4643,"Ibarra, Ecuador"
+4644,San Miguel de Ibarra
+4645,Czińsbarg
+4646,Königsberg in der Neumark
+4647,Oberglogau
+4648,Durg (India)
+4649,"Cornwall, ON"
+4650,"Cornwall, Ontario"
+4651,Playas
+4652,General Villamil Playas
+4653,Villamil Playas
+4654,Agere Maryam
+4655,Bule Hora
+4656,Puerto Piritu
+4657,Sha'biyyāt Maṣfūt
+4658,Masfut
+4659,Maşfūt
+4660,Maṣfūṭ
+4661,Sha'biyyāt Maşfūt
+4662,Oletta
+4663,Mettu
+4664,Gubbe
+4665,Jubbe
+4666,Jubbeh
+4667,Kanitelegue
+4668,Kaniene
+4669,Kantelegue
+4670,Katiere
+4671,Kemise
+4672,"Kobo, Ethiopia"
+4673,Kofiple
+4674,Kouassi-Blekro
+4675,Kounkane
+4676,Kebemer
+4677,Vela de Coro
+4678,Linguere
+4679,Taunsa Sharef Taunsa
+4680,Pasrūr
+4681,Rato Dero
+4682,Sambriāl
+4683,Shāhdādpur
+4684,Shakar Garh
+4685,Lople
+4686,Lossingue
+4687,Santiago de Machachi
+4688,Makenene
+4689,Malavali
+4690,Masara
+4691,Maungdaw township
+4692,"Merewether, New South Wales"
+4693,"Merewether, New South Wales, Australia"
+4694,Meeanee
+4695,Kafr el Battikh
+4696,San Luis de Muisne
+4697,San Luis Gonzaga de Muisne
+4698,San José de Naranjal
+4699,Gbemou
+4700,Guinguineo
+4701,"Chezala, Tunisia"
+4702,Mitsamihuli
+4703,Setit Humera
+4704,Gore
+4705,"Goré, Chad"
+4706,Jardin America
+4707,"Grenville, Grenada"
+4708,Maipu
+4709,Garthapuri
+4710,Kirjat Bialik
+4711,Kiryat-Bialik
+4712,Maalot Tarshicha
+4713,Maalot Tarshiha
+4714,Maalot Tarshikha
+4715,Qiryat Yam
+4716,l
+4717,Guanipa
+4718,El Tigrito
+4719,San Sebastian
+4720,Finchawa
+4721,Fikke
+4722,Fort-Lamy
+4723,Gursum
+4724,Sehwan Sharif
+4725,"Bell, OK"
+4726,Mizan Teferi
+4727,Mohouele
+4728,Fatehjang
+4729,KRK
+4730,City of Containers and Leather
+4731,City of Leather and Containers
+4732,Kot Rada Kishan
+4733,Kot Rādha Kishan
+4734,Wari
+4735,Meagui
+4736,Medina Yoro Foulah
+4737,Nedjo
+4738,Nejjoo
+4739,Nguekhokh
+4740,Niangboue
+4741,Niangboue riviere
+4742,Niempurgue
+4743,Ščučina
+4744,Shchuchin
+4745,Scucinas
+4746,Ščučinas
+4747,Shtutzin
+4748,Szczuczyn Białostocki
+4749,Szczuczyn Mazowiecki
+4750,Naqādah
+4751,Commune de Allada - Bénin
+4752,Commune of Allada
+4753,"Ovacık, Tunceli"
+4754,Qiryat Atta
+4755,Santa Barbara del Zulia
+4756,Santa Rosa (Ecuador)
+4757,Santa Rosa. Ecuador
+4758,Sapone
+4759,Serikin Town
+4760,Shahbazpur Town
+4761,City of Tokyo
+4762,Tōkyō
+4763,Eastern Tokyo
+4764,La Villa
+4765,Celendin
+4766,Contumaza
+4767,Julcan
+4768,Huaytara
+4769,City of Requena
+4770,Viru
+4771,"Saidpur, Bangladesh"
+4772,"Saidpur, Rangpur Division"
+4773,Saiyadpur
+4774,Illawi
+4775,Ouende-Kouassikro
+4776,Ouelle
+4777,Hanamkonda
+4778,Alattio
+4779,Áltá
+4780,Tiger City
+4781,Lamanten
+4782,Lamentin
+4783,Lanmanten
+4784,Kefar Sava
+4785,Kfar Sava
+4786,Bet Shemesh
+4787,al-ʿAfūla
+4788,"Osgood, ND"
+4789,"Osgood, North Dakota"
+4790,Isoko north
+4791,Pailin District
+4792,Palestina
+4793,"Ballia, Uttar Pradesh"
+4794,Nawabganj (town)
+4795,Nawabgonj (town)
+4796,"Port Arthur, Ontario"
+4797,Santiago de Quero
+4798,Al Qanāţir al Khayrīyah
+4799,Sacatepequez
+4800,Garita de Moche
+4801,Puerto de Salaverry
+4802,Salaverry port
+4803,"Salt Ash, New South Wales"
+4804,"Salt Ash, New South Wales, Australia"
+4805,San Miguel (Bolivar)
+4806,San Miguel (Bolívar)
+4807,San Miguel de Bolivar
+4808,San Miguel de Bolívar
+4809,"San Miguel, Bolivar"
+4810,"San Miguel, Bolívar"
+4811,"Hillsborough, Carriacou"
+4812,Gelgaudischken
+4813,Gelgudischken
+4814,Giełgudyszki
+4815,Coronel Brandsen
+4816,"Orlando, OK"
+4817,Boalsert
+4818,Abasan al-Kabera
+4819,A’basan al Kabira
+4820,Denbi Mekane Selam
+4821,San Nicolás
+4822,City Mendoza
+4823,City Mendoza (Peru)
+4824,Ciudad Mendoza
+4825,Ciudad Mendoza (Perú)
+4826,Mendoza (Amazonas)
+4827,Alpurai
+4828,الپوری
+4829,Mīrpur Māthelo
+4830,Pasaje de las Nieves
+4831,Poniakele
+4832,Qara
+4833,Quriyat
+4834,Kanal Municipality
+4835,Kanal ob Soči Municipality
+4836,Ross Bethio
+4837,Rio Chico
+4838,Santa Cruz de Los Taques
+4839,Santa Lucia
+4840,"Star, Mississippi"
+4841,"Star, MS"
+4842,"Saraya, Senegal"
+4843,Felege Neway
+4844,Tiberius
+4845,Mint of Tiberias
+4846,Tiveria
+4847,Tverya
+4848,"Amber, India"
+4849,"Amer, India"
+4850,Santiago de Píllaro
+4851,"Bosques, Buenos Aires"
+4852,General Plaza
+4853,"Guaymallen, Mendoza"
+4854,Bucovăţ
+4855,28 de Mayo
+4856,Veintiocho de Mayo
+4857,Yacuambi
+4858,Beth-shean
+4859,Qiryat Bialik
+4860,"Lambton Shores, ON"
+4861,"Lambton Shores, Ontario"
+4862,Sidi Bouknadel
+4863,Sinthiou Bamambe-Banadji
+4864,Sinematiali
+4865,Skála
+4866,Maţāy
+4867,"Chivacoa, Venezuela"
+4868,Sextantio
+4869,Sextantio (Samian Ware Discovery Site)
+4870,Sextatio
+4871,Soustancion
+4872,Soustantion
+4873,Soutancion
+4874,Abū Tīj
+4875,Tahiraguhe
+4876,Fyzabad
+4877,Faizābād
+4878,Fayzābād
+4879,"Fayzabad, Afghanistan"
+4880,"Fayzabad, Badakhshan"
+4881,Feyzabad
+4882,Köprülü
+4883,Titov Veles
+4884,"Veles, Macedonia"
+4885,Manastir
+4886,Ciudad Cuauhtemoc
+4887,Ciudad Cuauhtémoc
+4888,Cuauhtemoc
+4889,San Antonio de Zaruma
+4890,Villa del Cerro de Oro de San Antonio de Zaruma
+4891,Misdroy
+4892,Crossen
+4893,T'ien-ching
+4894,Tienking
+4895,Palikao
+4896,Tieningboue
+4897,Agnibilekrou
+4898,Natá
+4899,Tenelogo
+4900,"Ureña, Táchira"
+4901,Santiago de Puriscal
+4902,"Santiago District, Puriscal"
+4903,Guiyon
+4904,Waraniene
+4905,Ziedougou
+4906,"Çobanlar, Afyonkarahisar"
+4907,Zakataly
+4908,Zaqatala
+4909,Zarafshan
+4910,Esmeraldas (Ecuador)
+4911,"Esmeraldas, Ecuador"
+4912,San Mateo de las Esmeraldas
+4913,Ayn al-Basha
+4914,Arezzo (Samian Ware Discovery Site)
+4915,Jose Marmol
+4916,"Muñiz, Buenos Aires"
+4917,Soddu Abala
+4918,Feng Tian Fu
+4919,Shengjing
+4920,Qal'a-i-Zal
+4921,Teaoraereke Village
+4922,Tiphsah
+4923,Phrada
+4924,Prophthasia
+4925,Alexandria in Arachosia
+4926,Mint of Alexandria in Arachosia
+4927,Shanghai
+4928,Shanghai (Republic of China)
+4929,"Shanghai Municipality, Republic of China"
+4930,Shanqhae
+4931,Fusi
+4932,Fuqicheng City Ruins
+4933,Shujaabad
+4934,Shuja Abad
+4935,Sinkāt
+4936,Soorab
+4937,Sūrāb
+4938,"Surab, Pakistan"
+4939,עשתרות
+4940,תל עשתרה
+4941,Thazi
+4942,Taraba
+4943,Turaba
+4944,Tarabah
+4945,Turabah
+4946,Turuba
+4947,Pinas
+4948,Valdor
+4949,Valdéz
+4950,"Valdez, Esmeraldas"
+4951,Varggat
+4952,Várggát
+4953,Vuorea
+4954,Villa Jesus Maria
+4955,Idleb
+4956,"Idlib, Syria"
+4957,"Idlib, Idlib"
+4958,"Edlib, Syria"
+4959,"Idleb, Syria"
+4960,"Spotsylvania County, VA"
+4961,"Spotsylvania County, Virginia"
+4962,"Spotsylvania, Virginia"
+4963,Baydhabo
+4964,Mariamabad
+4965,Nobol
+4966,Okemesi-Ekiti
+4967,Oodweyne
+4968,Angra Pequena
+4969,Vlora
+4970,Avlona
+4971,Vlore
+4972,Laurahütte
+4973,Siemianowitz
+4974,Deutsch Piekar
+4975,Scharley
+4976,Shushi
+4977,Panahabad
+4978,"Chhaya, India"
+4979,Iskardu
+4980,Askardo
+4981,Eskerdou
+4982,Plunge
+4983,Wuqro
+4984,"Guy, AK"
+4985,"Guy, AR"
+4986,"Guy, Arkansas"
+4987,Benito
+4988,Mbini (city)
+4989,"Mbini, Equatorial Guinea"
+4990,Río Benito
+4991,San Jose
+4992,"Pullman, WA"
+4993,"Pullman, Washington"
+4994,Wohlau
+4995,"Salisbury, Wiltshire"
+4996,New Sarum
+4997,Fusi City Ruins
+4998,Changan
+4999,Sui Capital of Daxing and Tang Capital of Chang'an
+5000,Tang Chang'an
+5001,"San Ignacio, Perú"
+5002,Luoyang City of the Han–Wei Dynasties
+5003,Taq Taq
+5004,San Lorenzo de Jipijapa
+5005,"Haripur, Pakistan"
+5006,Bagalkote
+5007,Mienkinia
+5008,Tirschtiegel
+5009,"Edd, Eritrea"
+5010,Montgomery (former name)
+5011,Kaedi
+5012,Dean Funes
+5013,"Deán Funes, Córdoba"
+5014,Tolanaro
+5015,Fort Dauphin
+5016,Tolagnaro
+5017,Murzuq
+5018,"Caguas, Puerto Rico"
+5019,Caguax
+5020,Caguas Municipio
+5021,Caguas PR
+5022,"Caguas, PR"
+5023,St. Asaph
+5024,Llanelwy
+5025,Wozniki
+5026,"Jaworzno, Silesian Voivodeship"
+5027,Schulitz
+5028,Pien'sk
+5029,Torrente
+5030,Torez
+5031,Norashen
+5032,Iliich
+5033,Prayāga
+5034,Prayag
+5035,Allahabad
+5036,Batman City
+5037,Ankobar
+5038,City of Mission
+5039,"Mission, BC"
+5040,"Mission, British Columbia"
+5041,Lippehne
+5042,Schönfließ
+5043,Maaslandsluis
+5044,Maeslandsluys
+5045,"Santa Maria, Cape Verde"
+5046,Sandhurst
+5047,"Bendigo, Victoria"
+5048,"Bendigo, Victoria, Australia"
+5049,Porto Amelia
+5050,"Prienai, Kaunas"
+5051,"Prienai, Lithuania"
+5052,Kabarole
+5053,Fort Portal Tourism City
+5054,Tourism City
+5055,San Salvador
+5056,Sao Salvador
+5057,São Salvador
+5058,Alahabad
+5059,Alāhābāda
+5060,Allahābād
+5061,Hellobass
+5062,Helobas
+5063,Ilahabad
+5064,Ilāhābād
+5065,Illahabad
+5066,Prayaga
+5067,Ilahabas
+5068,Alaabade
+5069,Allahabd
+5070,Ust-Kamenogorsk
+5071,Thiruvannamalai
+5072,Tiruvaṇṇāmalai
+5073,Tiruvarunai
+5074,Trinomali
+5075,Mint of Sidon
+5076,Zidon
+5077,Londonderry
+5078,Doire
+5079,Bene Berak
+5080,Bene Beraq
+5081,Bnei Beraq
+5082,Hertselia
+5083,Hertzeliya
+5084,Hertzeliyah
+5085,Herzelia
+5086,Herzeliah
+5087,Herzeliya
+5088,Herzeliyya
+5089,"Salisbury, England"
+5090,Blesum
+5091,Ville de Blois
+5092,Zuckau
+5093,Halbau
+5094,Adıyaman City
+5095,Hısnımansur
+5096,Tirat Karmel
+5097,Al Khalil
+5098,Chora Naxou
+5099,Inzing
+5100,"Keren, Eritrea"
+5101,Sibanicu
+5102,"Sibanicu, Cuba"
+5103,"Sibanicú, Cuba"
+5104,Beni Ensar
+5105,Beni Enzar
+5106,Bni Ansar
+5107,Beylul
+5108,Agdam
+5109,António Enes
+5110,Al-Rustaq
+5111,Berberati
+5112,Bordj Bou Arreridj
+5113,Frederikshab
+5114,Frederikshaab
+5115,Frederikshåb
+5116,Pamiut
+5117,Idindha
+5118,Sitt Zaynab
+5119,Twangste
+5120,Gazadzhak
+5121,Gulistan
+5122,"Jamalpur, Bangladesh"
+5123,عاصف باير بيت ان صريح
+5124,Al Faysaliyah
+5125,kafr s'aad
+5126,Lalmanirhat
+5127,Mian Chunnun
+5128,Münden
+5129,Hannoversch Münden
+5130,Innerness
+5131,Candia
+5132,Iraklion
+5133,Heraclion
+5134,Irakleion
+5135,Kahror Pacca
+5136,Kehror Pacca
+5137,Kehror Pakka
+5138,Lala Musa
+5139,Lāla Musa
+5140,Chūniān
+5141,Khewera
+5142,Suwayfah
+5143,Dibba Al Fujairah
+5144,Ciudad Jardin El Libertador
+5145,Eslāmābād
+5146,"Eslamabad, Dezful"
+5147,"Shahabad, Dezful"
+5148,Ghist
+5149,San Pedro de Pelileo
+5150,Ingeniero Pablo Nogues
+5151,Bŭka
+5152,Ramath-Lehi
+5153,Osaka
+5154,Nanto
+5155,Heijō
+5156,Îlot Norsoup
+5157,"Nyaunglebin, Bago"
+5158,Dog Field
+5159,Ajalon
+5160,Alexandria Orietai
+5161,Alexandria Rhambakia
+5162,Clypea
+5163,Mint of Clypea
+5164,"Bahía Honda, Cuba"
+5165,Jizzax
+5166,Murun
+5167,Moron
+5168,warri
+5169,"Al-Safira, Aleppo"
+5170,"Al-Safira, Syria"
+5171,Al-Safira City
+5172,Qunaitira
+5173,"Morden, Manitoba"
+5174,"Morden, MB"
+5175,"Patan, Gujarat"
+5176,Gawadar
+5177,"Dobra, powiat turecki"
+5178,Dair Al Balah
+5179,Dayr al-Balah
+5180,Bahia de Santo Tomas de Castilla
+5181,Bahía de Santo Tomás de Castilla
+5182,Santo Tomas de Castilla
+5183,Ara
+5184,Anandpur Takht
+5185,Kesgarh Sahib
+5186,"La Victoria, Aragua"
+5187,"La Victoria, Venezuela"
+5188,city of dawn
+5189,"Banfield, Buenos Aires"
+5190,Bavorov
+5191,Baborow
+5192,Bauerwitz
+5193,Mudhaibi
+5194,Vijayanagaramu
+5195,Grenå
+5196,BMG
+5197,Bala Morghab
+5198,Murghab (city)
+5199,Jalan Bani Buali
+5200,Bijapur
+5201,"Bribri, Costa Rica"
+5202,Chbar Ampeou
+5203,Khum Chbar Ampeau
+5204,Coronel Suarez
+5205,Bad Schönfließ
+5206,Anapol
+5207,Annopol-Rachow
+5208,Annopol-Rachów
+5209,Annopol (Lublin)
+5210,Rachow-Annopol
+5211,Rachów-Annopol
+5212,Malapane
+5213,Dihok
+5214,Dohuk
+5215,Nohadra
+5216,Carupano
+5217,San Pedro Tlaquepaque
+5218,Tumana
+5219,Kastamonu City
+5220,Natsrat Elit
+5221,Natsrat Ilit
+5222,Natzrat Elit
+5223,Natzrat Ilit
+5224,Nazareth Elit
+5225,Nazareth Elite
+5226,Nazareth Ilit
+5227,Nazareth Illit
+5228,Nazrat-Illit
+5229,Nof ha-Galil
+5230,Druzhkovka
+5231,Petrikov
+5232,Piotrków
+5233,Petrikau
+5234,Petrikev
+5235,Petrokov
+5236,Petrokow
+5237,Piotrkow Trybunalski
+5238,Piotrkuv
+5239,Pyetrkuv
+5240,Trybunalski
+5241,Sebastapolis
+5242,Sebastopolis in Pontus
+5243,Yathrib Nahia
+5244,"Mora, Georgia"
+5245,Los Bancos
+5246,Nagarjuna
+5247,Nagarjun Nagarpalika
+5248,Kageshwori Manohara
+5249,"Chandragiri, Kathmandu"
+5250,"Chandragiri, Nepal"
+5251,Gokarneshwar
+5252,San Francisco de Baba
+5253,San Lorenzo de Quinsaloma
+5254,San Francisco de Puebloviejo
+5255,Ettelbréck
+5256,Adowkrom
+5257,Sefwi Adabokrom
+5258,Chindiri
+5259,Conjunto Arqueológico de Carmona
+5260,Naderabad
+5261,Trivandrum
+5262,Thiruvanathapuram
+5263,San Jacinto de Yaguachi
+5264,Yaguachi
+5265,San Francisco Javier Nkue Misión
+5266,San Francisco Javier de Nkué
+5267,Rayvits
+5268,Rayvitsh
+5269,Rayvitz
+5270,Rejowiec Lubelski
+5271,Reyovetz
+5272,Reyovyets
+5273,Reyvits
+5274,Ciudad Cortes
+5275,Sakarya Metropolitan Municipality
+5276,San Juan de Tibás
+5277,Santa Ana de Santa Ana
+5278,Tel-el-Kebir
+5279,Tempsa
+5280,Mint of Temesa
+5281,Al Khārijah
+5282,El Kharga
+5283,El-Kharga
+5284,Boda
+5285,Bodas
+5286,Kryukiv-on-Dnieper
+5287,Kryukov
+5288,Крюков
+5289,посад Крюков
+5290,Al Basr
+5291,As Sudah
+5292,"Al Shorouk City, Cairo"
+5293,El Sherouk
+5294,"El Sherouk City, Cairo"
+5295,El Shorouk
+5296,El Shorouk City
+5297,El-Sherouk
+5298,El-Sherouk City
+5299,"El-Sherouk City, Cairo"
+5300,El Abbassia
+5301,Al-Hashimiyah
+5302,Bayt `idhaqah
+5303,"Orange, New South Wales"
+5304,"Orange, New South Wales, Australia"
+5305,"Bucak, Burdur"
+5306,Leogane
+5307,Manchester of Maharashtra
+5308,Redcliffe
+5309,"Redcliff, Zimbabue"
+5310,"Udupi, India"
+5311,"Udupi, Karnataka"
+5312,Gasur
+5313,Yorgan Tepe
+5314,Anchshur
+5315,"Anchshur, Bengal"
+5316,Anopther
+5317,"Anopther, Bengal"
+5318,Kedougou
+5319,Geri Alimi
+5320,Nabarreria
+5321,Tell Bassetki
+5322,Nowgong
+5323,Mint of Syangela
+5324,Delārām
+5325,Dilaram
+5326,Kompomg Saom
+5327,Kompong Som
+5328,Preah Sihanouk
+5329,Sihanouk city
+5330,Sihanouk ville
+5331,Thari
+5332,El Oro
+5333,Santa Maria del Oro
+5334,Lissos
+5335,Mint of Lissus
+5336,El Angel
+5337,El Angel (Ecuador)
+5338,El Ángel (Ecuador)
+5339,"El Angel, Ecuador"
+5340,"El Ángel, Ecuador"
+5341,Kaimla City
+5342,Rhi
+5343,Rih
+5344,Сингапур
+5345,Сингапур-Сити
+5346,Erbessus
+5347,Herbessus
+5348,Mint of Herbessus
+5349,Kruschwitz
+5350,Kruswick
+5351,Afyon
+5352,Hrishikesh
+5353,Yoga Capital of the World
+5354,"Guelph, ON"
+5355,"Guelph, Ontario"
+5356,Huamanga
+5357,Derry City
+5358,"Derry, Northern Ireland"
+5359,Thrichur
+5360,Thrissivaperur
+5361,"Thrissur, Kerala"
+5362,Boda Upazila
+5363,Boda Bazar
+5364,Boda Town
+5365,Boda City
+5366,Boda Thana
+5367,Boda Pourashava
+5368,Boda Panchagarh
+5369,Al Wāsiţah
+5370,Wasta
+5371,Al-Wasta
+5372,El Wasta
+5373,Kauen
+5374,Kovna
+5375,Kovne
+5376,Kovno
+5377,Kowno
+5378,Az-Zulfi
+5379,El-Zulfi
+5380,Zalinguei
+5381,Qudsaya
+5382,Az Zarqa
+5383,Al Manāqil
+5384,Al Managil
+5385,Manāqil
+5386,Menagil
+5387,Jwaiya
+5388,Ciudad de Siuna
+5389,Siuna (city)
+5390,Ciudad Dorada
+5391,El Morro de Barcelona
+5392,Lecherías
+5393,"Mandurah, Western Australia"
+5394,"Mandurah, Western Australia, Australia"
+5395,Sinope
+5396,Sinop City
+5397,Kralovo Pole
+5398,Az̧ Z̧āhirīyah
+5399,Adh Dhahiriya
+5400,"Chester, Cheshire"
+5401,"Chester, England"
+5402,Nelspruit (formerly)
+5403,"San Buenaventura, La Paz"
+5404,Neuenburg
+5405,Neuenburg in Westpreußen
+5406,Sprottau
+5407,Zawadzki
+5408,Greifenberg in Pommern
+5409,Libertador General San Martin
+5410,Fort Victoria
+5411,Wazan
+5412,essen
+5413,Lemsid
+5414,Uessen
+5415,Wazzan
+5416,Mint of Thurium
+5417,Thurium
+5418,Ochi
+5419,"Ocho Rios, Jamaica"
+5420,"Ocho Rios, Saint Ann Parish"
+5421,"Ocho Rios, St. Ann Parish"
+5422,Rio Ochos
+5423,Céspedes
+5424,Carlos M. de Céspedes
+5425,Alquizar
+5426,Nowi Dwór
+5427,Tiegenhof
+5428,Coffs
+5429,"Coffs Harbour, New South Wales"
+5430,"Coffs Harbour, New South Wales, Australia"
+5431,Lezha
+5432,Lesh (archaic)
+5433,City of Doboj
+5434,Municipality of Doboj
+5435,Al-Khalil
+5436,AlKhalil
+5437,H̱evron
+5438,Om al Fahm
+5439,Om el Fahm
+5440,Um al Fahm
+5441,Um el Fahm
+5442,Umm al Fahem
+5443,Umm el Fahem
+5444,Umm el Fahm
+5445,Sachnin
+5446,Migdal HaEmeq
+5447,Miǧdāl Hāʿīmīk
+5448,Kande
+5449,Eski-Shehr
+5450,unparished part of Winchester
+5451,Winchester (unparished area)
+5452,"Winchester, Hampshire"
+5453,Wintanceaster
+5454,Rafa
+5455,Raphia
+5456,Rafaḥ
+5457,Rafah City
+5458,Raphiah
+5459,Eskisehir
+5460,Neu Bentschen
+5461,Zbaszyn
+5462,"Moa, Cuba"
+5463,Nes Tziyona
+5464,Nes Ziona
+5465,Nes Tsiyona
+5466,Ness-Ziona
+5467,Tamrah
+5468,Al-Najaf Al-Ashraf
+5469,An Najaf
+5470,An Najaf Al Ashraf
+5471,Aydin
+5472,Afyon City
+5473,Afyonkarahisar City
+5474,Karahisar-ı Sahib
+5475,Karahisar-ı Sahip
+5476,Quissico
+5477,Kitega
+5478,Yokneam
+5479,Jokneam Illit
+5480,Yoqne'am Illit
+5481,Al-Tira
+5482,A-Tira
+5483,AlTira
+5484,Ofaqim
+5485,La Rosita
+5486,Santa Marta de Atuntaqui
+5487,"Anchovy, Jamaica"
+5488,Antifillon
+5489,Antiphellos
+5490,Habesos
+5491,Habessus
+5492,Archidona (Ecuador)
+5493,Archidona la bella
+5494,Archidona la Bella
+5495,"Archidona, Ecuador"
+5496,Araka
+5497,Cannanore
+5498,"Aripeka, Florida"
+5499,"Babri, Burkina Faso"
+5500,Baeza (Ecuador)
+5501,"Baeza, Ecuador"
+5502,τὰ Φράατα
+5503,Qaleh Chanan
+5504,Qale Chanan
+5505,Oviedo
+5506,Uviéu
+5507,city of Oviedo
+5508,"Gosford, New South Wales"
+5509,"Gosford, New South Wales, Australia"
+5510,"Goulburn, New South Wales"
+5511,"Goulburn, New South Wales, Australia"
+5512,"Geraldton, Western Australia"
+5513,"Melville, Saskatchewan"
+5514,"Melville, SK"
+5515,Kandrzin-Cosel
+5516,Helebce
+5517,Helebje
+5518,Kish
+5519,Kesh
+5520,Shakhrisyabz
+5521,Wyszogrod
+5522,Praschkau
+5523,Wilsnack
+5524,"Black Diamond, FL"
+5525,"Black Diamond, Florida"
+5526,Yunokomunarivsk
+5527,Sawakin
+5528,Suaquem
+5529,Bahia Honda
+5530,Gjirokaster
+5531,Gajani
+5532,Ghuzni
+5533,Youdu Fu
+5534,Xijin
+5535,Liao Yenjing
+5536,Nanjing Xijin Fu
+5537,Noakhali
+5538,"Telmana, Leningrad Oblast"
+5539,Tyelmana
+5540,Pirojpur Pourashava
+5541,Pirojpur Town
+5542,San Gabriel (Ecuador)
+5543,"San Gabriel, Ecuador"
+5544,Zapotitlan
+5545,Zapotitlán
+5546,Zapotitlan Salinas
+5547,B-baria City
+5548,"B-baria City, Bangladesh"
+5549,Sahadzhanpur
+5550,Sernovodsk
+5551,Keflavik
+5552,Moleps
+5553,Ga maila
+5554,Phatthaya
+5555,Amas(e)ia
+5556,Mint of Amas(e)ia
+5557,Amasya City
+5558,4 Huks
+5559,SCS
+5560,Guaslala
+5561,Port
+5562,PMQ
+5563,"Port Macquarie, New South Wales"
+5564,"Port Macquarie, New South Wales, Australia"
+5565,"Armidale, New South Wales"
+5566,"Armidale, New South Wales, Australia"
+5567,"Port Augusta, South Australia"
+5568,"Port Augusta, South Australia, Australia"
+5569,"Wodonga, Victoria"
+5570,"Wodonga, Victoria, Australia"
+5571,"Hervey Bay, Queensland"
+5572,"Mount Isa, Queensland"
+5573,"Mount Isa, Queensland, Australia"
+5574,"Cessnock, New South Wales"
+5575,"Cessnock, New South Wales, Australia"
+5576,"Queanbeyan, New South Wales"
+5577,"Queanbeyan, New South Wales, Australia"
+5578,Lyallpur
+5579,Sabt Al Alayah
+5580,Al-Kawamil
+5581,Old City of Sana
+5582,Ḑaḩyān
+5583,Dhahyan
+5584,Duhyan
+5585,Dawran Al Jadeedah
+5586,Azmi Mufti
+5587,Martyr Azmi el-Mufti camp
+5588,Madinat Za'id
+5589,Mit Abu Ghaleb
+5590,Chora of Mykonos
+5591,Skien (town)
+5592,Kerto City
+5593,"Kerto, Mataram"
+5594,City of Tentena
+5595,Nevkat
+5596,Ramachandrapuram (BHEL Township)
+5597,Pa-bilga
+5598,Pabilgagaltuku
+5599,Timai
+5600,Bohechio
+5601,Bilwi (city)
+5602,Bragmans Bluff
+5603,Ciudad de Bilwi
+5604,Ftown
+5605,Bob city
+5606,New Girga City
+5607,Al-Muhayditha
+5608,Bickfaya-Mhaydseh
+5609,Mhaydseh
+5610,Muhayditha
+5611,City of Segovia
+5612,Hahha
+5613,Bele
+5614,Bale
+5615,Humbo Tabala
+5616,Tebela
+5617,Gasuba
+5618,Ainaru
+5619,Batha
+5620,MBS City
+5621,MISK City
+5622,Mohammed Bin Salman Nonprofit City
+5623,Prince Mohammed bin Salman non-profit city
+5624,Prince Mohammed bin Salman nonprofit city
+5625,Al Kāmil
+5626,Al-'Aīṣ
+5627,Branch Valley (city)
+5628,dariyah
+5629,Bwero
+5630,Akkilaion
+5631,Ococlea
+5632,Okoklea
+5633,Okokleia
+5634,Okoklia
+5635,City of the Sun
+5636,Maqom Sms
+5637,Šmš
+5638,BX
+5639,Capital of Europe
+5640,Comic Strip Capital
+5641,Grötzingen
+5642,Segusium
+5643,Villa de La Trinidad
+5644,City of La Trinidad
+5645,La Trinidad city
+5646,Wuppertal-Barmen
+5647,Andreyevsk
+5648,Nyýazow
+5649,Shabat
+5650,Täza Bazar
+5651,Täzebazar
+5652,Desamparados de Desamparados
+5653,Farafra
+5654,Farafra town
+5655,Mothis
+5656,Mut el-Kharab
+5657,"Mut, Egypt"
+5658,"Griffith, New South Wales"
+5659,"Griffith, New South Wales, Australia"
+5660,"Naracoopa, Tasmania"
+5661,"Naracoopa, Tasmania, Australia"
+5662,Puerto Cabezas
+5663,Legceiba
+5664,Aspinwall
+5665,Ciudad de Colón
+5666,"Colón, Panama"
+5667,Şamaldı-Say
+5668,Şamalduu-Say
+5669,Shamalduu-Say
+5670,"Truckton, CO"
+5671,"Truckton, Colorado"
+5672,Guadalajara
+5673,City of Guadalajara
+5674,"Weber, Georgia"
+5675,Dibia
+5676,Deleg
+5677,San Bartolomé de Déleg
+5678,Pescadillo
+5679,San Miguel de Urcuquí
+5680,Urcuqui
+5681,Elaziz
+5682,Harput
+5683,Mamuretülaziz
+5684,Alphen on the Rhine
+5685,Jalley
+5686,Ekam
+5687,Ekamer
+5688,old Bhubaneswar
+5689,Tosali
+5690,Glaris
+5691,Glarona
+5692,Iquique (1539–1884)
+5693,Iquique (Peru)
+5694,"Iquique, Peru"
+5695,Peruvian Iquique
+5696,"Bogo, Cameroon"
+5697,Rey-Bouba
+5698,Bea
+5699,Kalabari
+5700,Ogutun
+5701,Halden
+5702,Fredrikshald
+5703,Shabhar
+5704,Huelva
+5705,Santander
+5706,City of Santander
+5707,Ciudad Rama
+5708,Rama City
+5709,Queretaro
+5710,Querétaro City
+5711,Santiago de Queretaro
+5712,Queretaro City
+5713,Veracruz City
+5714,Karkuk
+5715,Kerkûk
+5716,Hamwih
+5717,Blauvelt
+5718,Bleeveldt
+5719,Blewfield
+5720,Bluefields City
+5721,Amran
+5722,'Amran
+5723,`Amran
+5724,Miaojie
+5725,Nikolaevsk-on-Amur
+5726,Querétaro
+5727,Aksaray City
+5728,Coomassie
+5729,Comassie
+5730,Kumase
+5731,Emu Bay
+5732,"Burnie, Tasmania"
+5733,'Ayoûn el 'Atroûs
+5734,"Derik, Turkey"
+5735,Neskaupstadur
+5736,"Yatağan, Muğla"
+5737,Tamatave
+5738,Yenişehir
+5739,Larisa
+5740,"Larissa, Thessaly"
+5741,"Mint of Larissa, Thessaly"
+5742,"Maracaibo, Venezuela"
+5743,"Maracaibo, Zulia"
+5744,Maracaybo
+5745,Bhubaneshwar
+5746,BBSR
+5747,Ciudad de Puerto Cabezas
+5748,Isparta City
+5749,"Kotor, Montenegro"
+5750,Nyiregyhaza
+5751,Canea
+5752,Hanya
+5753,Chaniá
+5754,Haniá
+5755,Cocha
+5756,Cbba
+5757,La Llajta
+5758,Yannena
+5759,Aulona
+5760,Ilion
+5761,Ilium
+5762,Kestrina
+5763,Cestria
+5764,Troja
+5765,Kestria
+5766,Kestrine
+5767,Bhairab Bazar
+5768,Sancharak
+5769,Sānchārak
+5770,Waver
+5771,the City of the Maca
+5772,Wavres
+5773,Saint Vith
+5774,Louvain
+5775,Antanetibe Anativolo
+5776,Tarab
+5777,Larreynaga
+5778,Byblus
+5779,Mint of Byblus
+5780,Geval
+5781,Gubla
+5782,Gval
+5783,Jubayl
+5784,San Juan de Tabacundo
+5785,Dujkot
+5786,Diongo
+5787,Echeandia
+5788,El Empalme
+5789,El Guabo (Ecuador)
+5790,"El Guabo, Ecuador"
+5791,El Rosario
+5792,El Rosarito
+5793,Elizabeth Cittie
+5794,"Elizabeth City, Virginia"
+5795,Kecoughtan
+5796,Kiccowtan
+5797,Gegechkori
+5798,Chkondidi
+5799,Chqondidi
+5800,"City of Westminster, London, England"
+5801,Jimaguayu
+5802,Durham City
+5803,"Durham, England"
+5804,Epiphania
+5805,"Epiphaneia, Syria"
+5806,Hamah
+5807,"Mint of Epiphaneia, Syria"
+5808,Epiphanea
+5809,Hamath
+5810,Ifẹ̀
+5811,Ilé-Ifẹ̀
+5812,Porin kaupunki
+5813,Joppa
+5814,Japho
+5815,Yafo
+5816,Elazığ City
+5817,Parish of St Peter Port
+5818,Alexandretta
+5819,Iskenderun
+5820,Scanderoon
+5821,Obolco
+5822,Certima
+5823,Mint of Nabrisa
+5824,Nabrisa
+5825,Sangla
+5826,Sāngla
+5827,Dinttuwa
+5828,Iha
+5829,Heanna
+5830,Katsuren-henna
+5831,"Borj Louzir , La Soukra"
+5832,Puerto San Francisco
+5833,Auàn Gheti
+5834,"Fortress of Anastasius, Headquarters of the Dux."
+5835,Decumanus
+5836,Byzantine City Wall
+5837,Late defensive Tower
+5838,Chuhar Kana
+5839,Jozefow nad Wisla
+5840,‘Abādilah
+5841,‘Abadilah
+5842,Al Abadilah
+5843,Al Abādlah
+5844,history of Łódź under German occupation
+5845,Shah Faisal Town Taluka
+5846,Nusajaya
+5847,Arāria
+5848,Ait Aatab
+5849,Aït Attab
+5850,subdistrict
+5851,Al Qaryatayn
+5852,Al Ḩāmūl
+5853,"Alafaya, FL"
+5854,"Alafaya, Florida"
+5855,San Jacinto de Alamor
+5856,San Agustín de Jujan
+5857,"Balm, Florida"
+5858,"Bardmoor, FL"
+5859,"Bardmoor, Florida"
+5860,"Bear Creek, FL"
+5861,"Bear Creek, Florida"
+5862,"Bergen, New Jersey"
+5863,"Bergen City, New Jersey"
+5864,"Bergen, NJ"
+5865,Praia do Bilene
+5866,"Blue Ridge, Seattle"
+5867,Bolga
+5868,bo er jia tan jia
+5869,Bolagatanga
+5870,Bolgatange
+5871,borugatanga
+5872,"Bori, Rivers"
+5873,San Jacinto de Buena Fe
+5874,Terkoeje
+5875,Toerkonje
+5876,Tourco
+5877,Lárisa
+5878,Heliopolis
+5879,Mint of Heliopolis
+5880,Baalbeck
+5881,Baalbec
+5882,Balbec
+5883,Yadanabon
+5884,Ratanapura
+5885,Birstonas
+5886,Tokat City
+5887,Dazimon
+5888,Colchester (parish)
+5889,Foca
+5890,Hvoča
+5891,Srbinje
+5892,Akaba
+5893,Al Aqaba
+5894,al-ʻAqabah
+5895,ʻAqabah
+5896,AU
+5897,Aporɔmozo
+5898,Apremdu
+5899,"Anadarko, OK"
+5900,Salt Lake City
+5901,Madrid
+5902,"Madrid, Spain"
+5903,Madrid town
+5904,town of Madrid
+5905,Okun-Awwaw
+5906,Greenside
+5907,Ext 44
+5908,Greenside Ext 44
+5909,Koloneia on the Lycos
+5910,Elekahia
+5911,City of All Things Precious
+5912,"Tila, Israel"
+5913,Waterford City
+5914,"Waterford, Ireland"
+5915,Lan-chou
+5916,Lan-chou-fu
+5917,Lan-chow
+5918,Lan-chow-fu
+5919,Lanchow
+5920,Lantcheou
+5921,Glaruna
+5922,Glarus GL
+5923,"Glarus, Canton of Glarus, Switzerland"
+5924,Tailam
+5925,Tainan (provincial city)
+5926,Tainan City (provincial city)
+5927,Xuchang
+5928,Xudu City of the Han–Wei Dynasties
+5929,Zhao Capital of Handan
+5930,halberd
+5931,Samamah
+5932,League (Libya)
+5933,Zafarwāl
+5934,Theadelphia/Kharabet Ihrit
+5935,De Quincey Village
+5936,De Quincy
+5937,Leon
+5938,City of cuenca
+5939,Qunka
+5940,Real Villa de la Isla del León
+5941,Orense
+5942,Barbastro
+5943,Pontevedra
+5944,city of Calatayud
+5945,Qalʿat ʾAyyūb
+5946,قلعة أيوب
+5947,Calatayud (city)
+5948,Jaramijo
+5949,Shimao Ruins
+5950,Shimao Site
+5951,Urbina Jado
+5952,El Salitre
+5953,Silemani
+5954,Slemani
+5955,Sulaimani
+5956,Zephyr Cove-Round Hill Village
+5957,"Zephyr Cove–Round Hill Village, NV"
+5958,Azghenghan
+5959,Segangan
+5960,Cotyora
+5961,Kotyora
+5962,DUHOKA DOSKIYAN
+5963,Juigalpan
+5964,Juigalpa (city)
+5965,Ciudad de Juigalpa
+5966,Dharamsala
+5967,Bhagsu
+5968,"Dharamshala, Himachal Pradesh"
+5969,San Agustín de Calceta
+5970,San Antonio de Caluma
+5971,Camilo Ponce Enriquez
+5972,Kanvapura
+5973,Carisa
+5974,Carisa Aurelia
+5975,Carissa Aurelia
+5976,San Pedro Apóstol de Catacocha
+5977,San Pedro de Catacocha
+5978,Chamanga
+5979,"Chao, Virú"
+5980,Nueva Caceres
+5981,Armeria
+5982,Armería
+5983,Ciudad de Armeria
+5984,"Colonia del Sol, Baja California Sur"
+5985,"Colonia del Sol, Mexico"
+5986,Colony of the Sun
+5987,Dodial
+5988,Dudyal
+5989,Dar Ta`izzah
+5990,Dar Taaza
+5991,Dar Taizzah
+5992,Daret Azzeh
+5993,Birata
+5994,Dargan Ata
+5995,Uciana
+5996,Utenen
+5997,Zelow
+5998,Tamiathis
+5999,Dumyat
+6000,Dimyāṭ
+6001,Dalmietta
+6002,Damieta
+6003,Damiette
+6004,Dimyat
+6005,Dumyâṭ
+6006,Estelí (city)
+6007,City of Estelí
+6008,Rio Cauto
+6009,"Río Cauto, Cuba"
+6010,Fatehpur Sikri Old
+6011,Fatepur Sikri
+6012,Fathpur Sikri
+6013,Futtehpore Sikri
+6014,Futtipoor Seehnee
+6015,Futtipoor Sicri
+6016,Futty Poor Sicri
+6017,Futtypore Sicri
+6018,Old Fatehpur Sikri
+6019,Jakobshavn
+6020,Ilulisat
+6021,Jacobshavn
+6022,Falluja
+6023,City of Malpaisillo
+6024,Municipal seat of Larreynaga
+6025,city Malpaisillo
+6026,municipal seat of Malpaisillo
+6027,Siirt City
+6028,Tilimsen
+6029,al-Kūfa
+6030,"Beacon Square, FL"
+6031,"Wollongong, New South Wales"
+6032,"Wollongong, New South Wales, Australia"
+6033,Sandraka
+6034,Sandrake
+6035,Zonguldak City
+6036,Moha
+6037,Maride
+6038,Sheger
+6039,San Juan de Jinotega
+6040,Ciudad de las Brumas
+6041,Las Brumas
+6042,Ciudad de Jinotega
+6043,Jinotega (city)
+6044,Guantanamo
+6045,Tetouan
+6046,Tettawen
+6047,Tettawin
+6048,Titwan
+6049,Mount Albert City
+6050,City of Mt Albert
+6051,City of Mt. Albert
+6052,Mt Albert City
+6053,Mt. Albert City
+6054,Boaco (city)
+6055,Ciudad de Boaco
+6056,city Boaco
+6057,Las Ramas
+6058,Urvina Jado
+6059,St Davids and the Cathedral Close
+6060,LABOEAN
+6061,Tabu
+6062,Tafu
+6063,Qayara
+6064,Banyang
+6065,New Galala
+6066,Rahanpur
+6067,Rohonpur
+6068,"Mala, Peru"
+6069,"Paramonga, Peru"
+6070,Simon Bolivar (Ecuador)
+6071,Simón Bolívar (Ecuador)
+6072,"Simon Bolivar, Ecuador"
+6073,"Simón Bolívar, Ecuador"
+6074,Jama (Ecuador)
+6075,"Jama, Ecuador"
+6076,Dediyapada
+6077,Aidoon
+6078,Aydun
+6079,Carlisle (parish)
+6080,Sabrata
+6081,Şabrātah
+6082,Mint of Lamia
+6083,Thawban
+6084,Thawbān
+6085,Thobån
+6086,Thouban
+6087,Touban
+6088,Condega city
+6089,City of Condega
+6090,Jinotepe
+6091,City of Telica
+6092,Municipal seat of Telica
+6093,Shahyoun
+6094,Arg
+6095,Ichocan
+6096,Truro civil parish
+6097,Truro CP
+6098,"Truro, Cornwall"
+6099,Truru
+6100,Mcxeta
+6101,Mtshoeta
+6102,Mzcheta
+6103,Mzheta
+6104,"León, Guanajuato"
+6105,Leon de Los Aldama
+6106,"Cairns, Australia"
+6107,"Cairns, Queensland"
+6108,Uşak City
+6109,Pitic
+6110,Capital of the peruvian amazon
+6111,The branch of heaven
+6112,The paradise of the amazon jungle
+6113,The peruvian venice of the amazon
+6114,Artvin City
+6115,Armagh (Northern Ireland)
+6116,Ard Mhacha
+6117,Ofen
+6118,Commune of Tetouan
+6119,Commune of Tétouan
+6120,Tetouan Commune
+6121,Tétouan Commune
+6122,Baia-Mare
+6123,Baja Mare
+6124,Nagybana
+6125,Nagybanya
+6126,Sugdidi
+6127,Puti
+6128,Faşi
+6129,Paşi
+6130,Pasis
+6131,Mooltan
+6132,Moultan
+6133,Ur of the Chaldees
+6134,Sefwi Essam
+6135,Caesareia Germanica
+6136,Mint of Caesareia Germanica
+6137,Town and Union Council
+6138,Obucla
+6139,"Girón, Azuay"
+6140,"Girón, Ecuador"
+6141,Gogola
+6142,Ghoghla
+6143,Capital of the Inca empire
+6144,City of Cusco
+6145,City of Cuzco
+6146,Cultural heritage city of Peru
+6147,Cusco World Heritage Site
+6148,Cuzco World Heritage Site
+6149,Empire city of Cusco
+6150,Empire city of Cuzco
+6151,Imperial city of Cusco
+6152,Imperial city of Cuzco
+6153,Imperial City of the Cusco
+6154,Imperial City of the Cuzco
+6155,Rome of America
+6156,Rome of the Americas
+6157,Aş Şaff
+6158,Hamheung
+6159,Jeju-si
+6160,Coita
+6161,Ocozocoautla
+6162,Bilta
+6163,Kirchrath
+6164,Kirchroa
+6165,Lakki
+6166,Al-Hamza Gharbi
+6167,Taxila (modern)
+6168,"Taxila, Pakistan"
+6169,"Khanpur, Gujarat"
+6170,Dunmurry
+6171,Antwerpen
+6172,Rivas (city)
+6173,Ciudad de Rivas
+6174,San Juan de Telpaneca
+6175,San Juan de Río Coco
+6176,City Jinotepe
+6177,Jinotepe City
+6178,Lamia (Greece)
+6179,Herceg-Novi
+6180,Porto Edda
+6181,Santi Quaranta
+6182,Saranda City
+6183,"Visoko, Federation of Bosnia and Herzegovina"
+6184,"Visoko, Zenica-Doboj"
+6185,Niğde City
+6186,Arabella
+6187,Qusair
+6188,Zfat
+6189,Tzefat
+6190,Tzfat
+6191,Zefat
+6192,Kubula
+6193,San Juan de Rio Coco
+6194,Osmaniye City
+6195,Lappstrand
+6196,Villmanstrand
+6197,Napa
+6198,Rodosto
+6199,Tekfur Dagh
+6200,Tekirdag
+6201,Children's City
+6202,H̱olon
+6203,Nathania
+6204,Natāniyā
+6205,Natanya
+6206,Netanja
+6207,Town of El Sauce
+6208,Municipal seat of El Sauce
+6209,Hippo Diarrhytus
+6210,Mint of Hippo Diarrhytus
+6211,Bizerta
+6212,Hippo Zarytus
+6213,Valle El Guayabal
+6214,Kütahya City
+6215,Mytilini
+6216,Hararghe
+6217,Harär
+6218,Harar-Gey
+6219,Harärgeyi
+6220,S:t Michel
+6221,Sankt Michel
+6222,Grammont
+6223,Giesbaargen
+6224,Mattentaartenstad
+6225,Latakiyah
+6226,Lattaki
+6227,Tan Ragh
+6228,Tarogen
+6229,Taurage
+6230,Tauraģe
+6231,Tauragie
+6232,Taurik
+6233,Taurogen
+6234,Tauroggen
+6235,Taurogi
+6236,Tavrig
+6237,Tavrik
+6238,Tevrig
+6239,Tovrig
+6240,Таураге
+6241,Таурогген
+6242,Тауроги
+6243,Girne
+6244,Keryneia
+6245,Kato Kyrenia
+6246,Kato Kyrenia Northern Cyprus
+6247,"Kato Kyrenia, Northern Cyprus"
+6248,Kyrèneia
+6249,Kyrenia Northern Cyprus
+6250,"Kyrenia, Northern Cyprus"
+6251,Pano Kyrenia
+6252,Pano Kyrenia Northern Cyprus
+6253,"Pano Kyrenia, Northern Cyprus"
+6254,City of La Paz Centro
+6255,Municipal seat of La Paz Centro
+6256,Berberah
+6257,Tighina
+6258,Bendery
+6259,Ciudad de Ocotal
+6260,Ocotal (city)
+6261,Ağrı City
+6262,Çanakkale City
+6263,Balikesir
+6264,Guriel
+6265,Guricel
+6266,San Francisco de El Pangui
+6267,San Francisco del Pangui
+6268,"Acacia Villas, FL"
+6269,"Acacia Villas, Florida"
+6270,Dar Al-Salam District
+6271,The inquisitiveness
+6272,"Allentown, FL"
+6273,"Alturas, FL"
+6274,"Alturas, Florida"
+6275,Asta Regia
+6276,Phra Nakhon Si Ayutthaya City Municipality
+6277,"Napier, New Zealand"
+6278,Ahuriri
+6279,"Napier, Hawke's Bay"
+6280,Port Blair
+6281,Sri Vijaya Puram
+6282,Sri Vijay Puram
+6283,Mazeikiai
+6284,Toledo
+6285,imperial city
+6286,City of Jaca
+6287,Lugo
+6288,city of Lugo
+6289,"Lugo, Lugo, Lugo"
+6290,Sagunto
+6291,Saguntum
+6292,Sagunt
+6293,Sagunt / Sagunto
+6294,Sagunt/Sagunto
+6295,Sagunto / Sagunt
+6296,Sagunto/Sagunt
+6297,Valladolid
+6298,City of Valladolid
+6299,Saragossa
+6300,Çaragoça
+6301,City of Zaragoza
+6302,Saragossa city
+6303,Zaragoza City
+6304,Flushing
+6305,Anieres
+6306,Eraclea
+6307,Heraclia
+6308,Melidissa
+6309,Vingal Vinto
+6310,Karabük City
+6311,Ulqini
+6312,Dulcigno
+6313,Ulqin
+6314,Gurambilbarra
+6315,"Townsville, Australia"
+6316,"Townsville, Queensland"
+6317,Petaḥ Tiqwa
+6318,Dedeagach
+6319,Alexandroupoli
+6320,"Oojein, Malwa"
+6321,Ujjayini
+6322,Ujjayinī
+6323,Chalcis
+6324,Chalkis (Řecko)
+6325,La Paz Central
+6326,Villa de La Paz
+6327,City of the East
+6328,Puerto Flor de Lis
+6329,Puerto Presidente Stroessner
+6330,Aijal
+6331,Bergen-op-Zoom
+6332,Old Walled City of Shibam
+6333,the Chicago of the desert
+6334,the Manhattan of the Middle East
+6335,the oldest skyscraper city in the world
+6336,FortPortal City
+6337,Bussie (town)
+6338,fortress town
+6339,Nevşehir City
+6340,Muşkara
+6341,Kilis City
+6342,Düzce City
+6343,Kırıkkale City
+6344,Chichigalpa (city)
+6345,Ciudad de Chichigalpa
+6346,Chinandega
+6347,Rishon LeTziyon
+6348,Rishon LeZiyyon
+6349,Riˀšon l Çiyon
+6350,Rishon l'Tziyon
+6351,Kerbela
+6352,Sun City
+6353,Jodhana
+6354,Vólos
+6355,Cerasonte
+6356,Giresun City
+6357,Rhizus
+6358,Rhizaion
+6359,Rhizaeum
+6360,Rize City
+6361,Rizeon
+6362,Bischofsburg
+6363,Orchha (India)
+6364,Urchha
+6365,Berea
+6366,Beroia
+6367,Veroia
+6368,Luz en la Selva
+6369,Crocodilopolis
+6370,Fayum
+6371,Fayyum
+6372,al-Faiyūm
+6373,el-Faiyum
+6374,el-Fayoum
+6375,Faiyūm
+6376,Fajjum
+6377,Fajum
+6378,Fayoum
+6379,Fayyoum
+6380,Krokodilopolis
+6381,Krokodiloupolis
+6382,Madīnat al-Faiyūm
+6383,Madinat al-Fayyum
+6384,Medinet-el-Fayoum
+6385,Ayutthaya
+6386,"Kitchener, ON"
+6387,"Kitchener, Ontario"
+6388,Colonia Nueva Guinea
+6389,Jubbulpore
+6390,Rethymnon
+6391,Resmo
+6392,Bolu City
+6393,Kırşehir City
+6394,Bilecik City
+6395,Pölitz
+6396,"Police, West Pomeranian Voivodeship"
+6397,Lodeva
+6398,Luteva
+6399,Aqtau
+6400,Gümrü
+6401,Alexandropol
+6402,Luang Phabang
+6403,Լուանգպրաբանգ
+6404,Gey
+6405,Harar Jugol
+6406,Harrar
+6407,Çölemerik
+6408,Hakkâri City
+6409,Çorum City
+6410,Kırklareli City
+6411,Celetrum
+6412,Holsteinsborg
+6413,Holstensborg
+6414,Pueblo Nuevo de San Nicolás
+6415,San Nicolás de Momotombo
+6416,Jaxaay
+6417,Wolz
+6418,Capital of Zheng and Han States
+6419,Sites of Capital of Zheng and Han
+6420,"Brinkmann, Argentina"
+6421,"Brinkmann, Córdoba"
+6422,Banjar Metropolitan Area
+6423,Mahanuwara
+6424,Conjunto Arqueológico Romano de Medina Sidonia
+6425,Turobriga
+6426,Conjunto Histórico de Segura de la Sierra
+6427,Castillo de Alcala la Real
+6428,Castillo de Alcalá la Real
+6429,Fortaleza de La Mota
+6430,Bihac
+6431,Alamein
+6432,City of Hereford
+6433,"Hereford, Herefordshire"
+6434,Aurangābād
+6435,Chhatrapati Sambhajinagar
+6436,Bekaner
+6437,Aguascalientes
+6438,Pachacutec
+6439,Conjunto Arqueologico Baelo Claudia
+6440,Tri-City
+6441,"Kabara, Mali"
+6442,چاه اب
+6443,Altotting
+6444,Tall el-Hammam
+6445,Avila
+6446,City of Ávila
+6447,Teruel
+6448,Seville
+6449,إِشْبِيلِيَة
+6450,Sevilla
+6451,city of Sevilla
+6452,city of Seville
+6453,Sevilla city
+6454,Tiruchi
+6455,Trichinopoli
+6456,Trichinopoly
+6457,Trichy
+6458,Karaköse
+6459,Ramgarh
+6460,Col
+6461,Kol
+6462,"Aligarh, Uttar Pradesh"
+6463,Allygurh
+6464,Coel
+6465,Ramghur
+6466,Aba City
+6467,"Aba, Nigeria"
+6468,Münsterberg
+6469,Muensterberg
+6470,Münsterberg in Schlesien
+6471,Ciudad Real
+6472,City of Ciudad Real
+6473,Al-Ḥuṣāyḥīṣā
+6474,Hassaheisa
+6475,Hassaheissa
+6476,Mission tove
+6477,Mizileng
+6478,SC/222/CR
+6479,East Port Said
+6480,Old Kazan
+6481,Jamai
+6482,Junnardev
+6483,Junnor Deo
+6484,Junnordeo
+6485,"Seneca, Wisconsin"
+6486,Antiochia in Cilicia
+6487,Casarão da Torre
+6488,West Asyut
+6489,Gijón
+6490,Xixón
+6491,City of Gijón
+6492,current day Resafa
+6493,Bīlayuq
+6494,ville de Fontenay-sous-Bois
+6495,Abu Arish
+6496,Baljurashī
+6497,Badr (Medina)
+6498,Haly
+6499,Wadi Hali
+6500,Ardahan City
+6501,Dersim
+6502,Tunceli City
+6503,Nafplion
+6504,Nauplio
+6505,Anapli
+6506,City of Toledo
+6507,Palacagueina
+6508,City of Palacagüina
+6509,Palacagüina City
+6510,Palacaguina
+6511,Nagrando
+6512,City of Nagarote
+6513,Municipal seat of Nagarote
+6514,Tauranga City
+6515,Tauranga-moana
+6516,Chilpancingo
+6517,Chilpancingo de Bravo
+6518,Tepic de Nervo
+6519,Nova Lisboa
+6520,Rechovot
+6521,Rekhovot
+6522,Rḥovot
+6523,Rehovoth
+6524,Leitocaiton
+6525,"Lichfield, Staffordshire"
+6526,Bilbao
+6527,Cartagena
+6528,City of Cartagena
+6529,Cáceres
+6530,Elche City
+6531,city of Elche
+6532,Southend
+6533,Southend on Sea
+6534,"Milton Keynes, Buckinghamshire"
+6535,Toyama-shi
+6536,San Luis Potosi
+6537,Eleusis
+6538,Eleusina
+6539,Caxamarca
+6540,Tamanghasset
+6541,Tamenghest
+6542,Tamenɣest
+6543,Kerkyra
+6544,"Lancaster, England"
+6545,"Lancaster, Lancashire"
+6546,Yalova City
+6547,Egba
+6548,Nelson City
+6549,"Nelson, New Zealand"
+6550,Lydda
+6551,Diospolis-Lydda
+6552,Mint of Diospolis-Lydda
+6553,al-Ludd
+6554,"Lod, Israel"
+6555,"Chichester, West Sussex"
+6556,Thana
+6557,Kukin Tan
+6558,Kukin Tana
+6559,Tana Mayambu
+6560,Thānā
+6561,Thané

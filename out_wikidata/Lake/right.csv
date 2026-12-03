@@ -1,0 +1,7715 @@
+id,title
+0,Ascania lake
+1,Lake Askania
+2,Lake Iznik
+3,Lake Saimaa
+4,Saimen
+5,Suur-Saimaa
+6,Popradske pleso
+7,Lake Imandra
+8,Lac Blanc (Orbey)
+9,Lake Nokoue
+10,Cle Elum Reservoir
+11,Lake Xolotlán
+12,Athabasca
+13,Lake Vodlozero
+14,Qinghai Hu
+15,Qinghai
+16,Ching-hai Lake
+17,Lake Ching-hai
+18,Lake Qinghai
+19,Huron
+20,Chiem-see
+21,Poteriteri Lake
+22,Potiritiri
+23,Waikaremoana
+24,Waikaremoana Lake
+25,Kōtuku Moana
+26,Kōtukuwhakaoka
+27,Lake Brunner
+28,Lake Brunner (Moana)
+29,Lake Moana
+30,Coleridge Lake
+31,Caspic Sea
+32,Khazar Sea
+33,Erie
+34,Boundary fishing place
+35,Chabunagungamaug
+36,Chargoggagoggmanchaugagoggchaubunagungamaug
+37,Lake Chargoggagoggmanchauggagoggchaubunagungamaug
+38,Lake Chargoggagoggmanchauggagoggchaubunagungamaugg
+39,"You fish on your side, I'll fish on mine, and no one fishes in the middle"
+40,Lake America
+41,Superior
+42,Michigan
+43,Lake Dembea
+44,T’ana Hāyk
+45,Ṭana Ḥäyq
+46,Tsana
+47,Ozero Shotozero
+48,Edward Nyanza
+49,Rutanzige
+50,Rwicanzige
+51,Lake Ilmen
+52,AL03
+53,Labeatis
+54,Liqeni i Shkodres
+55,Lake Mobutu Sese Seko
+56,Lake Mwitanzige
+57,Lake Pleshcheyevo
+58,Buhi Lake
+59,Loch Gile
+60,Jezioro Gopło
+61,Vaya
+62,Bølling Sø
+63,Bøllingsø
+64,Rantumbecken
+65,Rano Poso
+66,Lake Titicaca
+67,Lake Titiqaqa
+68,Titiqaqa
+69,Onego
+70,Lake Onego
+71,Onezhskoye Ozero
+72,Lagh da Palü
+73,Lago Palu
+74,Palüsee
+75,Chilko Lake
+76,Chilcotin Lake
+77,"Cultus Lake, British Columbia"
+78,Ábeskojávri
+79,Lac Abitibi
+80,Bangong Co
+81,Bangong Lake
+82,Pangong Lake
+83,Bangong Hu
+84,Lake Canandaigua
+85,Ogawara-ko
+86,Zholdybai
+87,Goolinee
+88,Khanka L.
+89,Khanka Lake
+90,L. Khanka
+91,L. Xingkai
+92,Lake Khanka
+93,Lake Xingkai
+94,Xingkai Hu
+95,Xingkai L.
+96,Xingkai Lake
+97,Xingkaihu
+98,Florida's Inland Sea
+99,Inari
+100,Aanaarjävri
+101,Aanarjäuʹrr
+102,Anarjavri
+103,Anárjávri
+104,Inarijärvi
+105,Inarinjärvi
+106,Walchensee (Německo : jezero)
+107,Lake Walchen
+108,Maninyau
+109,Lake Hjalmaren
+110,Lake Hjälmaren
+111,Lake Võrtsjärv
+112,Lake of Zurich
+113,Lake Zürich
+114,Zürichsee
+115,Zürisee
+116,Lugano
+117,Ceresio
+118,Lago di Lugano
+119,Thunersee
+120,Bielersee
+121,Lac de Bienne
+122,Lake Bienne
+123,Lake of Bienne
+124,Zugersee
+125,Brienzersee
+126,Lake of Brienz
+127,Lake Walen
+128,Lake Walenstadt
+129,Lac de Morat
+130,Lake Morat
+131,Murtensee
+132,Sempachersee
+133,Hallwilersee
+134,Lake Greifen
+135,Sarnersee
+136,Aegerisee
+137,Lake Aegeri
+138,Baldeggersee
+139,Lai da Segl
+140,Lej da Segl
+141,Silsersee
+142,Lake Pfäffikon
+143,Pfaffikersee
+144,Lej da Silvaplauna
+145,Silvaplanersee
+146,Lauerzersee
+147,Ulfljotsvatn
+148,Lake Thingvalla
+149,Thingvallavatn
+150,Lake Wener
+151,Wener
+152,Lake Cocibolca
+153,Kati Thanda
+154,Sevan
+155,Goycha
+156,Lake Goycha
+157,Gokcha
+158,Rweru
+159,Rwitanzigye
+160,Lac Tchad
+161,Lake_Chad
+162,Tchad Lake
+163,Albert Nyanza
+164,Lake of the Sun
+165,Ka-houk
+166,Lake Ozette
+167,O-se-ilth
+168,Osette Lake
+169,Akan-ko
+170,Etang de la Gazonne
+171,Lago di Braies
+172,Lake Prags
+173,Lago Amaramba
+174,Kleine Plöner See
+175,"Inkwilersee, paläolithische Freilandstation / neolithische und bronzezeitliche Seeufersiedlung"
+176,paleolithic field station
+177,Seeli (Seelisberg)
+178,Seelisbergsee
+179,Poopo
+180,Poopo Lake
+181,Lake Ilgın
+182,Cildir Golu
+183,Çıldır Gölü
+184,Çıldır Lake
+185,Çıldır See
+186,Lake Cildir
+187,Belo Jezero
+188,Aydar Kŭl
+189,Vegoritida
+190,Lake Ostrovo
+191,Langisjor
+192,Chungara Lake
+193,Etang de la gruère
+194,Etang de la gruere
+195,Etang de la Gruere
+196,Étang de la Gruère
+197,Etang de la Gruyere
+198,Etang de la Gruyère
+199,Odseen
+200,Ölper See
+201,Issigh Kul
+202,Issyk-Kol
+203,Ysyk Köl
+204,Dongting Hu
+205,Dòngtíng Hú
+206,Lake Dongting
+207,Tung-t'ing Hu
+208,Zaisan
+209,Zhaisang
+210,Zaysan
+211,Lake Zaisan
+212,Lake Zaissan
+213,Lake Zajsan
+214,Lake Zhaisang
+215,Zaisan Lake
+216,Zaissan
+217,Zaissan Lake
+218,Zajsan
+219,Zajsan Lake
+220,Zaysan Lake
+221,Zhaisang Lake
+222,Ch'ing-hai L.
+223,Ch'ing-hai Lake
+224,Ch'ing-hai Sea
+225,Ching-hai L.
+226,Chinghai Lake
+227,Koko Nor
+228,Kokonor L.
+229,Kokonor Lake
+230,Kokonor Sea
+231,L. Ch'ing-hai
+232,L. Ching-hai
+233,L. Kokonor
+234,L. Qinghai
+235,L. Tsongön
+236,Lake Ch'ing-hai
+237,Lake Kokonor
+238,Lake Tsongön
+239,Qinghai L.
+240,Qinghai Sea
+241,Tsongön
+242,Tsongön L.
+243,Tsongön Lake
+244,Jezioro Śniardwy
+245,Ahren-See
+246,Lake Aibugir
+247,Lake Kernay
+248,Lake Kerneý
+249,Lake Aktaş
+250,Lake Khosapin
+251,Zabuye lake
+252,Drangyer
+253,Tabia Tsaka
+254,Tabie
+255,Tchapia
+256,Zabayu
+257,Chamo Hayk
+258,Chaohu Lake
+259,the Chaohu Lake
+260,Tyoploe
+261,Lac Tiadakain
+262,Varna Lake
+263,Karakul Lake
+264,Elsene Ponds
+265,Wilkinkarra
+266,Starnberger See
+267,Arklickie Jezioro
+268,Volvi
+269,Bolbe (name in antiquity)
+270,Nak'albun
+271,Balkash
+272,Balkash Lake
+273,Balkhash
+274,Balkhash Lake
+275,Lake Balkash
+276,Lake Nyanza
+277,Victoria Nyanza
+278,Baykal
+279,Baikal
+280,Bajkal
+281,Baikal Sea
+282,Ozero Bajkal
+283,Sahtú
+284,Lago Niassa
+285,Lake Nyasa
+286,Lake Nyassa
+287,Lowerzer See
+288,Lake Lungern
+289,Lungerensee
+290,Lungernsee
+291,Lake Oeschinen
+292,Oeschinensee
+293,Beloe Ozero
+294,Ladoga
+295,Lago d'Iseo
+296,Sebino
+297,Lake Peipsi-Pihkva
+298,Lake Peipus-Pskov
+299,Peipus
+300,Saint Marys Loch
+301,Lesser Prespa
+302,Mikri Prespa
+303,Prespa e Vogel
+304,Small Prespa
+305,Lake Lacha
+306,Lago del Naret
+307,Lago di Naret
+308,Laguna Las Momias
+309,Orivesi
+310,Igl Lai
+311,Lake Afdera
+312,Laguna Loriscota
+313,Reservoir des Laquets
+314,Lake Don Juan
+315,Asale
+316,Asahle
+317,Assale
+318,Tai Hu
+319,Taihu
+320,Lake T'ai
+321,Lake T'ai-hu
+322,Lake Tae
+323,Lake Tai-hu
+324,Lake Taihu
+325,T'ai Hu
+326,T'ai-hu Lake
+327,Tae Lake
+328,Tai-hu Lake
+329,Taihu Lake
+330,the Grand Lake
+331,the Great Lake
+332,Orlinskoe Lake
+333,Orlinskoye Lake
+334,Chyornoe ozero (Gatchina)
+335,Danau Sentani
+336,Sentani Lake
+337,Lago d'Orta
+338,Lago di Pusiano
+339,Champlain
+340,Sasthamkotta Lake
+341,Lake Ballivian
+342,Mjøsen
+343,Duortnosjavri
+344,Duortnosjávri
+345,Torne Träsk
+346,Torniojärvi
+347,Lake Vozhe
+348,Lake Dweru
+349,Lake George Uganda
+350,Lake Syamozero
+351,Säämäjärvi
+352,Seämärvi
+353,Kunow Lake
+354,Idjajavri
+355,Iijäuʹrr
+356,Ijjävri
+357,Yliki
+358,Prespa lakes
+359,Lake Kilpisjärvi
+360,Loch Neagh
+361,Zlate Piesky
+362,Lake Poyang
+363,Lake P'o-yang
+364,Lake Po-yang
+365,P'o-yang Lake
+366,Po-yang Lake
+367,Abaya Hayek
+368,Lago Abaya
+369,Lago Margherita
+370,Abant
+371,Abant Lake
+372,Malchiner See
+373,Tenass Lake
+374,Issik-köl
+375,Ri Hai
+376,Rihai
+377,Temu'ertu Nuo'er
+378,Temurtu Lake
+379,Temurtu Nor
+380,Rõuge Suurjärv
+381,Lake Lauenen
+382,Hüttenerweiher
+383,Huttnersee
+384,Hüttnerseeli
+385,Lake of Staz
+386,Stazersee
+387,Westlake
+388,Sihu
+389,Xizihu
+390,Xihu
+391,Hsi Hu
+392,Qianhu
+393,Hsi-hu
+394,Lake Si-hu
+395,Lake Si-wu
+396,Lake Tsien-ho
+397,Qian's Lake
+398,Qiantang Lake
+399,Si Hu
+400,Si-hu
+401,Si-wu
+402,Tsien-hu
+403,Tsien's Lake
+404,Wulin Lakes
+405,Lake Tulos
+406,Rodliner See
+407,Complexe lac de Tunis
+408,Lake Moya
+409,Hurgan Nuur
+410,Lake Futalaufquen
+411,Wairarapa Moana
+412,Evijärvi
+413,Lake Druksiai
+414,Lake Drūkšiai
+415,Grunsee
+416,Lake Bosten
+417,Lago de Maracaibo
+418,Lake Malar
+419,Lake Mälaren
+420,Mälar Lake
+421,Wetter
+422,Lake Wetter
+423,Lake Dali
+424,Dali L.
+425,Dali Lake
+426,Erhai L.
+427,L. Dali
+428,L. Erhai
+429,L. Ta-li
+430,L. Tali
+431,Lake Erhai
+432,Lake Ta-li
+433,Lake Tali
+434,Ta-li L.
+435,Ta-li Lake
+436,Tali L.
+437,Tali Lake
+438,Shikotsu-ko
+439,Lake St. Clair
+440,Lake Naplas
+441,Lake Dillingen
+442,Copaic lake
+443,Kopaida
+444,Dåtnejaevrie
+445,Riserva naturale Lago di Montepulcian
+446,Vastenjaure
+447,Lake Teletskoe
+448,Lake Teletskoye
+449,Teletskoye Ozero
+450,Lago di Zoccolo
+451,Lake Millstatt
+452,Dambal
+453,Dembel
+454,Hora-Dambal
+455,Lake Ziway
+456,Zeway
+457,Ziwai
+458,Ziway
+459,Zoai
+460,Zouai
+461,Trasimene Lake
+462,Lake Keret
+463,Ohrid
+464,Lake of Ochrida
+465,Balaton
+466,Platten-See
+467,Benacus
+468,(Lago) Benaco
+469,Lach de Garda
+470,Lago di Garda
+471,Reservoir du Grand-Large
+472,Lago de Texcoco
+473,Lac de Neuchatel
+474,Lake Neuchatel
+475,Lake of Neuchâtel
+476,Lago Maggiore
+477,Verbano
+478,Lake Verbano
+479,Verbannus
+480,Lac des Quatre Cantons
+481,Vierwaldstättersee
+482,Guaiba Lake
+483,Guaíba river
+484,Lago Guaíba
+485,Rio Guaiba
+486,Lake Chinancocha
+487,Lake Orcancocha
+488,La’angcuo
+489,La’nga Co
+490,Langacuo
+491,Danau Linow
+492,Tondano Lake
+493,Semmelsee
+494,Selbusjø
+495,Dechsendorfer Weiher
+496,Demenz-See
+497,Demmin-See
+498,Lake Brosno
+499,Manapōuri
+500,Moturau
+501,Lake Wanaka
+502,Oanaka
+503,Baidam Tal
+504,Fewa Lake
+505,Fewa Tal
+506,Phewa Tal
+507,Loch Èire
+508,Zillmannsee
+509,Pielavesi
+510,Lake Haik
+511,Jezioro Wielimie
+512,Grabicański jazor
+513,Lake Guiers
+514,Lysimacheia
+515,"Gålåvatnet, Sør-Fron"
+516,Kamencove jezero
+517,Soin See
+518,Qingche Hu
+519,Saidang Co
+520,Seldang tso
+521,Deransko Jezero
+522,Deransko Lake
+523,Masazirgol
+524,Massasyr-Gel
+525,Loch Lydon
+526,Jezioro Resko Przymorskie
+527,Ellsworth Subglacial Lake
+528,Wilkin Karra
+529,'Chiuta
+530,Lake Sapsho
+531,Lake Semyonovskoye
+532,Semyonovskoye Ozero
+533,Lake Kildinskoye
+534,Lac Kinkony
+535,Lake Léré
+536,Lere Lake
+537,Lake Dyupkun
+538,Lake Arakhley
+539,Lake Volgo
+540,Ozero Volgo
+541,Lake Vselug
+542,Lac Oku
+543,Paljeozero
+544,Ubinskoe Lake
+545,Ubinskoye Ozero
+546,Lake Sandal
+547,Kronotskoe Lake
+548,Lake Manas
+549,Lake Manosarovar
+550,Lake Mansarovar
+551,Manasa Sarovar
+552,Manosarovar Lake
+553,Mansarovar Lake
+554,Mapam Yum Co
+555,mapang yongcuo
+556,Mapham Yu Tso
+557,Mapham Yumtso
+558,Lake Otradnoye
+559,Zürsersee
+560,Gmunden Lake
+561,Gmünden Lake
+562,Gmunden Sea
+563,Gmünden Sea
+564,Gmunder See
+565,Gmünder See
+566,Lake Gmunden
+567,Lake Gmünden
+568,Lake Traun
+569,Traun Lake
+570,Nam Co Lake
+571,Namucuo
+572,Hsi-tzu Hu
+573,Hsi-tzu Lake
+574,Hsi-tzu-hu
+575,Lake Hsi-tzu
+576,Lake Xizi
+577,Xizi Hu
+578,Xizi Lake
+579,Chelenko Lake
+580,General Carrera Lake
+581,Lake Buenos Aires
+582,Lake General Carrera
+583,Lake mweru
+584,Pantano de Puentes
+585,Khadzhibey Estuary
+586,Khadzhibey Liman
+587,Khadzhybei Estuary
+588,Tarjannevesi
+589,Loch Lic-aird
+590,Valday
+591,Lake Valdayskoye
+592,Matana
+593,Lake Matana
+594,Matano Lake
+595,Lago Alumine
+596,Imja Lake
+597,Minnewater
+598,Yurkhyamyayarvi
+599,Ayrag Nuur
+600,Lake Pyhäselkä
+601,Pyhäselkä (lake)
+602,Lake Sredneye Kuyto
+603,Srednee Kuyto
+604,Lake Verkhneye Kuyto
+605,Verkhnee Kuyto
+606,Sia Maubara
+607,Mellensee (Lychen)
+608,Ebi Lake
+609,Ebi Nor
+610,Lake Caohai
+611,Molf-See
+612,Momella Lakes
+613,Muurajärvi
+614,Muuramejärvi
+615,Mösersche See
+616,Møsvann
+617,Lüner Lake
+618,Tangra Yum Tso
+619,Dangrayum
+620,Dangreyongcuo
+621,Tang Yumco
+622,Tanggula Hu
+623,Tanggulayoumucuo
+624,Tangra tso
+625,Tangra Yum
+626,Taraspsee
+627,Stefanie
+628,Basso Naebor
+629,Chuwaha
+630,Lake Istifanos
+631,Lag da Cresta
+632,Lag Grond
+633,Grosser Moossee
+634,Chuebodensee
+635,Trubtensee
+636,Hallstatt Lake
+637,Hallstätter lake
+638,Egelsee (Aargau)
+639,Schwarzsee (Zermatt)
+640,Samtisersee
+641,Lake Chemong
+642,Tae Rak
+643,Lake Laycock
+644,Ngayartakujarra
+645,Lake Hauroto
+646,Lake Ianthe
+647,Matahi
+648,Lake Kanieri
+649,"Lake Mackintosh, Tas."
+650,"Lake Mackintosh, Tasmania"
+651,Lake Mary (Queensland)
+652,"Lake Mary, Queensland"
+653,Lake Xingyun
+654,"Lake Placid, Queensland"
+655,"Lake Repulse, Tas"
+656,"Lake Repulse, Tasmania"
+657,Lake Rotoroa (Hamilton Lake)
+658,Lake Monteith
+659,Lake of Monteith
+660,Lake Kore
+661,Lankower See (Dechow)
+662,Laguna do Norte
+663,Laguna Mandaú
+664,Laguna Mundaú
+665,Mundau Lagoon
+666,Wockninsee
+667,Loch Ma-Ruibhe
+668,Loch Ard Achadh
+669,Loch Ardachie
+670,Hoosichisick Lake
+671,Hoosicwhisick Lake
+672,Hoosicwhisick Pond
+673,Houghton Pond
+674,Wissahissic Pond
+675,Wissahissick Pond
+676,Lac Yoa
+677,Lake Sarkany
+678,Sárkány-tó
+679,Sas Lake
+680,Sás Lake
+681,Sasto
+682,Cami Lake
+683,Lake Cami
+684,Lake Vygozero
+685,Puulavesi
+686,Lake Gołdap
+687,Har Us Nuur
+688,Lac Ntomba
+689,Loch Càm
+690,Loch Còrr
+691,Loch Dearg an Sgorra
+692,An Eadarloch
+693,Loch Dabhach a' Phùir
+694,Loch Druidibeg
+695,An Loch Daingeann
+696,Loch an Dainginn
+697,"Loch Fada, Islay"
+698,Loch Garry (Perth and Kinross)
+699,"Loch Garry, Dalnaspidal"
+700,"Loch Garry, Perthshire"
+701,Loch Garadh
+702,Loch Hòb
+703,Loch Laghail
+704,Loch Ceiteirein
+705,Loch Carn a’ Mhaoil
+706,Loch Seile
+707,Loch nan Doirb
+708,Luotuo Hu
+709,Ngamong Co
+710,Magdalenensee
+711,Daskylitis
+712,Lake Kus
+713,Lake Manyas
+714,Loch Glenastle
+715,Glindower See
+716,Lake Pyasino
+717,Pyasino Lake
+718,lac d'Hourtin et de Carcans
+719,lac d'Hourtin-Carcans
+720,Lac d'Hourtin-Carcans
+721,Gorin-See
+722,Jablanica Lake
+723,Elterwater
+724,Ferropolissee
+725,Napaktulik
+726,Takijuq Lake
+727,Takiyuak Lake
+728,Loch Dùin
+729,Großer Tessiner See
+730,Upahler See
+731,Tobellus Duży
+732,Großer Peetschersee
+733,Hop
+734,Hirgis Nuur
+735,Laguna Corani
+736,Daryācheh-ye Ţashak
+737,Daryācheh-ye Ţashk
+738,Madhabpur Lake
+739,Lake Bolon
+740,Elno
+741,Botköl
+742,Aguelmam n’ Sidi Ali
+743,Lake Nerpichye
+744,Lake Ozhogino
+745,Kucherla Lake
+746,Kucherlinskoye ozero
+747,Kachura Lake (Lower)
+748,Shangrila Lake
+749,Sporawskaye
+750,Höyhenjärvi
+751,Bajjeeannu
+752,Buhcajávri
+753,Pâʹjj-jäuʹrr
+754,Pâʹjj-jeänjäuʹrr
+755,Poʒʒjäuʹrr
+756,Esey Köli
+757,Lake Korgalzhyn
+758,Ozero Isey
+759,Ozero Korgalzhy
+760,Ozero Kurgal’dzhin
+761,Ozero Kurgal’jin
+762,Nebel
+763,Kamish-Samar Lakes
+764,Kuialnyk Estuary
+765,Kuyalnik Estuary
+766,Kuyalnik Liman
+767,Lake Ngosi
+768,Nakerjaure
+769,Jezioro Niegocin
+770,Lake Tolbo
+771,Ogii Lake
+772,Ogii Nuur
+773,Lago O'Higgins
+774,Lake Temiscouata
+775,Gárddajávri
+776,Lake Ranco
+777,Humedal Lucre - Huacarpay
+778,Lagoa de Obidos
+779,Aleknagik Lake
+780,Bde Makaska
+781,Lake Medoza
+782,Lake Mendoza
+783,Mde Maka Ska
+784,Mde Makaska
+785,Mde Med'oza
+786,Mde Medoza
+787,Vican volcanic complex
+788,Neukloster See
+789,"Oneida Lake, New York"
+790,"Oneida Lake, USA"
+791,Ihotry
+792,Lake Reschen
+793,Giebbnejávrre
+794,Bajep Ruovdajávrre
+795,Jezioro Drużno
+796,Lake MacKenzie
+797,Drömling
+798,Kamilikuak
+799,Hvitavatn
+800,Lenzer See
+801,Leopoldsteiner See
+802,Leppin-See
+803,Lyjmede
+804,lamu lacuo hu
+805,Oracle Lake
+806,Ozero Shartash
+807,Loch Eireachd
+808,Lake
+809,Lake Ekityki
+810,Loch Beag Bhuirgh
+811,Loch Uraraidh
+812,Loch Bhruist
+813,Legińskie Jezioro
+814,Jues
+815,Jües
+816,Jues-See
+817,Lake Tamigami
+818,Lake Timagami
+819,Kammer See
+820,Hanas Lake
+821,Hanasi Lake
+822,lake of Hanas
+823,Buḩayrat at Timsāḩ
+824,Ploggen See
+825,Mattmarksee
+826,Garren-See
+827,Greyerzersee
+828,Lac de la Gruyere
+829,Lake of Gruyere
+830,Lake of Gruyère
+831,Massersee
+832,Lac de la Kompienga
+833,Lac Mai-Ndombe
+834,Huttwilersee
+835,Blausee (Bern)
+836,Burgäschisee (prähistorische Seeufersiedlung)
+837,Lag Prau Pulte
+838,Lake Tuusulanjärvi
+839,Tuusulanjärvi
+840,Lai da Tuma
+841,Lag da Toma
+842,Lake Toma
+843,Davoser See
+844,Davosersee
+845,Lag la Cauma
+846,Lai da Cauma
+847,Großer Müggelsee
+848,Rießer See
+849,Rießersee
+850,Craimoos-Weiher
+851,Ash Meadows Springs
+852,Gaoyou
+853,Kao-yu
+854,Kao-yu Lake
+855,Lake Gaoyou
+856,Lake Kao-yu
+857,Lake Peixe
+858,Peixe Lake
+859,Loch Àird na Hogh
+860,Loch Ardnahoe
+861,Lacul Sinoe
+862,Wastwater
+863,Saif-ul-Muluk Lake
+864,Saiful Muluk Lake
+865,Lake Okanagan
+866,Lake Berzdorf
+867,Tagebau Berzdorf
+868,Caceres Lake
+869,Hulunhu National Natural Reserve
+870,Lake Taal
+871,Bombón Lake
+872,Lake Minto
+873,Lac Qui Parle
+874,Antholzersee
+875,Lake Antholz
+876,Abashiri-ko
+877,Bannoye Ozero
+878,Lake Dusia
+879,Loch Tollie
+880,Crazy Well Pool
+881,Sebezhskoye Ozero
+882,Lukomlskoye
+883,Lake Asvieja
+884,Lake Osveya
+885,Osveyskoye Lake
+886,Lake Mstino
+887,Lake Turgoyak
+888,Ozero Issyk
+889,Loch Nabhair
+890,Lake Neufchateau
+891,Totesee
+892,Truebsee
+893,Lac des Tailleres
+894,Lac de Chaillexon
+895,Lägh dal Lunghin
+896,Gusinoe Lake
+897,Bettenauerweier
+898,Bemba
+899,Bangweolo
+900,Shuyezero
+901,Suoyarvi
+902,Ozero Suoyarvi
+903,Suojarwi
+904,Dalai nuur
+905,Dalinuoer National Natural Reserve
+906,Wagitalersee
+907,Palpuognasee
+908,Turlersee
+909,Lutzelsee
+910,Marjelensee
+911,Zintun
+912,Ji̍t-goa̍t-thâm
+913,Lake Candidius
+914,Lake Riyue
+915,Riyue Lake
+916,Rìyuè tán
+917,Jitsugetsu-tan
+918,Nin-Isivatan Lake
+919,Wazaqan
+920,Zintun a Wazaqan
+921,Jitsugetsutan
+922,Lake Jingpo
+923,Log na Sionna
+924,Rangkūl
+925,Lac Pontchartrain
+926,Lake Hoyran
+927,Bala Lake
+928,Lake Bala
+929,Moncenisio Lake
+930,Loasejávri
+931,Lake Engozero
+932,Loch Leathan an Sgòrra
+933,Konnevesi (lake)
+934,Lake Konnevesi
+935,Ōtāpara
+936,Lake Patzcuaro
+937,Nonnen See
+938,Loch Tatha
+939,The Pyramid
+940,Hachirogata
+941,Lake Hachiro
+942,Loch Obha
+943,Estany de Banyoles
+944,Lake Banyoles
+945,Fianga
+946,Guéré Lake
+947,Lake Pskov
+948,Pihkva
+949,Pskovskoe Lake
+950,Qullpaqucha
+951,Salar de Vacas
+952,Hung-te-hu
+953,Hung-tze Lake
+954,Hungtze Hu
+955,Hungtze Lake
+956,Hungtze-Hu
+957,Lake Hung-tze
+958,Lake Hungtze
+959,Dai Hai
+960,Lake Daihai
+961,Lake Peten Itza
+962,Ɂedacho Túe
+963,Muddusjärvi
+964,Muddusjavri
+965,Muddusjávri
+966,Mudusjavri
+967,Mudusjávri
+968,Mudusjävri
+969,Muttusjärvi
+970,Reevhtse
+971,Lake Yanisyarvi
+972,Yanisyarvi
+973,Lake Ulungur
+974,Lake of Liepāja
+975,Hayes Water
+976,Lake Mille Lacs
+977,Melkoe Lake
+978,Melkoye Lake
+979,Loch Eanaich
+980,Lake Segozero
+981,Lake of Carezza
+982,Lake Kastoria
+983,Vistonida Lake
+984,Trichonida
+985,Trichonida Lake
+986,Jezioro Hańcza
+987,Hvitarvatn
+988,Besenreep-See
+989,Hatun Wayllaqucha
+990,Laguna Pastos Grandes
+991,Wolar Lake
+992,Wullar Lake
+993,Dryvyaty
+994,Stanley Pool
+995,Lake Nkunda
+996,Klein Pritzer See
+997,Kara Kul
+998,Kara Kul Lake
+999,Kara-kul
+1000,Lake Kara Kul
+1001,Lake Kara-kul
+1002,Lake Karakul
+1003,Lake Qarakul
+1004,Qarakul
+1005,Qarakul Lake
+1006,Lac Fitri
+1007,Cochrane
+1008,Lake Cayuga
+1009,Kulundinskoe
+1010,Lake Kulundinskoye
+1011,Råstojaure
+1012,Store Rostavatn
+1013,Storrostavatnet
+1014,Lac Sainte-Claire
+1015,Maistaller Weiler
+1016,Lake Debo
+1017,Manokīwai
+1018,Monowai Lake
+1019,Crvanjsko
+1020,Crvanjsko Lake
+1021,Uloško
+1022,Lake Bočac
+1023,Alagovac Lake
+1024,Loch Ba
+1025,Lake Markakol
+1026,Sasykkol Lake
+1027,Myastra
+1028,Lake Paanajärvi
+1029,Panayarvi
+1030,Dowzha
+1031,Byelaye
+1032,Biełaje
+1033,Blada
+1034,Blednaje
+1035,Bliada
+1036,Blyada
+1037,Blyednaye
+1038,Peters Reservoir
+1039,Chalupa Lake
+1040,Lake Ezerische
+1041,Femunden
+1042,lac Guillaume-Delisle
+1043,Richmond Gulf
+1044,Colorada Lake
+1045,Hồ Ba Bể
+1046,Saroma-ko
+1047,Lago di Tret
+1048,Qilin Hu
+1049,Selincuo
+1050,Tso Ziling
+1051,Sêrling Co
+1052,Serling tso
+1053,Siling Co
+1054,Schulen-See
+1055,Ficht-See
+1056,Wolfskuhl
+1057,Northern Darfur Megalake
+1058,West Nubian Paleolake
+1059,Hofsee (Federow)
+1060,Hornborgasjön
+1061,Peter Pond
+1062,Hottah
+1063,Lago Huaytunas
+1064,Lake Tikshozero
+1065,Ozero Tiksheozero
+1066,Tiikšenjärvi
+1067,Lake Ondozero
+1068,Juurusvesi
+1069,Conguillio Lake
+1070,Krøderfjorden
+1071,Lake Disappointment
+1072,Mogilnoye
+1073,Loch Dè
+1074,Sok
+1075,Lake Nyuk
+1076,Nokko
+1077,Nuokkijärvi
+1078,Nyukka
+1079,Nyuko
+1080,Nyukozero
+1081,Garagol
+1082,Sevlich
+1083,Niedertrumer See
+1084,Lake Hawea
+1085,Loch Obhaich
+1086,Lagh de Cama
+1087,Lake Sibaya
+1088,Lake Sibayi
+1089,Badesee Weisslahn
+1090,Badesee Weißlahn
+1091,Weisslahnsee
+1092,Badesee Rossau
+1093,Bahi Swamp
+1094,Balıklıgöl and Hz. Ibrahim Maqam
+1095,Barleber See
+1096,Barm-See
+1097,Lake Belyo
+1098,Lake Yangcheng
+1099,Yangchenghu
+1100,Yang Cheng Hu
+1101,Yang Cheng Lake
+1102,Lake Michigan-Huron
+1103,Michigan-Huron
+1104,Michigan–Huron
+1105,Lanao
+1106,Aranda Lake
+1107,Lake Aranda
+1108,Lanao Lake
+1109,Harik Lake
+1110,Lake Harik
+1111,Plankensteinsee
+1112,Rehja
+1113,Irtyash
+1114,Irtyash Lake
+1115,Feldbergsee
+1116,Lago Uru Uru
+1117,Lake Nizhneye Kuyto
+1118,Bergsee Oberlübbe
+1119,Delamar Lake
+1120,Daryacheh-ye Gohar
+1121,Lhakpa Pool
+1122,Kleinvieler See
+1123,Lac Iro
+1124,Itel-Teich
+1125,Lake McKerrow
+1126,Lake McKerrow / Whakatipu Waitai
+1127,Ōkare
+1128,Saint Lucia Bay
+1129,Lake Yonozero
+1130,Tiefwaren
+1131,Blidinjsko Lake
+1132,Rotomairewhenua
+1133,The Blue Pool
+1134,Lake Ruovesi
+1135,Ruovesi (lake)
+1136,Boekzeteler See
+1137,Virmayarvi
+1138,Keitele
+1139,Keitele (lake)
+1140,Keitelejärvi
+1141,Bogen Lake
+1142,Lake Bogen
+1143,Laguna de Fuquene
+1144,Oberueckersee
+1145,Bodom Lake
+1146,Bodominjärvi
+1147,Lago Llanquihue
+1148,Breiter Luzinsee
+1149,Unterückersee
+1150,Lake Kwinalt
+1151,Lake Kwinault
+1152,Queniult Lake
+1153,Quinaielt Lake
+1154,Quinaiult Lake
+1155,Quinault Lake
+1156,Quiniault Lake
+1157,Holden i Verran
+1158,Geavdnjajavri
+1159,Eidevatnet
+1160,Faepmiejaevrie
+1161,Famvatnet
+1162,Ráhpukjávrre
+1163,Bovrojávri
+1164,Galbajavri
+1165,Stuora Galbajavri
+1166,Stuorajavri
+1167,Virdnejavri
+1168,Lahpojavri
+1169,Keaisajavri
+1170,Keaisajávri
+1171,Stuorrajavri
+1172,Bajašjavri
+1173,Gáddeluoppal
+1174,Hasetjern
+1175,Hasetjørna
+1176,Hasseltjernet
+1177,Kattolampola
+1178,Tohmajärvi
+1179,Lake Cardiel
+1180,"Tooms Lake, Tasmania"
+1181,"Tooms Lake, Tasmania, Australia"
+1182,Niderrietweiher
+1183,Lake Chudzyavr
+1184,Ozero Kushmurun
+1185,Tröndel See
+1186,Petres lake
+1187,Tuggner See
+1188,Tuggnersee
+1189,Hoton Nuur
+1190,Lake Abrau
+1191,Palovesi-Jäminginselkä
+1192,Lago del Toro
+1193,Khoz Lake
+1194,Palik
+1195,Jezioro Narie
+1196,Southern Volas
+1197,Southern Volasa
+1198,Tsomoriri Wetland Conservation Reserve
+1199,Piller See
+1200,Piper-See
+1201,Tikhtozero
+1202,Pisht-ozero
+1203,Pista-Yarvi
+1204,Pistayarvi
+1205,Porttipahta
+1206,Vesijärvi (Lahti)
+1207,Vesijärvi (Päijänne Tavastia)
+1208,Rhetoi
+1209,Kovada Gölü
+1210,Ozero Vivi
+1211,Krebs-See
+1212,Alexandrina Lake
+1213,Lake Kyyjärvi
+1214,Küçükçekmece Gölü
+1215,Visuvesi
+1216,Vaskivesi
+1217,Vlietlanden
+1218,Loch Hakon
+1219,Horowhenua Lake
+1220,Warder See
+1221,Lake Zülpich
+1222,Wassersportsee Zülpich
+1223,Totenmaar
+1224,Oudegaasterbrekken
+1225,Loamejávrre
+1226,Westen-See
+1227,Ypacarai Lake
+1228,Danau Dibaruh
+1229,Koppananjärvi
+1230,Ozero Sudach'ye
+1231,Earthquake Lake
+1232,Yelcho
+1233,Lake Yelcho
+1234,Lake Rawa Pening
+1235,Imuta Pond
+1236,Lake Imuta
+1237,Izu-numa and Uchi-numa
+1238,Mandiore Lake
+1239,Presidente Rios Lake
+1240,Geestmermeer
+1241,Lake Miragoane
+1242,Kaltovesi
+1243,lake Müggelsee
+1244,Mugglesee
+1245,Lej da Champfer
+1246,Lake Atter
+1247,Liân-tî-thâm
+1248,Rentanha
+1249,Lake Topozero
+1250,Birkensee (Dingolfing)
+1251,Sapanca Gölü
+1252,Concepcion Lake
+1253,Jezioro Ełckie
+1254,Lag da Canova
+1255,Leg da Canova
+1256,Fählensee
+1257,Falensee
+1258,Lauter See
+1259,Hecht See
+1260,Lake Merin
+1261,Logoon Mirim
+1262,Schmaler Luzinsee
+1263,Lonar crater
+1264,Deenaalee Bene
+1265,Wustrow-See
+1266,Wössner See
+1267,Lake Ausee
+1268,Lejia Lake
+1269,Töllevinjärvi
+1270,Keli Lake
+1271,Ashtamudi Wetland
+1272,Kalde Mage
+1273,Lac de la Haute-Sure
+1274,Lac de la Haute-Sûre
+1275,Upper Sure Lake
+1276,Lake Sterzh
+1277,Lago Paimun
+1278,Lago Peninsula
+1279,Lago Pico Numero Uno
+1280,Lago Pilhue
+1281,Lake Pletipi
+1282,Lago Polcahue
+1283,Lago Pulmari
+1284,Lago Quillen
+1285,Red Indian Lake
+1286,Lake Rivadavia
+1287,Lake Rotoma
+1288,Tba Saghamo
+1289,Lake Saint-Charles
+1290,Saint Charles Lake
+1291,Saint-Charles Lake
+1292,Lake Strobel
+1293,Strobel Lake
+1294,Cheybek-Kohl
+1295,Cheybekkyol
+1296,Obernberger Rohrsee
+1297,Pagsum Co
+1298,Basong cuo
+1299,Basong Tso
+1300,Draksum tso
+1301,Pagsum Tso
+1302,Pasang Tso
+1303,Godzareh depression
+1304,Lake Tsimanampesotse
+1305,Tsimanampesotse
+1306,Tsimanampetsotsa
+1307,Lake Khanskoye
+1308,Lake Pekulney
+1309,Pekulneyskoe
+1310,Aguelmam Azegza
+1311,Aguelmane Azigza
+1312,Toolibin Lake (also known as Lake Toolibin) Wetland of International Importance (Ramsar Site)
+1313,Toolibin Lake (also known as Lake Toolibin)
+1314,Lago Tromen
+1315,lac Walker
+1316,Lower Columbia Lake
+1317,Lac aux Allumettes
+1318,Lake Akkem
+1319,Lac d'Argentu
+1320,Lac d'Armor
+1321,Galichskoe
+1322,Lake Galichskoye
+1323,Albert Falls Dam Reservoir
+1324,Juglas Ezers
+1325,Morske oko
+1326,Ozero Sartlan
+1327,Kochi Lake
+1328,Kuchukskoe
+1329,Kuchukskoye Lake
+1330,Sukhodolskoye Ozero
+1331,Vuoksa Lake
+1332,Lac de Caillaouas
+1333,Cheticamp Flowage
+1334,Etang de Lers
+1335,Etang de Lherz
+1336,Étang de Lherz
+1337,Caldera De Coatepeque
+1338,Chiriqui Lagoon
+1339,Laguna Chiriquí
+1340,Ala-Enonvesi
+1341,Yeak Loam
+1342,Lago Coipasa
+1343,Zeribar
+1344,Zrebar Lake
+1345,Miscanti Lake
+1346,Lake Jabbūl
+1347,Lake Köyliö
+1348,Lake Köyliönjärvi
+1349,Čuäʹlmmjäuʹrr
+1350,Vouvatusjärvi
+1351,Vââggtemjäuʹrr
+1352,Vagatamjávri
+1353,Vouvatus
+1354,Boršejávri
+1355,Bossoyavrre
+1356,Lough Houel
+1357,Lough Ouel
+1358,Llangors Lake
+1359,Llyn Syfaddan
+1360,Llyn Syfaddon
+1361,etang Saumatre
+1362,Etang Saumâtre
+1363,Lake Azuei
+1364,Lake Azuéi
+1365,Lac de Geronde
+1366,Bor Talao
+1367,Lake Otun
+1368,Pashozero Lake
+1369,Herăstrău Lake
+1370,Sarısu
+1371,Bergsche Plassen
+1372,Lutkemeerpolder
+1373,Salganjavri
+1374,Gålmešjavri
+1375,Golmmešjávri
+1376,Stuorab Kolmmesjavri
+1377,Biggejavri
+1378,Vájmmojávrre
+1379,Iptojavri
+1380,Kjelvatnet i Ballangen
+1381,Aalesjaevrie
+1382,Saemienboelve
+1383,Daarenege
+1384,Árajávri
+1385,Somájávri
+1386,Somášjávri
+1387,Lake Argentino
+1388,Lac Aticonac
+1389,Lake Tippecanoe
+1390,Lake of Ioannina
+1391,Pambotis
+1392,Aursunden
+1393,Gojal Lake
+1394,Jezioro Szurpiły
+1395,Svinavatn
+1396,Hawassa
+1397,Awassa
+1398,Lake Awassa
+1399,Lake Hawassa
+1400,Aydingkol
+1401,Lago Chardonnet
+1402,lago Minisini
+1403,lago Miseno
+1404,Lago Serru
+1405,Serrù Lake
+1406,Lake Vej del Bouc
+1407,Bacino del Brasimone
+1408,Lago di Mongrando
+1409,lago di Serraia
+1410,lago d'Alleghe
+1411,Lake of Auronzo
+1412,Lago di Firenzuola
+1413,Lago di Doberdo
+1414,Lago di Fogliano
+1415,Fundanus lacus
+1416,Nica
+1417,Ozero Shirshova
+1418,Olkhovoye
+1419,Armijo
+1420,Armieja
+1421,Armiyo
+1422,Ormieja
+1423,Ormyeya
+1424,Lake Orsha
+1425,Niedersonthofener See
+1426,Niedersonthofner See
+1427,Lake Songkhla
+1428,Lake Neves
+1429,Lake Lappach
+1430,Lake Lestijärvi
+1431,Bállávvre
+1432,Gaallajaevrie
+1433,Låddejávrre
+1434,Bođatjávri
+1435,Graesiejaevrie
+1436,Gräsvattnet
+1437,Gårttjejávrre
+1438,Kruvhtegenjaevrie
+1439,Prohner See
+1440,Pratschseen
+1441,Category:Psifta Lake
+1442,Phoibaian Lake
+1443,Gurigöl Lake
+1444,Quri-gol Lake
+1445,Lake Lovering
+1446,Ahitsõ järv
+1447,Iron woman
+1448,Rambower See
+1449,Loch Trìochatan
+1450,Daryācheh-ye Sāhūn
+1451,Lake Sahun
+1452,Stadtsee (Rendsburg)
+1453,Rittermannshäger See
+1454,Roter See (Brüel)
+1455,Lake Runstedt
+1456,Runstedt Lake
+1457,Jezioro Serwy
+1458,Sieblebener Teich
+1459,Lake Simpele
+1460,Hoornse Plas
+1461,Qaraaoun Lake
+1462,Qaraoun Reservoir
+1463,Pleso
+1464,Asquam Lake
+1465,Lac Deschenes
+1466,Jandara Lake
+1467,Agotawekami Sagahigan
+1468,Lake Duparquet
+1469,Dzialandée
+1470,Epuyen Lake
+1471,Fontana Lake
+1472,Lago Fontana
+1473,Lac Gabet
+1474,Amqui Lake
+1475,lac Humqui
+1476,Hyō Ko
+1477,Farihy Itasy
+1478,Itasy
+1479,"Itasy, Lake"
+1480,Lake Itasihanaka
+1481,Lac Kalenda
+1482,Libanda lake
+1483,Lake Landu
+1484,Lake Lindoe
+1485,Baoyang Creek
+1486,Baoyang River
+1487,Baozhang Canal
+1488,Baozhang Creek
+1489,Baozhang River
+1490,Changchun River
+1491,Narrow West Lake
+1492,Paoshan Creek
+1493,Paoshan River
+1494,Shou Hsi Hu
+1495,Shou Hsi-hu
+1496,Shou Si Hu
+1497,Shou Xi Hu
+1498,Shou Xihu
+1499,Shou-hsi-hu
+1500,Shouxi Lake
+1501,Shouxihu
+1502,Slim West Lake
+1503,Slimmer West Lake
+1504,Thin West Lake
+1505,Thinnish West Lake
+1506,West Lake in Yangzhou
+1507,Yangzhou's West Lake
+1508,Lac Edouard
+1509,South Four Lake
+1510,LakeNansi
+1511,Laguna La Angostura
+1512,Lake Taymyr
+1513,Big Traverse Bay
+1514,Lake Des Isles
+1515,Lake du Bois
+1516,Aike
+1517,Äyke
+1518,Köyceğiz Gölü
+1519,Vyhanaŭskaje
+1520,Switiaz
+1521,Riči
+1522,Rychy
+1523,IJzerenman
+1524,90°E Lake
+1525,Lake Baiyang
+1526,Baiyangdian
+1527,Baiyangdian Lake
+1528,Lake Baiyangdian
+1529,Aci Lake
+1530,Lake Hammer
+1531,Salmiyarvi
+1532,Tjoamodisjávrre
+1533,Kongevollvatnet
+1534,Flatisvatnet
+1535,Sarvejællanjaevrie
+1536,Čoađgejávri
+1537,Tjårdavatnet
+1538,Aahkanjaevrie
+1539,Indre Fjærvatn
+1540,Ruoidnajávri
+1541,Guoledisjávrre
+1542,Tjoarvekjávrre
+1543,Eldrevatn
+1544,Kråkmovatnet
+1545,Skilggajávri
+1546,Kallvågvatnet
+1547,Silldavuopjávrre
+1548,Lake Nerpichye (Sakha Republic)
+1549,Juovvajavri
+1550,Ragesjavri
+1551,Bajit Spielgajavri
+1552,Nissojavri
+1553,Buođgajávri
+1554,Kovvannet
+1555,Vuolit Spielgajavri
+1556,Latnetjavri
+1557,Ga-edawaii-mamiwung Sagaiigun
+1558,Pamitchi Gumaug
+1559,Lake Bienville
+1560,Gelters Woog
+1561,Großkaynaer See
+1562,Lake Weßling
+1563,Ab-e Estada
+1564,Āb-e Īstāda
+1565,Āb-e Īstādeh-ye Moqor
+1566,Lake Istada
+1567,Het Nieuwe Meer
+1568,Laguna Maracaibo
+1569,Arolla Lake
+1570,Blue Lake of Arolla
+1571,Lago Martin
+1572,Saguling Lake
+1573,Lake Manchar
+1574,Manchhar Lake
+1575,Galitsa
+1576,Ozero Suav-Yarvi
+1577,Suavyarvi
+1578,Book See
+1579,Griebnitz See
+1580,Lake Cospuden
+1581,Goos See
+1582,Grosser Arber See
+1583,Rachel See
+1584,Labynkyr
+1585,Loch Asainn
+1586,Loch Asainte
+1587,Waimangu Cauldron
+1588,Bolshoe Yashaltinskoe
+1589,Big Vudyavr
+1590,Yun Vudyavr
+1591,Canunda
+1592,Coonunda
+1593,Lake Bonney S.E
+1594,Bradaiži
+1595,Brodaiži
+1596,Brodaižu Ezers
+1597,Lago d'Endine
+1598,The nature conservation site Poda
+1599,Lake Ponchozero
+1600,Beauvert Lake
+1601,Leitisvatn
+1602,Sorvagsvatn
+1603,Derwent Water
+1604,Llyn Derwennydd
+1605,Isirere Lake
+1606,Lake Kivijärvi
+1607,Keşiş Gölü
+1608,Turna Lake
+1609,Kirchstücker See
+1610,Kraaker Badesee
+1611,Kloster-See
+1612,See
+1613,Lake Kolvitskoye
+1614,Monumento Naturale Lago Di Fondi
+1615,lake Lases
+1616,Omladinsko Jezero
+1617,Lake Loppio
+1618,Loppio Lake
+1619,Bivieri di Lentini
+1620,Bliveri ri Lintini
+1621,Lentini Lake
+1622,Saturae palus
+1623,lago di Patria
+1624,Lago di Ragogna
+1625,Lago di Ravedis
+1626,Lago Kosovskoye
+1627,The Spotted Lake (Kliluk)
+1628,Loughborough (Ontario : jezero)
+1629,Lake Kubenskoye
+1630,Frobisher
+1631,The Serpentine
+1632,Koroneia Lake
+1633,Lake Seydozero
+1634,Ozero Seydozero
+1635,Seidozero lake
+1636,Järla lake
+1637,Sickla sjö
+1638,Guelehtsjaevrie
+1639,Pantano Sichar
+1640,Arenos Reservoir
+1641,Embalse de Arenoso
+1642,Ha! Ha! Lake
+1643,Alkajaure
+1644,Hotagssjön
+1645,Noskuanselkä
+1646,Lake Guindon
+1647,Lake Acigami
+1648,Lake Errazuriz
+1649,Tālāb-e Ālāgol
+1650,lac Amqui
+1651,Lac Apuabushkash
+1652,Lac de Chambon
+1653,Coulonge Lake
+1654,Lago Cronometro
+1655,Lake Cohoha
+1656,Lac Nzilo
+1657,Caruto Lake
+1658,Crvenjak
+1659,Culvers Lake
+1660,Lago de la Ercina
+1661,Dagtse Tso
+1662,Dagze Co
+1663,Dagze Lake
+1664,Dazecuo
+1665,Taktse tso
+1666,Dagye ma tso
+1667,Dǎjā Cuò
+1668,Dajia Cuo
+1669,Dajia Lake
+1670,Dajie Cuo
+1671,stag rkyal mtsho
+1672,Tak Kyel Tso
+1673,Takgyel tso
+1674,Takkyel Tso
+1675,Mahondand Lake
+1676,Mahudand Lake
+1677,Mahundand Lake
+1678,Darland's Lake Nature Reserve
+1679,Dawa Lake
+1680,Dawa tso
+1681,Dawacuo
+1682,Situ Patengan
+1683,Kaņieris Lake
+1684,Lake Kaņieris
+1685,Dhebar Lake
+1686,Jai Samand
+1687,Diyawanna Oya
+1688,Laguna de Joyuda (Puerto Rico)
+1689,Laguna Joyuda (Puerto Rico)
+1690,Dried Meat Lake
+1691,Dudi Pat sar
+1692,Dudipat Lake
+1693,Dudipat Sar
+1694,Dudipath Lake
+1695,Pielisjärvi
+1696,Lake Megantic
+1697,Lake Fūren
+1698,Akkeshi-ko
+1699,Eling Lake
+1700,Tinnsjø
+1701,Loch na h-Àirde
+1702,Loch Dughaill
+1703,Loch Doule
+1704,Loch a Choin
+1705,Loch-a-Choin
+1706,Lake Beloye
+1707,Lake Iliamna
+1708,Veľké Hincovo Pleso
+1709,Petexbatun
+1710,Laguna Mangueira
+1711,The Sound of Kolind
+1712,Deepor Beel
+1713,Dipur Bīl
+1714,Visan Sar
+1715,Vishan Sar
+1716,Gad Sar
+1717,Bung Binh Thien
+1718,"God lake,"
+1719,Krisan Sar
+1720,Krishan Sar
+1721,Lac superieur de Fully
+1722,Lac supérieur de Fully
+1723,"Cadotte Lake, Alberta"
+1724,An Locha Cham
+1725,Gangbal Lake
+1726,Chalalan Lake
+1727,Chalan Bil
+1728,Rhoda Lake
+1729,Lake Borovoe
+1730,Chetpet Lake
+1731,Stuorraklubmájávvre
+1732,Imba-numa
+1733,Inbanuma
+1734,Lake Imba
+1735,Tsubakimi Lake
+1736,Loch of Clickhimin
+1737,Loch of Clickimin
+1738,Collect Pond (historical)
+1739,Fresh Water Pond
+1740,Lake Colleen
+1741,Laguna Cololo
+1742,Coombabah Lake Conservation Park
+1743,Ozero Serutskoye
+1744,Ozero Usvoya
+1745,Ozero Usvyatskoye
+1746,Ozero Usmyn'
+1747,Khepoyarvi
+1748,Zerenda
+1749,Zerendinskoye
+1750,Ozero Tsevlo
+1751,Tsevlo Lake
+1752,Čortoks
+1753,Chetyrekhverstnoe Lake
+1754,Chyornoye Ozero
+1755,Lago Machonico
+1756,Lake Mahalona
+1757,Lake Matapédia
+1758,Matapedia Lake
+1759,Matapédia Lake
+1760,Lago Menendez
+1761,Lake Menéndez
+1762,Lago Misérin
+1763,Mohasi Lake
+1764,Mohazi Lake
+1765,Lac Mekinac
+1766,Mekinac Lake
+1767,Lago Musters
+1768,Musters Lake
+1769,Daryācheh-ye Nūr
+1770,Nilgaut Lake
+1771,Lago Nonthue
+1772,Großer Rußweiher
+1773,Rydzowka
+1774,Jezioro Rydzówka
+1775,Lindesjön
+1776,Tashi Namtso
+1777,Zharinanmucuo
+1778,Color Lake
+1779,Schloon See
+1780,Schwedt-See
+1781,Schwärze-See
+1782,Schonenbodensee
+1783,Lanaw Sbù
+1784,Langweerderwielen
+1785,Sehlendorfer Binnen See
+1786,Loch Lìobhann
+1787,Lochleven
+1788,Laguna Lachua
+1789,Ozero Koybagar
+1790,Ostamonjärvi
+1791,Sudakovskoye Ozero
+1792,Presqu'île Lake
+1793,Buolbmátjávri
+1794,Pulmankijärvi
+1795,Giengelvihke
+1796,Datkojavri
+1797,Gáhččanjávri
+1798,Gaggajavri
+1799,Gakkajavri
+1800,Ealjejávri
+1801,Ellenvatn
+1802,Ellijärvi
+1803,laguna de los Pajaros
+1804,Lagunas de Las Canteras y el Tejon
+1805,Karataş Gölü
+1806,"Indian Harbour Lake, Nova Scotia"
+1807,"Indian Lake, Minnesota"
+1808,Lake Bulanık
+1809,Gaga Gölü
+1810,Karine Lagoon
+1811,Lake Isle
+1812,Karamık Marshes
+1813,Alauksta Ezers
+1814,Tso Nak
+1815,Cuona Hu
+1816,Cuona Lake
+1817,Nag Co
+1818,Tsonag Lake
+1819,Gyesar Tso
+1820,Joe Pool Reservoir
+1821,Joe Poole Lake
+1822,Jonku
+1823,Shenton Park Lake
+1824,Jumping Caribou Lake
+1825,Ávdinjávri
+1826,Ávvedanjávri
+1827,Evettijærvi
+1828,Evettijärvi
+1829,Ødevatn
+1830,Nuorbejavri
+1831,Gávdnjajávri
+1832,Coal Lagoon
+1833,Laguna del Carbon
+1834,Lake Leksozero
+1835,Lieksajärvi
+1836,Gárddebealjávri
+1837,Gardebæljavri
+1838,Lille Garsjøen
+1839,"Lake Thetis, Western Australia"
+1840,Vyalikaye Kamayskaye
+1841,Lac Tinsogo
+1842,Laguna Tragadero
+1843,Lake Tutira
+1844,Tōfutsu-ko
+1845,Ukiel
+1846,Lake Unari
+1847,Lake Unarijärvi
+1848,Lake Unarinjärvi
+1849,Unari (lake)
+1850,Adacuo
+1851,Addan-tso
+1852,Chuke Hu
+1853,Jagok Co
+1854,Jagok Tso
+1855,Urru Co
+1856,Uru tso
+1857,Wurucuo
+1858,Uurainen
+1859,Uuraistenjärvi
+1860,Lake Varsh
+1861,Ozero Varsh
+1862,"Lake Virginia, New Zealand"
+1863,Lake waccamaw
+1864,Lake Waikaramu
+1865,Lake Waiharera
+1866,Waipōuri
+1867,Walter E Long Lake
+1868,Walter E. Long Lake
+1869,Lake Warden System Wetland of International Importance (Ramsar Site)
+1870,Lake Warden System
+1871,Waubesa
+1872,Lake Weaver
+1873,Lake Whitaker
+1874,Lake Woods Wetlands Conservation Covenant
+1875,Lake Woods Wetlands
+1876,"Lake Wyangan, New South Wales"
+1877,"Lake Wyangan, New South Wales, Australia"
+1878,Hirsel Lake
+1879,Copenuckconbes
+1880,Lakes Argyle and Kununurra Wetland of International Importance (Ramsar Site)
+1881,Lakes Argyle and Kununurra
+1882,Store Ropelvvann
+1883,Store Ropelvvatn
+1884,Stuorra Juranjávri
+1885,Sámetjávri
+1886,Ramsko Jezero
+1887,Riaille Lake
+1888,Bužim Lake
+1889,Ptujsko Jezero
+1890,Bijelo jezero
+1891,Grabovica Lake
+1892,Talyllyn
+1893,Llyn Mwyngi
+1894,Tal-y-llyn Lake
+1895,Marclyn Mawr
+1896,Llyn Glaslyn
+1897,Llyn Grafnant
+1898,Ranu Pane
+1899,Surkkajärvi
+1900,Surotjávri
+1901,Luossajavri
+1902,Klinje
+1903,Borilovačko Lake
+1904,Murgosjávrre
+1905,Geavgŋáluoppal
+1906,Grensevatn
+1907,Lake Elmer Thomas Recreation Area (LETRA)
+1908,Keskiyarvi
+1909,Kukkiajärvi
+1910,Étang de Trente Pas
+1911,Harpur Hill Quarry Lagoon
+1912,Llugwy spring
+1913,Kärnälampi
+1914,Nuuksionjärvi
+1915,Möysänjärvi
+1916,Juorkunajärvi
+1917,The Vlaie
+1918,Lake Poikkipuoliainen
+1919,"Freshwater Bayou, Louisiana"
+1920,Lenzie Loch
+1921,"Ganga Lake, India"
+1922,Geker Sinying
+1923,Gyakar Sinyi
+1924,Gehu Lake
+1925,Lake Gehu
+1926,Big Glen Lake
+1927,Little Glen Lake
+1928,Glen Lake (Michigan)
+1929,Golzerensee
+1930,Lago del Gran San Bernardo
+1931,Lac du Grand-Saint-Bernard
+1932,Lago Greve
+1933,Gubinsko Jezero
+1934,"Lake Lighten, Kotra Tso"
+1935,Gupha Pokhari
+1936,Jezioro Gwiazdy
+1937,Gasadatjavri
+1938,Hagelseewli
+1939,Lej dals Chöds
+1940,Halaji Lake
+1941,Haleji Dhand
+1942,"Halfway Pond, MA"
+1943,"Haller Lake, Seattle"
+1944,Hammer Sø
+1945,Hari ke Pattan
+1946,Hari-ke-Pattan
+1947,Harike Lake
+1948,Harike Pattan
+1949,Nothern Volas
+1950,Northern Volasa
+1951,Kleviej
+1952,Klevieł
+1953,Klieviej
+1954,Klyevyel
+1955,Klyevyey
+1956,Asinawka
+1957,Hłodava
+1958,Los'vida
+1959,Łosvida
+1960,Łośvida
+1961,Jänukjärv
+1962,Qurumbar Lake
+1963,Opockoteiak sakihikan
+1964,Kern Lake Bed
+1965,Kettle Mucubaji
+1966,Ala-Keyritty
+1967,Xanbulaq Su Anbarı
+1968,Kortowskie Jezioro
+1969,Kotychi lagoons
+1970,Limnothalassa Kotychi - Alyki Lechainon
+1971,Kandol Lake
+1972,Kondolsar
+1973,Kundol Dand
+1974,Kundolsar
+1975,Kuorinkajärvi
+1976,Lake Kuortaneenjärvi
+1977,Kõnnu Pikkjärv
+1978,Daryācheh-ye Mārmīshū
+1979,La Porfia Lake
+1980,La Peche Lake
+1981,"Lac Brochet, Manitoba"
+1982,Lac Benit
+1983,Manitou Sakahigan
+1984,Pavlenskoe Lake
+1985,Pastayarvi
+1986,Pastorskoe Lake
+1987,Pastorskoye
+1988,Lake Peretno
+1989,Ägläjärvi
+1990,Tolvayarvi
+1991,Peschanoe Lake
+1992,Lake Petropavlovskoe
+1993,Lago Pirehueico
+1994,Pitel
+1995,Pityevoe
+1996,Poelalampi
+1997,Portnyagino Ozero
+1998,Prałobna
+1999,Støgofjorden
+2000,Åårjel Væstanjaevrie
+2001,Viresjávrre
+2002,Sohkerde
+2003,Vuolep Viejekjávrre
+2004,Bije-Ransarn
+2005,Bijjie Raentsere
+2006,"Freavnanjaevrie, stoerre"
+2007,Markvatnet
+2008,Gednjevannet
+2009,Jovsjaevrie
+2010,Lill-Uman
+2011,Litle Umvatnet
+2012,Nasvatnet
+2013,Nervatnet
+2014,Ruohtsajávrre
+2015,Furuøyfjorden
+2016,Grimevannet
+2017,Østre Grimevatnnet
+2018,Doggejavri
+2019,Čårutjavri
+2020,Stoerrereetjke
+2021,Vuolit Áhpelanjávri
+2022,Sealggajavri
+2023,Straumsetervatnet
+2024,Unna Guovdelisjavri
+2025,Suoksavuomjávrre
+2026,Lake Paron
+2027,El Oceano Lake
+2028,Laguna Viscacha
+2029,Lake Zirahuen
+2030,Bile Ozero
+2031,Rávddojávrre
+2032,Balik See
+2033,Gåpjávrre
+2034,Kisejärv
+2035,Hüüdre
+2036,Lake Yalpug
+2037,Stappitzersee
+2038,Jezioro Świerklaniec
+2039,Brebeneskul
+2040,Brebeneskul Lake
+2041,Grand Bassin
+2042,Lake Manych-Gudilo
+2043,Lake Divo
+2044,Bolshoye Dikoye Lake
+2045,Dolysskoe Lake
+2046,Donskoe Lake
+2047,Doñuzlav
+2048,Selitryanoye Ozero
+2049,Durusu
+2050,Terkos
+2051,Lake Terkos
+2052,Dukhovnoe
+2053,Ozero Zhasylkol'
+2054,Lake Zhizhitskoye
+2055,Ozero Zhizhitskoye
+2056,Chelkar
+2057,Zaplyusskiye Ozera
+2058,Babinavickaje
+2059,Zerkal'noye Ozero
+2060,Lake Ferguson
+2061,Taserssuatsiaq
+2062,Laguna Sara Cocha
+2063,Yunin
+2064,Ağgöl
+2065,Ağ göl
+2066,Oydinkul
+2067,Aihulske Lake
+2068,Ayhulske Lake
+2069,Akatovskoe Lake
+2070,Akysh
+2071,Ala-Tarasyarvi
+2072,Alyo Lake
+2073,Ambracia
+2074,Lake Andozero
+2075,Jargö Lake
+2076,Qiagui Co
+2077,Chago tso
+2078,Jagö tso
+2079,Qagoi Co
+2080,Qiaguicuo
+2081,White Water Lake
+2082,Laguna Ucumarini
+2083,Kamome Ike
+2084,Lake Mathews
+2085,Kauru
+2086,Keyhole
+2087,Lake Kiuruvesi
+2088,Kohangatera Lake
+2089,Kuorevesi
+2090,Lake Lag
+2091,"Lake Lavine, Michigan"
+2092,"Lake Lefroy, W.A."
+2093,"Lake Lefroy, Western Australia"
+2094,Chidlow Dam
+2095,Chidlow Water Supply
+2096,Chidlow's Well Reservoir
+2097,Lake Mahināpua
+2098,Lake Māhinapua
+2099,Laguna Marcapomacocha
+2100,Lake Maury
+2101,McCloud Dam
+2102,Menmecho Lake
+2103,"Lake Midway, Nova Scotia"
+2104,Minami Ike
+2105,Minocqua Lake
+2106,Lake Monger
+2107,Keiermulu
+2108,Lac Nemiscau
+2109,Lake Nyer
+2110,Nie’ercuo
+2111,Nyer Co
+2112,Nyer Lake
+2113,Lake Ocheda
+2114,Askjellsdalsvatnet
+2115,Wannsee
+2116,Báhpajávri
+2117,Amšernik
+2118,Voisa
+2119,Nyespish
+2120,Selyava
+2121,Nyeshcharda
+2122,Lake Ilirney
+2123,Ilmenskoye Lake
+2124,Isetskoye Lake
+2125,Lake Itkul
+2126,Kavgolovskoye Lake
+2127,Kamenec
+2128,Kaftino Ozero
+2129,Lake Kenozero
+2130,Kieshki
+2131,Kiran
+2132,Kiranskoye Lake
+2133,Sutlepa Sea
+2134,Loch Meilbhe
+2135,Loch Mheathadaidh
+2136,Lough Portmore
+2137,Loch Langabhat
+2138,"Loch Langavat, Clisham"
+2139,Burullus Lake
+2140,Ješezers
+2141,Arquà Petrarca (PD) - Laghetto Costa
+2142,Laghetto di Brinzio
+2143,Lago di Brinzio
+2144,Little lake of Brinzio
+2145,Yamzho Yumco
+2146,Chinchaycocha
+2147,Lake Junin
+2148,Fehér Lake
+2149,Fehér-tó
+2150,Dôłdżé Wiôldżé
+2151,Dolgie WIelkie
+2152,Jezioro Dołgie
+2153,Jezioro Dołgie Duże
+2154,Jezoro Dôłdżé Wiôldżé
+2155,Lago Barazza
+2156,Lake Omapere
+2157,Arkhimandritskoe
+2158,Batabat Gölü
+2159,Vuorkeljávri
+2160,Vađajávri
+2161,Sámetluoppal
+2162,Uhcavuonjavri
+2163,Uhcavuonjávri
+2164,Cizášjávri
+2165,Šiššajávri
+2166,Store Spurvvatn
+2167,Kosenjávri
+2168,Váltovuonjávri
+2169,Kutcharo-ko
+2170,Lake Adriska
+2171,Acınohur Gölü
+2172,Aksayqin Hu
+2173,Amtogar
+2174,Amtogor Tso
+2175,Albert Park
+2176,Albert Park Lake
+2177,Alemoor Loch
+2178,Alpine Lake / Ata Puai
+2179,Atapuai
+2180,Anavatapta Lake
+2181,Ngangla Co
+2182,Ngangla Ringco
+2183,Arare Lake
+2184,Lower Chain Lake
+2185,"Arcadia Lake, Edmond"
+2186,"Arcadia Lake, Oklahoma"
+2187,Arujärv
+2188,Danau Gunungtujuh
+2189,The Seven Mountain Lake
+2190,Begnās Tāl
+2191,Begnastal
+2192,Lake Pošćenje
+2193,Senlicuo
+2194,Sanglicuo
+2195,Sengli tso
+2196,Ežeras Avilys
+2197,Sakskoe
+2198,Chabařovice Lake
+2199,Milada Lake
+2200,Gamari
+2201,Gemari
+2202,Aastajärv
+2203,Sosnovoye Ozero
+2204,Jezero Hrast
+2205,Blatne
+2206,Devinske
+2207,Sijdurrienjaevrie
+2208,Golmesjaevrieh
+2209,Bassejávrre
+2210,Diedtjienjaevrie
+2211,Gæssejav'ri
+2212,Geassajavri
+2213,Store Sommervannet
+2214,Veelnjesjaevrie
+2215,Ørevatn
+2216,Sluņkajávrre
+2217,Sáttonjárgjávrre
+2218,Svijjege
+2219,Follsjøen
+2220,Muorkkejavrre
+2221,Livsejavrre
+2222,Važžejávri
+2223,Ákkeljávri
+2224,Ørnevatn
+2225,Goluboye Lake
+2226,Goluboe Lake
+2227,Gudelių Ežeras
+2228,Prokurorskoe
+2229,Saatjärvi
+2230,Diedino
+2231,Dyedino
+2232,Deed-Khulsun
+2233,Dzharylhach
+2234,Loe Pool
+2235,Nattvatnet
+2236,Lake Vesan
+2237,Trutzisee
+2238,Nejanilini Lake
+2239,Lake Pithlachocco
+2240,Newnan's Lake
+2241,Red Lotus Sea
+2242,North Triangle Lake
+2243,North Triangle Pond
+2244,Nungesser Lake
+2245,Ooshkahtahkahwee Sahkaheekahn
+2246,Oak Hill Lake (Guysborough)
+2247,Oguni Pond
+2248,Lake Okamanpeedan
+2249,Orpa tso
+2250,Wo'erba cuo
+2251,Worbacuo
+2252,Gurmen Cho
+2253,Harpa Tso
+2254,Horpa Cho
+2255,Osooyos Lake
+2256,Osoyos Lake
+2257,Otermajärvi
+2258,Lake Oingo
+2259,Oingo Lake
+2260,Olomega Lagoon
+2261,Lago Orcoccocha
+2262,Oscawana Lake
+2263,Lake Ototoa
+2264,Ototoa Lake
+2265,Rototoa
+2266,Lake Owhareiti
+2267,Baikü Co
+2268,Lhamcoxên Co
+2269,Paiku Lake
+2270,Pekhü tso
+2271,Pelkhu Lake
+2272,Pelkhu Tso
+2273,Lake Pewe
+2274,Profound Lake
+2275,Lake Puahau
+2276,Phuma Yumtso
+2277,Phuma Yutso
+2278,Pomo Tso
+2279,Pomocuo
+2280,Pumoyongcuo
+2281,Lake Peribonca
+2282,Lake Péribonka
+2283,Lake Pias
+2284,Lake Rachael
+2285,Lake Ramsey
+2286,Rotopounamu
+2287,Lake Rūnanga
+2288,Runanga Lake
+2289,Lake San Cristoval
+2290,Lake Santa Fe
+2291,"Lake Selina, Tasmania"
+2292,Čeʹvetjäuʹrr
+2293,Lake Sevettijärvi
+2294,Lake Saint Helen
+2295,Shuecraft Lake
+2296,Lake Sysmä
+2297,Taratine Ike
+2298,Laurel Forge Pond
+2299,Stuorra Sopmir
+2300,Vuolit Rostojávri
+2301,Kvamsfjorden
+2302,Sopmirjávri
+2303,Hierggejávrre
+2304,Rihpojavri
+2305,Fijhpelogkoe
+2306,Ciganovac
+2307,Cigino jezero
+2308,Aququcha
+2309,Lake Uniamesi
+2310,Xiaoxingkai Hu
+2311,Little Bitter Lake
+2312,Maloe Eravnoe
+2313,Maly Yeravna
+2314,Lake Peno
+2315,Uvil'dy
+2316,Canet-Saint-Nazaire lake
+2317,Åanghkejaevrie
+2318,Lapoo international Wetland
+2319,Lapoo Wetland
+2320,Zagh Marz Lapoo Wetland
+2321,Zagh Marz Lapu Wetland
+2322,Zaghmarz Lapoo Wetland
+2323,Zaghmarz Lapu Wetland
+2324,Lac de la Cavayere
+2325,Lac du Grand Desert
+2326,Lac Ile-a-la-Crosse
+2327,Lac a la Dame
+2328,Dos Bocas Lake
+2329,Lake Dos Bocas
+2330,Laguna Conguagua
+2331,Laguna San Jose
+2332,Laguna Todos Santos
+2333,Laguna Volcan
+2334,Laguna Volcán
+2335,Leira Water
+2336,"Lake Beatrice, Tasmania"
+2337,Lake Beechey
+2338,Lake Salisbury
+2339,Boeckella
+2340,Barmera
+2341,"Oneahibunga,"
+2342,Lake Cachi
+2343,Charlevoix Lake
+2344,Chioa
+2345,Laguna Chauya
+2346,Lake Pudoro
+2347,Pukalusyarvi
+2348,Rankiyarvi
+2349,Rodinyarvi
+2350,Rotelschsee
+2351,Rubskoye Lake
+2352,Russkoye Ozero
+2353,Ozero Rytoye
+2354,Rytoe Lake
+2355,Ozero Saminskoye
+2356,Sarannoye Ozero
+2357,Sarpa Lake
+2358,Svetloe Lake
+2359,Jezioro Paprocańskie
+2360,Ozero Sevo
+2361,Pááđáár
+2362,Paadarjärvi
+2363,Paatari
+2364,Ozero Sennitsa
+2365,Heart Lake (Irkutsk Oblast)
+2366,Ozero Serdtse
+2367,Ozero Serebryanoye
+2368,Siverskoye Ozero
+2369,Ozero Siverstskoye
+2370,Ozero Sig
+2371,Lake Sinara
+2372,Ozero Sinara
+2373,Lake Sindinskoe
+2374,Sineye
+2375,Lake Sitno
+2376,Smertnoye
+2377,Sobolinoye Ozero
+2378,Ozero Soinskoye
+2379,Sokolinoye Ozero
+2380,Sokolinoye Lake
+2381,Ozero Sorito
+2382,Srednemul'tinskoye Ozero
+2383,Staroye Ozero
+2384,Ozero Sugomak
+2385,Ozero Susel'nitskoye
+2386,Ozero Suel'yavr
+2387,Syuveyarvi
+2388,Ozero Tair
+2389,Tal Nuur
+2390,Lake Talkas
+2391,Lompad
+2392,Loukhskoe
+2393,Lake Lyokshmozero
+2394,Makkozenyarvi
+2395,Malinovoye Ozero
+2396,Maloe Yashaltinskoe
+2397,Maralgöl
+2398,Lake Megilno
+2399,Chibchang Tso
+2400,Chibuzhang Co
+2401,Chibuzhang Hu
+2402,Chibzhang Co
+2403,Midijianggumu cuo
+2404,Midijiangzhanmu cuo
+2405,Mirik Gyangdram tso
+2406,Arjan Lake
+2407,"Hatchet Lake, Nova Scotia"
+2408,"Hawley Lake, Arizona"
+2409,"Hawley Lake, AZ"
+2410,Daryācheh-ye ‘Eynak
+2411,Hebbal Lake
+2412,Laguneta Chichoj
+2413,Hinterburgseeli
+2414,Lagh da Bitabergh
+2415,Lagh da Cavloc
+2416,Lago di Cavloccio
+2417,Hausersee
+2418,Lac de Montbovon
+2419,Ober Murgsee
+2420,Sagistalsee
+2421,Seedorfsee
+2422,Seewli
+2423,Steinlake
+2424,former lake Tschingel
+2425,Tschingelsee
+2426,Lagh da Val Viola
+2427,Waldiseeli
+2428,Embalse de Cuevas de Almanzora
+2429,El Burguillo (reservoir)
+2430,Embalse del Burguillo
+2431,Hlboke
+2432,Holvandi Kivijärv
+2433,Honghu Lake
+2434,Laguna Huachi
+2435,Adan y Eva Lake
+2436,Arg
+2437,Ozero Talkas
+2438,Ozero Tashkul'
+2439,Tobechytske
+2440,Torbeevskoe Lake
+2441,Barun-Torey and Zun-Torey
+2442,Trostenskoye Lake
+2443,Lake Tunaycha
+2444,Tushchybas Shyghanaghy
+2445,Teploe Ozero
+2446,Ozero Udray
+2447,Uzhin Lake
+2448,Ozero Uzmen'
+2449,Uzunkel
+2450,Ozero Uzunkul'
+2451,Uzunlarske Lake
+2452,Uzunlarskoe Lake
+2453,Ukšjärvi
+2454,Ungun-Terechi
+2455,Lake Undozero
+2456,Ozero Urgun
+2457,Urgun Lake
+2458,Laguna Chasico
+2459,Laguna Cochico
+2460,Galletue Lake
+2461,Galletué Lake
+2462,Chiu-Chiu Lagoon
+2463,Laguna Negra de urbión
+2464,Setubal lake
+2465,Laguna Chascomús
+2466,Laguna de Chascomus
+2467,Shaitan
+2468,Ozero Shitovskoye
+2469,Shichengskoye Ozero
+2470,Ozero Shuvakish
+2471,Ozero Shugozero
+2472,Shugozero Lake
+2473,Shuzhegskoye Ozero
+2474,Ozero Yuksovskoye
+2475,Yulyayarvi
+2476,Yushkoyarvi
+2477,Yushkozero
+2478,Yuskozero
+2479,Ozero Yakh-Tur
+2480,Ozero Yakhrobol'skoye
+2481,Nååmesjenjaevrie
+2482,Akersvatnet
+2483,Kerlevüt gölü
+2484,Kyrleutske
+2485,Lake Chitai
+2486,Lake Kitai
+2487,Kollasyarvi
+2488,Guovžajávri
+2489,Bjørnvatn
+2490,Lake Koolen
+2491,Krasnogvardeyskoye Ozero
+2492,Lake Krasnoye
+2493,Nuosjärvi
+2494,Ktinskoe Lake
+2495,Lake Ktinskoe
+2496,Kudinskoe Lake
+2497,Lake Seletyteniz
+2498,Selety-tengiz
+2499,Seletytengiz
+2500,Seletyteniz
+2501,Kudo
+2502,Kuokkayarvi
+2503,Kurkelanyarvi
+2504,Kuetsyarvi
+2505,Kuyash Lake
+2506,Qızıl Yar
+2507,Prud Kyurlevskiy Kar'yer
+2508,Kyasnyasenyarvi
+2509,Konnunlahti
+2510,Lake Lakhta
+2511,Lempaalanjärvi
+2512,Lake Michurinskoe
+2513,Michurinskoye Lake
+2514,Moynaki
+2515,"Monastyrskoye (lake, Krasnoyarsk Krai)"
+2516,Sea Eye
+2517,Motjaž
+2518,Muntanyarvi
+2519,Mullaitivu lagoon
+2520,Nanthi Kadal
+2521,Suulajärvi
+2522,Nekloch
+2523,Nyekloch
+2524,Lake Chalstra (anc.)
+2525,Girl´s Lake
+2526,Beger Nuur
+2527,Biger Nuur
+2528,Lake Dey-Dey
+2529,Jezioro Blizno
+2530,Hofdavatn
+2531,Jezioro Borak
+2532,Jezioro Borówno
+2533,Jezioro Brzozolasek
+2534,Jezioro Łąkie
+2535,Wielkie Łąki Lake
+2536,Jezioro Jazy
+2537,Jezioro Wiżajny
+2538,Chłodnickie Lake
+2539,Lake Wąsosze
+2540,Lake Xau
+2541,Zalew Zemborzycki
+2542,Zgniły Grzyb
+2543,Vas’kovskoye Ozero
+2544,Vakhvayarvi
+2545,Velikoye Ozero
+2546,Velee
+2547,Vervizhskoye Ozero
+2548,Verkhnemul'tinskoye Ozero
+2549,Kopylkov Reservoir
+2550,Veryato Reservoir
+2551,Ozero Viyeksin-Yarvi
+2552,Viyeksinkiyarvi
+2553,Ozero Vitrino
+2554,Ozero Vlas'yevo
+2555,Ozero Volchino
+2556,Vorozheske
+2557,Ozero Voronovskoye
+2558,Ozero Vorotno
+2559,Ozero Vorokhobskoye
+2560,Ozero Vysokinskoye
+2561,Vysokoye Ozero
+2562,Jezioro Hołny
+2563,Jezioro Radacz
+2564,Jezioro Rospuda
+2565,Rzęśniki
+2566,Rzeźniki
+2567,Jezioro Sajno
+2568,Salet
+2569,Jezioro Sambród
+2570,Jezioro Sasek Wielki
+2571,Jezioro Sasek Mały
+2572,Szoby Małe
+2573,Jezioro Serwent
+2574,Jezioro Siecino
+2575,Narsinh Mehta Lake
+2576,Semer Water
+2577,Roadford Reservoir
+2578,Lake Yilong
+2579,Loch Càin
+2580,Loch Cein
+2581,Paaye Lake
+2582,Paye Lake
+2583,Tsopema
+2584,Virginia Water
+2585,Cardoza Ranch
+2586,Charmstone Lake
+2587,Tolay Lake Regional Park
+2588,"Lake Seppings, Western Australia"
+2589,Tjuirtgellong
+2590,Lake Bathurst (New South Wales)
+2591,"Lake Bathurst, New South Wales"
+2592,"Lake Bathurst, New South Wales, Australia"
+2593,"Lake Holiday, Virginia"
+2594,Watuppa Pond
+2595,Hugoboom Lake
+2596,Lake Daniells
+2597,Raul Mare Hydroelectric Power Station
+2598,Halais Lake
+2599,Dunlewy Lough
+2600,Vermilion Lake (Sudbury)
+2601,"Stoneman Lake, Arizona"
+2602,"Stoneman Lake, AZ"
+2603,Kepler Creek Lake
+2604,"Sloan's Lake, CO"
+2605,Whitewater Lake 70
+2606,Round Lake (Eden Prairie)
+2607,Lake Yangzong
+2608,Tropoja Lake
+2609,Rogers Pond
+2610,Tatlayoko Lake
+2611,White Cloud Lake
+2612,Laguna Ventarron
+2613,Laguna Ventarrón
+2614,Ventarron Lake
+2615,Lago Yusala
+2616,Suarez Lake
+2617,Jezioro Mały Szelment
+2618,Jezioro Szelment
+2619,Jezioro Szeląg Wielki
+2620,Jezioro Szpitalne
+2621,Jezioro Szostak
+2622,Szóstak (lake)
+2623,Great Tarpno Lake
+2624,Tarpieńskie Lake
+2625,Tarpina
+2626,Jezioro Trzesiecko
+2627,Tylkówek
+2628,Tylkówko
+2629,Oreczek
+2630,Jezioro Ustrych
+2631,Ustrych Lake
+2632,Jezioro Uściwierz
+2633,Wiartel
+2634,Trenyül Tso
+2635,Acipa’erma
+2636,Shaldat Lake
+2637,Sharte tso
+2638,Xiadacuo
+2639,Xiada Co
+2640,Tuo Hu
+2641,Po Hu
+2642,Yangnapen Lake
+2643,Yangnapeng cuo
+2644,Yengwu tso
+2645,Yenna Bumtso
+2646,Donggu Cuo
+2647,Donggu Co
+2648,Okbuk tso
+2649,Donggucuo
+2650,Lake Changdang
+2651,Ha’opo tso
+2652,Haobo Hu
+2653,Haowo Tso
+2654,Karu Ochen tso
+2655,Langjang Co
+2656,Langjang tso
+2657,Langjiang Co
+2658,Yongbocuo
+2659,Yurba tso
+2660,Lianshui Hu
+2661,Lianshui Lake
+2662,Danshui Hu
+2663,Rola tso
+2664,Ruolacuo
+2665,Jo-la-ts'o
+2666,Ruola Cuo
+2667,Luma Chagco
+2668,Lumadrak tso
+2669,Lumazha Cuo
+2670,Lumazha Lake
+2671,Lumazhacuo
+2672,Luxiongcuo
+2673,Luzhung tso
+2674,Yuan Yang Lake
+2675,Yadao
+2676,Maiqiong Cuo
+2677,Huangshui Hu
+2678,Na tsaka
+2679,Nak Tsakha
+2680,Huang Hu
+2681,Huanggai Hu
+2682,Huanggai Lake
+2683,Hehiwa’e tso
+2684,Heishibei Hu
+2685,Chlewe Wielkie
+2686,Chlewienko
+2687,Chlewo Wielkie
+2688,Jezioro Spokojne
+2689,Duża Czerwonka
+2690,Jezioro Czos
+2691,Jezioro Dratów
+2692,Jezioro Dręstwo
+2693,Dūkšto Ežeras
+2694,Jezioro Durowskie
+2695,Jezioro Dybrzk
+2696,Dlhe pleso
+2697,Jezioro Dłużek
+2698,Ujembledeshi i Farkes
+2699,Lago Ranquilhue
+2700,Llyn Cwm-y-ffynnon
+2701,Loch Etichan
+2702,Loch Dùn na Seilcheig
+2703,Loch Dùn Seilcheig
+2704,Loch Cannor
+2705,Loch Ceander
+2706,Loch Mhor
+2707,Loch Mohr
+2708,Wagardu Lark
+2709,Loch na Moighe
+2710,Loch Scadavay
+2711,Loch Treig
+2712,"Loch o' th' Lowes, New Cumnock"
+2713,"Loch Of Huxter, Dam"
+2714,Lochspouts Loch
+2715,Lochspouts Reservoir
+2716,Longmu Lake
+2717,Longmucuo
+2718,Lungmu Tso
+2719,Tsaggar Tso
+2720,Longwan National Natural Reserve
+2721,"Loon Lake, British Columbia"
+2722,Sin'sha
+2723,"Lost Loon Lake, Nigger Lake"
+2724,The Lochs
+2725,Lulu Sar
+2726,Lalusar
+2727,Lulu Sir
+2728,Lulusar Jheel
+2729,Lulusir
+2730,Lumajangdong Co
+2731,Lumajangdong Lake
+2732,Lumajangtong tso
+2733,Lumajiangdongcuo
+2734,Lummenne
+2735,Lammerensee
+2736,Maksameri
+2737,Laguna Langui Layo
+2738,Lagunas Mucurca
+2739,Snafu Lake (gazetted)
+2740,Big Manistique Lake
+2741,Lake Wahakari
+2742,Lake Albacutya Wetland of International Importance (Ramsar Site)
+2743,Shaunter Lake
+2744,Shonter Lake
+2745,Loch Skene
+2746,West Bearskin Lake
+2747,Lamujärvi
+2748,Iso-Lamujärvi
+2749,Vesijakaa
+2750,Vesijakojärvi
+2751,Vuottesjávri
+2752,Pieni Sapsojärvi
+2753,Iso Sapsojärvi
+2754,Sapsojärvi
+2755,Summanen
+2756,Jilbup
+2757,Upavan Lake
+2758,Väimela Mäejärv
+2759,Viitina Alajärv
+2760,Shamkhorskoye Vodokhranilishche
+2761,White Sitch Lake
+2762,"Malibou Lake, California"
+2763,Malibu Lake
+2764,Jezioro Lipno
+2765,Lake Liangzi
+2766,Mutik tso
+2767,Mudicuo
+2768,Mukde’u tso
+2769,Muge cuo
+2770,Mugecuo
+2771,Migö Tso
+2772,muge cuo
+2773,Mujiucuo
+2774,Mukchu tso
+2775,Bensong Lake
+2776,Bensongcuo
+2777,Punsum tso
+2778,Pünsum tso
+2779,Dzaruk tso
+2780,Zarucuo
+2781,Duge Tso
+2782,Duk chu
+2783,Duk tso
+2784,Bakinovac
+2785,Nopta Tso
+2786,Songmuxicuo
+2787,Sumzhi Tso
+2788,Kruginovac
+2789,Okrugljaj
+2790,Gophuk tso
+2791,Gopug Lake
+2792,Gopuk tso
+2793,Guopucuo
+2794,Gogen Co
+2795,Gögen tso
+2796,Guogen Co
+2797,Guogen cuo
+2798,Guogencuo
+2799,Cha’erkangcuo
+2800,Tsarkang tso
+2801,Tsarkhang tso
+2802,Drakar Mari
+2803,Drakkar Marri
+2804,Tso;Drakkarmarri tso
+2805,Chamucuo
+2806,Dram tso
+2807,Lake Chamu
+2808,Chabocuo
+2809,Drakpo Tso
+2810,Chacang Lake
+2811,Chazangcuo
+2812,Tratsang tso
+2813,Chahanabo
+2814,Chanacuo
+2815,Draknak tso
+2816,Gejin Cuo
+2817,Geqen Tso
+2818,Taoxing Hu
+2819,Liangxi Lake
+2820,Plum Blossom Lake
+2821,Kūlyköl
+2822,Wuchang Hu
+2823,Biluo Lake
+2824,Biluocuo
+2825,Pelog tso
+2826,Pelok tso
+2827,Lake Ximaoli
+2828,Midro tsaka
+2829,Mindro tsakha
+2830,Minzhuo Chaka
+2831,Mizhuo Chaka
+2832,Mizhuocaka
+2833,Zhaimucuo
+2834,Jiangnichaka
+2835,Kyangnyi tsakha
+2836,Tangxunhu
+2837,Fenxing Lake
+2838,Lake Chenhu Wetland
+2839,Chencuo
+2840,Drem tso
+2841,Jeziora Skiertąg
+2842,Jezioro Skrzynki
+2843,Niesobia
+2844,Niestobno
+2845,Starzyce
+2846,Starzyc
+2847,Jezioro Starzyc
+2848,Pleso v Žiarskej dolině
+2849,Jezioro Steklno
+2850,Jezioro Sunowo
+2851,Lake Laśmiady
+2852,"Laśmiady, Poland"
+2853,Jezioro Łaźno
+2854,Jezioro Łebskie
+2855,Łączek
+2856,Łenck Mały
+2857,Links Mały
+2858,Jezioro Ślepe
+2859,Jezioro Smiadowo
+2860,Swiecajty
+2861,Jezioro Świętajno
+2862,Świętajno Narckie
+2863,Itaipu Lake
+2864,Represa de Itaip
+2865,Lagoa Marcelino Ramos
+2866,Panta de Susqueda
+2867,Lake Kokahuke
+2868,Lake Kokahuake (Parkinsons)
+2869,Pemigewasset Pond
+2870,Pemingewasset Lake
+2871,Lower Peoria Lake
+2872,Pesiönjärvi
+2873,Laguna Petrel
+2874,Pewaukee Lake 27.6
+2875,Pieksäjärvi
+2876,Khodosy
+2877,Plaani Külajärv
+2878,Platno Jezero
+2879,The Pluck
+2880,Podprudnoevatnet
+2881,Potrero Hills Pond
+2882,Lake Pony
+2883,Laguna Portia
+2884,Čećvierć
+2885,Chetsvyerts'
+2886,Puntzi Lake
+2887,Represa Lagoa Grande
+2888,Laguneta Santa Cruz
+2889,Caka Yanhu
+2890,"Gärdetjärnen, Medelpad"
+2891,Håpjärv
+2892,Hopomträsket
+2893,Luodonjärvi
+2894,Lepinjärvi
+2895,Vanhankylän Pitkäjärvi
+2896,Pierikjaure
+2897,Lago Vedana
+2898,Björkholmssjön
+2899,Stora Horredssjön
+2900,Jezioro Pile
+2901,Lake Pile
+2902,Jezioro Piłackie
+2903,Jezioro Pogubie Wielkie
+2904,Jezioro Pomorze
+2905,Jezioro Przedeckie
+2906,Jezioro Przedecz
+2907,Przedeckie Lake
+2908,Płocicne
+2909,Akhkioyarvi
+2910,Ala-Kintausjärvi
+2911,Lake Ala-Kintaus
+2912,Liqeni i Sopes
+2913,Sopa Lake
+2914,Gadrong tso
+2915,Shuangquan Hu
+2916,Shuanglian Hu
+2917,Lhamo Tso
+2918,Guboke cuo
+2919,Yeye tso
+2920,Yeyecuo
+2921,Jibujie Cuo
+2922,Duwa tso
+2923,Tupo Co
+2924,Tupocuo
+2925,Xiangyang Hu
+2926,Shangyang tso
+2927,Shasen tso
+2928,Shashen tso
+2929,Xiaxiancuo
+2930,Chagar tso
+2931,Jakar tso
+2932,Xiaga Lake
+2933,Xiagacuo
+2934,Ngo tso
+2935,Ngotso tso
+2936,Ozuocuo
+2937,Drigu tso
+2938,Trigu Tso
+2939,Zhegu Lake
+2940,Zhegucuo
+2941,Gyaling Co
+2942,Gyaling tso
+2943,Lake Suona
+2944,Ping tso gawa
+2945,Pingtso Gawa
+2946,Suona Hu
+2947,Gau tso
+2948,Kahucuo
+2949,Lake Kahu
+2950,Lemchung tso
+2951,Kyaka tso
+2952,Xique Hu
+2953,Kering tso
+2954,Garencuo
+2955,Garing Co
+2956,Kyering tso
+2957,Gama’erdebucuo
+2958,Gama’erdibucuo
+2959,Sijia Hu
+2960,Büntse tso
+2961,Chentse tso
+2962,Pozicuo
+2963,Jiongmocuo
+2964,Khyungmo tso
+2965,Kyungmo tso
+2966,Aiyong Cuo
+2967,Jibuchaga cuo
+2968,Tashi Kule
+2969,Shaser tso
+2970,Xiasa’ercuo
+2971,Dorzöldong tso
+2972,Dorzomdong tso
+2973,Dogai Tshoring
+2974,Doke tso ring
+2975,Duogecuoren
+2976,Doké Tsoring Jangtso
+2977,North Dogai Coring Lake
+2978,North Doké Tsoring Lake
+2979,Dogaicoring Qangco
+2980,Doke Tsoring Jangtso
+2981,Doke Tsoringchang tso
+2982,Duogecuorenqiangcuo
+2983,Czchowskie Lake
+2984,Jasne Lake
+2985,Jezioro Dobskie
+2986,Jezioro Dudeckie
+2987,Jezioro Dąbrowskie
+2988,Trzynik Mały
+2989,Gamerki Lake
+2990,Gamerskie Lake
+2991,Lake Gamerki
+2992,Jezioro Gil
+2993,Jezioro Gosławskie
+2994,Gąsawskie Lake
+2995,Jezioro Jagodne
+2996,Jarychowo
+2997,Jezioro Niemka
+2998,Jezioro Podleśne
+2999,Jezioro Kinkajmskie
+3000,Ulugh Kul
+3001,Wuhudongnao Lake
+3002,Yak Co
+3003,Yak tso
+3004,Yake Cuo
+3005,Yakecuo
+3006,yàmò cuògēn
+3007,Rixu Cuo
+3008,Rencuo
+3009,Rencuoyuema
+3010,Ringtso Ogma
+3011,Ringtso Okma
+3012,Rencuogongma
+3013,Ringtso Gongma
+3014,Cangmu Lake
+3015,Cangmucuo
+3016,Cangmu Hu
+3017,Xiannu hu
+3018,Linggecuo
+3019,Lingko tso
+3020,Zhongdun Cuo
+3021,Yongqincuo
+3022,Yumchen tso
+3023,Eluba Cuo
+3024,Lake Eluba
+3025,Baoan Lake
+3026,Xianqie Cuo
+3027,Xianqiecuo
+3028,Zhenché Tso
+3029,Bawu cuo
+3030,Belbül tso
+3031,Chewu tso
+3032,Gongzhu Cuo
+3033,Gongzhucuo
+3034,Konggyu Tso
+3035,Khyebshang Tso
+3036,Kyeshang tso
+3037,Qixiang cuo
+3038,Qixiang Cuo
+3039,Qixiangcuo
+3040,Yirna Tso
+3041,Gangma Cuo
+3042,Kangma Tso
+3043,Kangmar tso
+3044,Chongba Yongcuo
+3045,Chongbayongcuo
+3046,Drumpa Yumtso
+3047,Domgo tso
+3048,Dongguo cuo
+3049,Tomgo tso
+3050,Khyilru Tso
+3051,Qielicuo
+3052,Qierucuo
+3053,Bieruozecuo
+3054,Perotse Tso
+3055,Gyatêb Lake
+3056,Jiate Lake
+3057,Jiatie Lake
+3058,Kyatep Lake
+3059,Kyatep Tso
+3060,Laoritecuo
+3061,Nortor tso
+3062,Nuoduocuo
+3063,Bangda Lake
+3064,Pangtak tso
+3065,Pantak tso
+3066,Yeshil Kul
+3067,Barret Pond
+3068,Bell Water
+3069,Bhim Tal Lake
+3070,Bhimtal Sarovar
+3071,Bhoj Lakes
+3072,Big Platte Lake
+3073,Lake Shi
+3074,Blackett's Lake
+3075,Kachura Lake (Upper)
+3076,Laguna Bolivia
+3077,Borit Lake
+3078,Burit Lake
+3079,Bay of Naples Lake
+3080,Lake Braunsteffer
+3081,Aber Dysynni
+3082,Jezioro Raduńskie
+3083,Jezioro Łańskie
+3084,Laguna Choclococha
+3085,Kunawarr keelingk
+3086,lac Dana
+3087,Liqeni i Dashit
+3088,Lake Dive
+3089,Lake Dore
+3090,Lake Adair
+3091,Pupapa
+3092,Lake Forsyth
+3093,Lake Forsyth (Wairewa)
+3094,Lake Gore Wetland of International Importance (Ramsar Site)
+3095,Lake Haapajärvi
+3096,Haapajärvi (Iisalmi)
+3097,Lake Hazeltine
+3098,"Lake Henry, New Zealand"
+3099,Jezioro Orzyskie
+3100,Jezioro Dadaj
+3101,The Fly
+3102,"Buck Lake, Alberta"
+3103,Pääjärvi (Karstula)
+3104,Lake Põrmu
+3105,Bievrrašjávri
+3106,Lake Qilu
+3107,Zhalanashköl
+3108,Lake Rangitai
+3109,"Red Tarn, Helvellyn"
+3110,Renqingxiubu cuo
+3111,Rinchen Shuptso
+3112,Rinqin  Xubco
+3113,Shovo Tso
+3114,Pea Aeknetonang
+3115,Old Man's Lake
+3116,Sankey Tanky
+3117,Waikare-iti Lake
+3118,Tupper Lake (New York)
+3119,Sat Tal
+3120,Lake Riistavesi
+3121,Big Washoe Lake
+3122,Maajehjaevrie
+3123,Lake of the Prairies
+3124,Shausar Lake
+3125,Shyosar Lake
+3126,Lac Yasinski
+3127,Dachaidan Hu
+3128,Dachaidan Lake
+3129,Dagui Lake
+3130,Dalupalringi Lake
+3131,Dapung Lake
+3132,Taphung Tso
+3133,Chencun Shuiku
+3134,Bendecuoqiema
+3135,Nüshan
+3136,Lake Mucuo
+3137,Momtso Pünnyi
+3138,Monco Bunnyi
+3139,Mucuo Bingni
+3140,Mun tso
+3141,Jiangchaicuo
+3142,Khungkhung tsakha
+3143,Kongkongchaka
+3144,Kung kung tsaka
+3145,Khuk tso
+3146,Kong Lake
+3147,Kung Co
+3148,Zhung tso
+3149,Driro tso
+3150,Zirucuo
+3151,Tsikü Tso
+3152,Zigu Co
+3153,Nying Tso
+3154,Tar Co
+3155,Tar tso
+3156,Taricuo
+3157,Amucuo
+3158,Amjog Co
+3159,Anjue Cuo
+3160,Ngagong Tso
+3161,Zongge Co
+3162,Boying Lake
+3163,Dunduri
+3164,Plisūna
+3165,Plusins
+3166,Plusons
+3167,Lauavatnet
+3168,Hseyang Hu
+3169,Hseyang lake
+3170,She-yang Hu
+3171,She-yang-hu
+3172,Sheyang Hu
+3173,Svarthollvatnet
+3174,Xiao Qaidam Hu
+3175,Reinoksvatna
+3176,Stuorra Dávgejávri
+3177,"Andsvatnet, Sørreisa"
+3178,Jusanko
+3179,Lake Jusanko
+3180,Jezioro Kalejty
+3181,Jezioro Kolno
+3182,Kim-un-to
+3183,Kimke-to
+3184,Utnay-to
+3185,Utnay-tō
+3186,Utonai-numa
+3187,Utsunai-numa
+3188,Jezioro Necko
+3189,Komuke-ko
+3190,Lake Susupe - slightly brackish
+3191,Panketō
+3192,Sumiyoshi Lake
+3193,Sumiyoshiike
+3194,Laxiang cuo
+3195,Pelrab tso
+3196,Pelrap tso
+3197,Nara Yumtso
+3198,Nara Yutso
+3199,Nariyongcuo
+3200,Zhuanarong cuo
+3201,Drenjön tso
+3202,Zhenquan Lake
+3203,Zhenquancuo
+3204,Baqian Cuo
+3205,cuòní bā
+3206,cuònāhé cuò
+3207,Boyangcuo
+3208,Pöhre tso
+3209,Boweicuo
+3210,Pöhö tso
+3211,Pöö tso
+3212,Dibucuo
+3213,Dibuhu
+3214,Yumbu tso
+3215,Marton Mere Local Nature Reserve
+3216,Kellums Lake
+3217,Mehikoorma Umbjärv
+3218,Burok tso
+3219,Buruocuo
+3220,Mel '-a-kwa Lake
+3221,Melincue Lake
+3222,Iłava
+3223,Lake Mochou
+3224,Hakojärvi (Utajärvi)
+3225,"Hirvijärvi, Mynämäki"
+3226,Ruohostenjärvi
+3227,Suuri Vihtarijärvi
+3228,Iso-Simi
+3229,Stora Simi
+3230,Suokumanjarvi
+3231,Säynäjä (Utajärvi)
+3232,Säynäjäjärvi (Utajärvi)
+3233,Lake Tohloppi
+3234,Torankijärvi
+3235,Trifonayarvi
+3236,Tungudskoye
+3237,Valkeisenlampi
+3238,Linsänketräske
+3239,Päidla Mõisajärv
+3240,Jeziorko Powsinkowskie
+3241,Jezioro Wilkowskie
+3242,Wilkowo
+3243,Lake Osorezan
+3244,Lake Usoriyama
+3245,Venjansjön
+3246,Yddingen
+3247,Horsmajärvi
+3248,Lake Dingmu
+3249,Chitsai Lake
+3250,Cicai Lake
+3251,Onan tso
+3252,Önen tso
+3253,Wan’an Hu
+3254,Wanan Lake
+3255,Saindau Co
+3256,Sandao Hu
+3257,Sendao tso
+3258,Dongqiacuo
+3259,Dungchak Tso
+3260,Sogo Nuur
+3261,Dongyue Hu
+3262,Tungyué Tso
+3263,Kyiling tso
+3264,Kyilling tso
+3265,Zhongdao Hu
+3266,Zhongzheng Lake
+3267,Ulan Ul Hu
+3268,Aneuklaot
+3269,Aneulaot
+3270,Aneuluot
+3271,Lake Aneue
+3272,Danau Beratan
+3273,Dampelas Lake
+3274,Kenohan Jempang
+3275,Lake Djempang
+3276,Kerinchi
+3277,Lao Kawar
+3278,Bulalo Limboto
+3279,Limboto Lake
+3280,Saarjärve Kogrõjärv
+3281,Lake Konati
+3282,Heishibei Lake
+3283,Chiuke tso
+3284,Jiuke tso
+3285,Qigecuo
+3286,Longwei Lake
+3287,Dendzin tso
+3288,Longjuecuo
+3289,Flyvatnet
+3290,Glitrevann
+3291,Kabar Taal Lake
+3292,Utxesa
+3293,Lake Ulansuhai
+3294,Wa-Fou Hu
+3295,Wabu Hu
+3296,Loch A'an
+3297,Tulian Sar
+3298,Tuliyan Lake
+3299,Tuliyan Sar
+3300,Taro Co
+3301,Tarog Co
+3302,Tarok Tso
+3303,Taruocuo
+3304,Tharo tso
+3305,Sheeshnag Lake
+3306,Sheshnaag Lake
+3307,Shīshram Nāg
+3308,Dong Co
+3309,Dong Hu
+3310,Dung tso
+3311,Tong Tso
+3312,Cuo’e
+3313,Co Ngön
+3314,Nagtsang Tso
+3315,Ngön Lake
+3316,Tsongon tso
+3317,Lake Tomahawk
+3318,Lake Mohawksa
+3319,Lake Mohawkson 2028
+3320,Salakovačko Lake
+3321,"Sand Point Lake, Ontario"
+3322,The Mere
+3323,"Scotch Lake, Nova Scotia"
+3324,Shear Water
+3325,Shutze Lake
+3326,Lower Ley
+3327,Sortedams Sø
+3328,Saint Georges Basin
+3329,"St Georges Basin, New South Wales"
+3330,"St Georges Basin, New South Wales, Australia"
+3331,Gresford Flash
+3332,Wallows
+3333,Thol Lake Bird Sanctuary
+3334,Thol Bird Sanctuary
+3335,Varvara Su Anbarı
+3336,Veliko Plivsko Jezero
+3337,Lake Massasoit
+3338,"Werrington Lake, New South Wales"
+3339,"Werrington Lakes, New South Wales"
+3340,"Whites Lake, Nova Scotia"
+3341,Mårvatn
+3342,Vodní nádrž Barbora
+3343,Dorotowskie
+3344,Jezioro Wulpińskie
+3345,Tomaszkowskie
+3346,Wulpynk
+3347,Konik
+3348,Drangné Tso
+3349,Trangne tso
+3350,Zhangnaicuo
+3351,Guize Cuo
+3352,Dangla Co
+3353,Dangla Lake
+3354,Dangla Tso
+3355,Xuguocuo
+3356,Zhogor tso
+3357,Zhokor tso
+3358,Deyu Cuo
+3359,Deyu Hu
+3360,Deyucuo
+3361,Deyül tso
+3362,Hongya Hu
+3363,Xinxing Hu
+3364,Xin Hu
+3365,Shin Tso
+3366,Shing tso
+3367,Mejen Latso
+3368,Shijianlayao Cuo
+3369,Sijinla Cuo
+3370,Hengliang Hu
+3371,Hengliang Lake
+3372,Henli’an tso
+3373,Jagam tso
+3374,Qagam Tso
+3375,Qia'ergamu cuo
+3376,Qiagangcuo
+3377,Chagong tso
+3378,Jagong Tso
+3379,Qiagong cuo
+3380,Chengxiangcuo
+3381,Lapsung tso
+3382,Trengsham tso
+3383,Dongbu Cuo
+3384,Dumbu tso
+3385,Dungbül tso
+3386,Tungpu Co
+3387,Gemucuo
+3388,Gomo Co
+3389,Gemang Lake
+3390,Gemangcuo
+3391,Tsodo Tsakha
+3392,Caima’ercuo
+3393,Tsemar tso
+3394,Yutra tso
+3395,Zhayecuo
+3396,Khongnam Tso
+3397,Trashi Tso
+3398,Zhaxibucuo
+3399,Zhaxicuo
+3400,Drakmen
+3401,Zamen cuo
+3402,Zhamencuo
+3403,Cuo Huangdong
+3404,Pudang Cuo
+3405,Tso Honthor
+3406,Thu’oping tso
+3407,Tuoheping Co
+3408,Tuoheping cuo
+3409,Chejia Lake
+3410,Chênja Lake
+3411,Dréja Tso
+3412,Bula tso
+3413,Labucuo
+3414,Phula tso
+3415,Pula tso
+3416,Lagkor Co
+3417,Laguo Hu
+3418,Laguocuo
+3419,Lakkor Tso
+3420,Lakor Tso
+3421,Lashang Tso
+3422,Balu tso
+3423,Beilei Lake
+3424,Beileicuo
+3425,Bele tso
+3426,Bêli Co
+3427,Piluo cuo
+3428,Bei Hulsan Hu
+3429,Bei Hulsan Lake
+3430,Bei Huobuxun Hu
+3431,Bei Huobuxun Lake
+3432,Beihuobuxun Hu
+3433,Beihuobuxun Lake
+3434,North Hollusun Nor
+3435,North Holuhsün Hu
+3436,North Hulsan Hu
+3437,North Huobuxun Lake
+3438,Pei Holuhsün Hu
+3439,Pei Huo-pu-hsün Hu
+3440,Pei Huo-pu-hsün Lake
+3441,Pei-huo-pu-hsün Hu
+3442,Pei-huo-pu-hsün Lake
+3443,Yang Sheng'an Ancestral Temple and Guihu Park
+3444,Lake Shengjin
+3445,Bandao Hu
+3446,Bandao Lake
+3447,Cheling tso
+3448,Phyeling tso
+3449,Nading cuo
+3450,Nadrak Tso
+3451,Nagding Co
+3452,Nanzha cuo
+3453,The pearl of the Yangtze River
+3454,Nandongting Lake
+3455,Huobusun Hu
+3456,Huobusun Lake
+3457,Nan Holuhsün Hu
+3458,Nan Hulsan Hu
+3459,Nan Hulsan Lake
+3460,Nan Huo-lu-hsün Hu
+3461,Nan Huo-lu-hsün Lake
+3462,Nan Huo-pu-hsün Hu
+3463,Nan Huo-pu-hsün Lake
+3464,Nan Huobusun Hu
+3465,Nan Huobusun Lake
+3466,Nan Huobuxun Hu
+3467,Nan Huobuxun Lake
+3468,Nan Huoluxun Lake
+3469,Nan-huo-lu-hsün Hu
+3470,Nan-huo-lu-hsün Lake
+3471,Nan-huo-pu-hsün Hu
+3472,Nan-huo-pu-hsün Lake
+3473,Nanhuobusun
+3474,Nanhuobusun Hu
+3475,Nanhuobusun Lake
+3476,Nanhuobuxun
+3477,Nanhuobuxun Hu
+3478,Nanhuobuxun Lake
+3479,Nanhuoluxun
+3480,Nanhuoluxun Hu
+3481,Nanhuoluxun Lake
+3482,South Hollusun Lake
+3483,South Hollusun Nor
+3484,South Holuhsün Hu
+3485,South Huo-lu-hsün Lake
+3486,South Huo-pu-hsün Lake
+3487,South Huobusun Lake
+3488,South Huobuxun Lake
+3489,South Huoluxun Lake
+3490,Changtiao Hu
+3491,Khatio Tso
+3492,Qiatiao Lake
+3493,Juustilanselkä
+3494,Jäälijärvi
+3495,Kendjärvi
+3496,Kentjärvi
+3497,Konch-Ozero
+3498,Kiimasjärvi (Central Finland)
+3499,Golddajávri
+3500,Kolttajärvi
+3501,Kuivasjärvi (Alavus)
+3502,Kyrkösjärvi reservoir
+3503,Köhniö
+3504,Lapinjärvi (lake)
+3505,Totoriškių Lake
+3506,Naškūnai
+3507,Gyrinosvatnet
+3508,Tågavatni
+3509,Taugevatn
+3510,Tangavatnet
+3511,Lacul Amara
+3512,Lacul Buftea
+3513,Kamo Ko
+3514,Tataranuma
+3515,Lake Oze
+3516,Oze-numa
+3517,Arikiri Reservoir
+3518,Onnetō
+3519,Lake Onne
+3520,Onne-tō
+3521,Ezu-ko
+3522,Numazawa
+3523,Mawarizeki Ōtameike
+3524,Hi-numa
+3525,Lake Yūdō
+3526,Shikaribetsu-ko
+3527,Ushiku-numa
+3528,Lake Oikamanai
+3529,Hakuryu-ko
+3530,Misuzu-ko
+3531,Lake Sainoko
+3532,Takkobu Pond
+3533,Kamakita-ko
+3534,Aso-kai
+3535,Unagi Pond
+3536,Juhuacocha's lake
+3537,Kołomąć
+3538,Jezioro Kościelne
+3539,Krëszińsczé Jezoro
+3540,Kruszyńskie Lake
+3541,Jezioro Kórnickie
+3542,Jezioro Lednickie
+3543,Pogrzymie
+3544,Jezioro Lubichowskie
+3545,Jezioro Lubikowskie
+3546,Jezioro Luterskie
+3547,Jezioro Małe Mierzeszyńskie
+3548,Okółko
+3549,Wobel
+3550,Jezioro Mlewiskie
+3551,Myczkowskie Jezioro
+3552,Jezioro Myśliborskie
+3553,Woblanser See
+3554,Oporzyńskie Lake
+3555,Jezioro Pluszne
+3556,Caoling Lake
+3557,Tsao Ling Lake
+3558,Shingtso
+3559,Xingcuo
+3560,Zhen tso
+3561,Zheng tso
+3562,Rijimu Co
+3563,Cuomujiri Lake
+3564,Cuomure
+3565,Rijimu cuo
+3566,Rikyem tso
+3567,Riju Cuo
+3568,Rigan Peicuo
+3569,Riganpeicuo
+3570,Rigen Bumtso
+3571,Rigenwü tso
+3572,Shibu Cuo
+3573,Angrenjin cuo
+3574,Ngamring Kyem
+3575,Ngamring Kyemtso
+3576,Caiji cuo
+3577,Ngangguk tso
+3578,Ngangkok tso
+3579,Angzecuo
+3580,Ngangtse Tso
+3581,Ngangzem
+3582,Ngangzi Co
+3583,Nyangtse tso
+3584,Angla Co
+3585,Angla Cuo
+3586,Angda’ercuo
+3587,Angdar Tso
+3588,Khündrung Tso
+3589,Khurgung tso
+3590,Kunzhong cuo
+3591,Kunzhongcuo
+3592,Kunchuk Tso
+3593,Kunchuke Cuo
+3594,Kungchuk tso
+3595,yigong hu
+3596,Qixin Lake
+3597,Zhaoyanghu
+3598,Xianmingde Cuo
+3599,Puga Cuo
+3600,Bülkar tso
+3601,Bümkar tso
+3602,Phur Tso
+3603,Pu’ercuo
+3604,Phurang tsakha
+3605,Chudrang tso
+3606,Chudren tso
+3607,Quzhencuo
+3608,Bangkor Co
+3609,Maindung Co
+3610,Mandongcuo
+3611,Mendong tso
+3612,Spanggur Co
+3613,Spanggur Lake
+3614,Spanggur Tso
+3615,Yueya Hu
+3616,Chu Eya tso
+3617,Bongchi tso
+3618,Bongyi tso
+3619,Pengyan cuo
+3620,Lang Tso
+3621,Langcuo
+3622,Mudidalayu cuo
+3623,Mutik Dala Yültso
+3624,Danau Rombebai
+3625,Rombebai Lake
+3626,Ndano Satonda
+3627,Kenohan Semajang
+3628,Lake Semajang
+3629,Lake Semayang
+3630,Danau Sentarum
+3631,Lake Sentaroen
+3632,Danau Tasikardi
+3633,Tasik Ardi
+3634,Tasikardi Lake
+3635,Tigi Lake
+3636,Tire Lake
+3637,Situ Lengkong
+3638,Telaga Pasir
+3639,Aydabul
+3640,Ozero Altynkol'
+3641,Ozero Batyrsha
+3642,Buralkynyntuzy
+3643,Daulet
+3644,Däulet (lake)
+3645,Däulet Lake
+3646,Dawlet
+3647,Däwlet
+3648,Ozero Zhalmankulak
+3649,Ozero Zharkoly
+3650,Zhukey
+3651,Lake Itishpes
+3652,Maly Tavolzhan
+3653,Ozero Malyy Tavolzhan
+3654,Jezioro Kośno
+3655,Jezioro Krzemień
+3656,Jezioro Kukowino
+3657,Kurtkowiec Lake
+3658,Lubiatówko
+3659,Nowa Wioska
+3660,Mamry Małe
+3661,Jezioro Morąg
+3662,Jezioro Mikaszewo
+3663,Mołtawa Wielka
+3664,Jezioro Brodno Niskie
+3665,Jezioro Koczalskie
+3666,Jezioro Gołdopiwo
+3667,Großer Kliestower See
+3668,Głębokie Lake
+3669,Głębokie Jezioro
+3670,Jezioro Isąg
+3671,Ilawki
+3672,Iławki
+3673,Ilawki See
+3674,Jezioro Ilawki
+3675,Jlawki See
+3676,Jezioro Płaczewskie
+3677,Szypa
+3678,Angurugubira Lake
+3679,Bogdany
+3680,Brajnickie Lake
+3681,Borowy Młyn
+3682,Xiaopen Hu
+3683,Xiaosuganhu
+3684,Jezioro Grabowskie
+3685,Lake Bangendit
+3686,Situ Bagendit
+3687,Hell of Lapland
+3688,Ga’acuo
+3689,Gapa tso
+3690,Nakpoche tso
+3691,Nawuqiecuo
+3692,Jiantou Hu
+3693,Lake Mazais Baltiņš
+3694,Emei Hu
+3695,Ermei Lake
+3696,Cuibu tso
+3697,Bengze Cuo
+3698,Bongtseu tso
+3699,Chongtse’u tso
+3700,Bengcuo
+3701,Dring tso
+3702,Drong tso
+3703,Bile lake
+3704,Bam Tso
+3705,Bamucuo
+3706,Pam Tso
+3707,Enge'erhe Shuiku
+3708,Bu’ergacuo
+3709,Burka Tso
+3710,Phutho tsochung
+3711,Phuto tsochung
+3712,Putangcuoqiong
+3713,Phutho tsochen
+3714,Phuto tsochen
+3715,Putang Coqing
+3716,Putangcuoqing
+3717,Bumu Cuo
+3718,Bu'er cuo
+3719,Bum tso
+3720,Phül tso
+3721,Pül Tso
+3722,Bedo tso
+3723,Beldö tso
+3724,Paducuo
+3725,Balung tso
+3726,Palongcuo
+3727,Chang Co
+3728,Chang Cuo
+3729,Qain Co
+3730,Qain Tso
+3731,Jezioro Okmin
+3732,Jezioro Okret
+3733,Jezioro Oleckie Małe
+3734,Jezioro Omulew
+3735,Jezioro Orło
+3736,Ostrów lake
+3737,Ovnnesjávri
+3738,Kizika
+3739,Masheozero
+3740,Shirarutoro-numa
+3741,Grdzeli
+3742,Kalšu Ezers
+3743,Solojs
+3744,Soloveja
+3745,Solovji
+3746,Solovjs
+3747,lac Batiscan
+3748,Lake Pinaroo (Fort Grey Basin)
+3749,Lake Pinaroo (Fort Grey Basin) Wetland of International Importance (Ramsar Site)
+3750,Little Waterhouse Lake Wetland of International Importance (Ramsar Site)
+3751,Kremmener See
+3752,Vouliagmeni lake
+3753,Lake Lizhmozero
+3754,Ozero Lizhmozero
+3755,Korpijärvi (Karstula)
+3756,Mustalampi (Karstula)
+3757,Kerkolanjärvi
+3758,Nyasyukkyayarvi
+3759,Lake Ormajärvi
+3760,Painiojärvi
+3761,Painionjärvi
+3762,Bihčosjávri
+3763,Keramui-ko
+3764,Lake Keramui
+3765,Lake Ozero Veslovskoye
+3766,Goryacheye
+3767,Lake Ichibishinai
+3768,Lake Ichihishinai
+3769,一菱内湖
+3770,"Hlushets Lake, Chernihiv"
+3771,Bukovynske Oko
+3772,Karpatske Oko
+3773,ayn-as-sirah
+3774,Čárajávrrit
+3775,Čaarâjäävrih
+3776,Caarajäu'rr
+3777,Maysor Köli
+3778,Olzhakol
+3779,Saryshyganaq Köli
+3780,Timtūir Köli
+3781,Sholaqsor
+3782,Grivița Lake
+3783,Borsko Jezero
+3784,Borsko Lake
+3785,Jezero Pristava
+3786,Arnasoy Lakes
+3787,Jezioro Choczewskie
+3788,Shchowna
+3789,Strałkoŭskaje
+3790,Stralkowskaye
+3791,Beloje
+3792,"Belaye Lake, Astraviec District"
+3793,Vyalikiya Shvakshty
+3794,Hłyba
+3795,Pantano de Irabia
+3796,Embalses de Leurza
+3797,Menešjávri
+3798,Menišjävri
+3799,Muotkejávri
+3800,Basmajávri
+3801,Riimmajärvi
+3802,Sotkajávri
+3803,Paralimni
+3804,Lake Ougria
+3805,Ougria
+3806,Dystos lake
+3807,Lake Beletsi
+3808,Liqeni i Fierzes
+3809,Fierza Lake
+3810,Lake Fierza
+3811,Seebener Weiher
+3812,Stadt Weiher
+3813,Laguna Alcacocha
+3814,Laguna Achicocha
+3815,Laguna Auquishcocha
+3816,Laguna Chuspicocha
+3817,Laguna Chiquiacocha
+3818,Dogtrot Lake (Minnesota)
+3819,Lake Aglona
+3820,Balvu Ezers
+3821,Bābelītes ezers
+3822,Dziļais lake
+3823,Dziļzis
+3824,Glubokoje lake
+3825,Dolgoje
+3826,Garzis
+3827,Jumurdas Ezers
+3828,Laidzes Ezers
+3829,Lauku ezers
+3830,Large Baltezers
+3831,Trakšēni
+3832,Dibyträske
+3833,Siaurys Mažasai
+3834,Meškerinis
+3835,Raŭkieta
+3836,Rawkyeta
+3837,Rašiai
+3838,Karotys
+3839,Kariotiškės
+3840,Kuojinka
+3841,Laukojys
+3842,Liegutis
+3843,Lygucis
+3844,Liškiaviškis
+3845,Lake Voui
+3846,Barup Sø
+3847,Fuglsang Sø
+3848,Gødstrup Sø
+3849,Hærup Lake
+3850,Lyngby Sø
+3851,Rosborg Lake
+3852,Solbjerg Sø
+3853,Lake Bulera
+3854,Khutoyavr
+3855,Piedsjärvi
+3856,Piedsjaur
+3857,Vogelhoek
+3858,Batoer Lake
+3859,Danau Batur
+3860,Kel-Suu Lake
+3861,Kol Teckeri
+3862,Köl-Suu Lake
+3863,Laguna Machucocha
+3864,Ozero Zalikovskoye
+3865,Ozero Zhadro
+3866,Kaušs Lake
+3867,Kovševa Lake
+3868,Kovši Lake
+3869,Rēzekne Lake
+3870,Zalvi
+3871,Zolvi
+3872,Ardava lake
+3873,Ārdava lake
+3874,Ardavs lake
+3875,Ardova lake
+3876,Atuncocha's lake
+3877,Joriseen
+3878,Laguna Querquecocha
+3879,Laguna Seca (Santa Clara County)
+3880,The North Pool
+3881,Vereteno Lake
+3882,Mamacocha
+3883,Laguna Niancocha
+3884,Patarcocha's lake
+3885,Paracota's lake
+3886,Piscococha's lake
+3887,Laguna Qoricocha
+3888,Gandhisagar Lake
+3889,Shukrawari Lake
+3890,Archange Lake
+3891,Lake Sorapis
+3892,Kastensee
+3893,Lac of Tikem
+3894,Altaböke Sjö
+3895,Avgolen
+3896,Lake Maliki
+3897,Pae Lake
+3898,Svenskbyträske
+3899,Rybnyy Sakryl
+3900,Bozsasor Lake
+3901,Ozero Mengisor
+3902,Zhyngyldysor
+3903,Ayat Lake
+3904,Ozero Vedlozero
+3905,Vieljärvi
+3906,Vuoriyarvi
+3907,Pensionerskoye ozero
+3908,Gupuyarvi
+3909,Kermežys
+3910,Huiningameer
+3911,lac la Croix
+3912,lac Croix
+3913,Tibiatouk-Wagamack
+3914,Uiatshakamau
+3915,Wagamack
+3916,Kartäuser See
+3917,Big Canyon Lake
+3918,Brugger Loch
+3919,Vashka
+3920,Aigneau Lake
+3921,Methy Lake
+3922,Linow-See
+3923,Niederneuendorfer See
+3924,Ardung
+3925,Leszno
+3926,Nerwik
+3927,Wardąg
+3928,Lake Molengat
+3929,Molengat (lake in Giethoorn)
+3930,Molengat (lake)
+3931,Black Sea
+3932,Hei Hai
+3933,Xiwangmu Yaochi
+3934,Kleiner Öden See
+3935,Bangecuo
+3936,Bangkog Co
+3937,Bange Hu
+3938,Bangge Hu
+3939,Panggok Tso
+3940,Pengsha Hu
+3941,Gongchanzhuyi Reservoir
+3942,Bum Tso
+3943,Mangcuo
+3944,Cuoni
+3945,Tso Nyi
+3946,Ma'erxia Cuo
+3947,Markyar tso
+3948,Marzhel tso
+3949,Hemmasee
+3950,Upper Saint Regis Lake
+3951,"Geneva Lake, Wisconsin"
+3952,Shayyāţah
+3953,"Rose Lake, British Columbia"
+3954,Lake Aylmer
+3955,Veahčajávri
+3956,Lake Vagatozero
+3957,Mikkelskoe
+3958,Mikkelskoye
+3959,Mikkilskoe
+3960,Lososinskoe
+3961,De’urangbü tso
+3962,Deurang Bumtso
+3963,Deurangbül Tso
+3964,Dirangbi cuo
+3965,Cuona
+3966,Tsonak
+3967,Cuowomo
+3968,Cuo Mowo
+3969,Cuo Womo
+3970,Tso Okma
+3971,Dangchung Tso
+3972,Dangqiong cuo
+3973,Dangqiong Lake
+3974,Tangshung Tso
+3975,Yagen Cuo
+3976,Yagencuo
+3977,Yaggai Co
+3978,Chomo tsaka
+3979,Chomo tsakha
+3980,Jiaomu Chaka
+3981,Jiaomuchaka
+3982,Yochag tso
+3983,Yochak tso
+3984,Yueqiacuo
+3985,Chutsen tso
+3986,Daluncuo
+3987,Daru tso
+3988,Darun Co
+3989,Baibing Lake
+3990,Chang Hu
+3991,Pengcuo
+3992,Maqiao Cuo
+3993,Dadza Dedza Tso
+3994,Tedza tso
+3995,Ma’erguochaka
+3996,Margok tsakha
+3997,Markok tsaka
+3998,Quedan Cuo
+3999,Chorten tso
+4000,Chörten tso
+4001,Quedancuo
+4002,Najiangcuo
+4003,Necham tso
+4004,Eyacuo
+4005,Eyacuoqiong
+4006,Ngoinyar Lake
+4007,Ngönyar Lake
+4008,Ngönyar Tso
+4009,Ngönyar tsochung
+4010,Ngoyêr Co
+4011,Ngoyer tso
+4012,Aru Lake
+4013,Aru Tso
+4014,Arucuo
+4015,Ser Tso
+4016,Shencuo
+4017,Lake Mêmar
+4018,Meima Cuo
+4019,Mêmar Lake
+4020,Memar Tsaka
+4021,Memar tso
+4022,Saibu Cuo
+4023,Saibucuo
+4024,Sebung tso
+4025,Serbug Tso
+4026,Sibung Tso
+4027,Lake Norma
+4028,Norma tso
+4029,Nuo’ermacuo
+4030,Pipa Hu
+4031,Piwang Tso
+4032,Churu tso
+4033,Jiurucuo
+4034,Juru tso
+4035,Co Cholung
+4036,Tso Drolung
+4037,Amu Tso
+4038,Lake Amu
+4039,Jianshui Hu
+4040,Nakacuo
+4041,Namka tso
+4042,Namkha tso
+4043,Salonyarvi
+4044,Daxiong Hu
+4045,Gyado tso
+4046,Jiaduo Cuo
+4047,Daneng Lake
+4048,Daxiong Lake
+4049,Baosai’ercuo
+4050,Bobser tso
+4051,Pusai’ercuo
+4052,Gyaro Co
+4053,Jiaruo Cuo
+4054,Jiaruocuo
+4055,Kyaro tso
+4056,Da’erwocuowen
+4057,Tarngo Tsongön
+4058,Qiongjiang Hu
+4059,Daraocuo
+4060,Darebu Cuo
+4061,Darebu Lake
+4062,Tarab tso
+4063,Tarap tso
+4064,Gongmu Lake
+4065,Kongmu Cuo
+4066,Rebang Tso
+4067,Rabang Tso
+4068,Rawang tso
+4069,Rebang Co
+4070,Rebangcuo
+4071,Damazirang Cuo
+4072,Jieze Chaka
+4073,Keze tso
+4074,Kyetse tsakha
+4075,Yubum tso
+4076,Yuping Hu
+4077,Yuping Lake
+4078,Nau tso
+4079,Nawu tso
+4080,Nawucuo
+4081,Jiarebucuo
+4082,Lake Jiarebu
+4083,Xiabie cuo
+4084,Zhagpe tso
+4085,Zhakpe tso
+4086,Zhappé Tso
+4087,Gyuma tso
+4088,Jiuma cuo
+4089,Jiumacuo
+4090,Junmacuo
+4091,Tso Lama
+4092,Yinglung Tso
+4093,Yinlong Cuo
+4094,Yinlong Hu
+4095,Shuru Tso
+4096,Xurucuo
+4097,Zhuru tso
+4098,Arkog Tso
+4099,Arkok Tso
+4100,Karmo Tso
+4101,Sekatrib tso
+4102,Sekazhig Tso
+4103,Sekhadrik tso
+4104,Chunghon tso
+4105,Ozero Kultansor
+4106,Small Chebachye
+4107,Malaya Koskopa
+4108,Kel’tesor
+4109,Ozero Barakkol'
+4110,Abramaučizna
+4111,Ozero Builyu-kul
+4112,Elniakampio Lake
+4113,Glėbo Ežeras
+4114,Išnorai
+4115,Valandelis
+4116,Giedraičiai
+4117,Kilučių Ežeras
+4118,Lelukių Ežeras
+4119,Yuhuan Hu
+4120,Yunghön Tso
+4121,Yang Hu
+4122,Lhobangkar tso
+4123,Lhowangkar tso
+4124,Luowanggua Co
+4125,Luowanggua Lake
+4126,Luowangguacuo
+4127,Mang tso
+4128,Mangtza Lake
+4129,Along Tso
+4130,Aong Tso
+4131,Aweng Cuo
+4132,Yulin Hu
+4133,De’umar tsaka
+4134,Deumar tsakha
+4135,Maribaosuogulaicuo
+4136,Têmar Caka
+4137,Tima Chaka
+4138,Lakpo Tso
+4139,Lubu Cuo
+4140,Lubucuo
+4141,Wa’ang Co
+4142,Wa’angcuo
+4143,Wang tso
+4144,Dathok tso
+4145,Datok Tso
+4146,Datuo Lake
+4147,Datuocuo
+4148,Ranak tso
+4149,Renacuo
+4150,Vash-Ozero
+4151,Nizhnee Pigmozero
+4152,Verkhnee Pigmozero
+4153,Jezioro Kruteckie
+4154,Lac Trenche
+4155,Alendan Lake
+4156,Pele Azni Lake
+4157,Pelleh Azni Lake
+4158,Grliško Lake
+4159,Grlište Reservoir
+4160,Buk
+4161,Crossinsee
+4162,Arpojaure
+4163,Bartávvre
+4164,Purvinka
+4165,Skrytas
+4166,Wistuć
+4167,Vyzuona
+4168,Morė Lake
+4169,Moris Lake
+4170,Glitiškių Ežeras
+4171,Xiang Hu
+4172,Xianghu
+4173,Hsiang Hu
+4174,Hsiang Lake
+4175,Hsiang-hu
+4176,Hsiang-hu Lake
+4177,Lake Hsiang
+4178,Lake Hsiang-hu
+4179,Lake Xiang
+4180,Lake Xianghu
+4181,Xianghu Lake
+4182,Rapgye tso
+4183,Rebujiecuo
+4184,Ba tso
+4185,Pacuo
+4186,Oma Co
+4187,Wumacuo
+4188,Dushanhu
+4189,Dulishi Hu
+4190,Du’uliri tso
+4191,Dulishi Co
+4192,Ma-erh-kai-ch'a-k'a
+4193,Ma'ergai Chaka
+4194,Margaichaka
+4195,Marge tsakha
+4196,Mariai cuo
+4197,Shanpo Hu
+4198,Gounong Lake
+4199,Moge'er Co
+4200,Saliji Qingannan Kuqin
+4201,Salikyila Genzhi Tso
+4202,Sarigh Jilganang Kol
+4203,Sarigh Jilgang Kol
+4204,Sarigh Jilganing Kol
+4205,Sarigh Yilganing Kol
+4206,Hsi Ta-pu-hsün Hu
+4207,Hsi Ta-pu-hsün Lake
+4208,West Dabusun
+4209,West Dabuxun
+4210,West Dabuxun Lake
+4211,West Ta-pu-hsün Lake
+4212,Xi Dabuxun Hu
+4213,Xi Dabuxun Lake
+4214,Xidabuxun Hu
+4215,Xidabuxun Lake
+4216,Econg cuo
+4217,Ezong cuo
+4218,Oktsom tso
+4219,;Gor Co
+4220,Cuoguo Lake
+4221,Cuoguocuo
+4222,Tsokor tso
+4223,Cuojiangqin
+4224,Tso Chung
+4225,Cuoxionglaze
+4226,Tselazhung tso
+4227,Tselhazhung tso
+4228,Ashikule
+4229,Seghiz Kul
+4230,Lake Aqqikkol
+4231,Artsa tso
+4232,Arza Lake
+4233,Azhacuo
+4234,Jianaiyucuo
+4235,Aguo Lake
+4236,Aguocuo
+4237,Arkog tso
+4238,Arkok tso
+4239,Qingbo Lake
+4240,Qingwa Hu
+4241,Jiashun Hu
+4242,Dainshui Co
+4243,Danshui hu
+4244,Gashun Co
+4245,Gashun Hu
+4246,Kashum Tso
+4247,Kashuncuo
+4248,Kaxum Co
+4249,Khazhung Tsho
+4250,Ten hu’e tso
+4251,Yinderitu
+4252,Rasamachynskaye
+4253,Sieladcova
+4254,Syelyadtsova
+4255,Siasita
+4256,Naunhofer Seen
+4257,Laguna Armaccocha
+4258,Lake Nishi
+4259,Lake Nishinoko
+4260,Harutori-ko
+4261,Tenarda Lake
+4262,Gara'et Fzâra
+4263,Surha
+4264,Karula Savijärv
+4265,Beannacharan reservoir
+4266,Beannachran reservoir
+4267,Loch Beanacharan
+4268,Loch Beannachran
+4269,Loch Bunacharan
+4270,Lac Cinconsine
+4271,Głębokie
+4272,Kosiakowo
+4273,Lake McAleer
+4274,Qinhu
+4275,Qinhu Lake scenic area
+4276,Qinhu National Wetland Park
+4277,Vialikija Surviliški
+4278,Aĺbienieŭskaje
+4279,Babrovaje
+4280,Lake Regillus
+4281,Regillus lacus
+4282,Hatunjacacocha
+4283,Laguna Pomacocha
+4284,Lago Sachavacayoc
+4285,lac des Tilliers
+4286,Ozero Shablish
+4287,Lago Rosselot
+4288,Titan Lake
+4289,Jezioro Wapińskie
+4290,Żur
+4291,Codelago
+4292,Lake Devero
+4293,lago delle Piazze
+4294,Vatchelskoe
+4295,Ozero Vashutinskoye
+4296,Ozero Vladychnoye
+4297,Ozero Vlesno
+4298,Ozero Voymega
+4299,Voimega Lake
+4300,Voimezhnoe Lake
+4301,Voymezhnoie Lake
+4302,Ozero Vottozero
+4303,Vuohtjärvi
+4304,Gal'-Ozero
+4305,Galozero
+4306,Gimolskoe
+4307,Himolanjärvi
+4308,Gorodishchenskoe Lake
+4309,Elmozero
+4310,Ozero Yelmozero
+4311,Ozero Zabel'skoye
+4312,Ozero Zverino
+4313,Ozero Zuyevskoye
+4314,Kachyk lake
+4315,Lake Kedrozero
+4316,Koktynkoli
+4317,Ozero Koryakovskoye
+4318,Kosmojärvi
+4319,Kudamgubskoe
+4320,Ladm-Ozero
+4321,Lenderskoe
+4322,Määsovitsa
+4323,Peldozhskoe
+4324,Pryazhinskoe
+4325,Aschigol
+4326,Bolshoe Rovkulskoe
+4327,Royknavolotskoe
+4328,Ozero Ryzh'ye
+4329,Ozero Svinoshnoye
+4330,Ozero Seredeyevskoye
+4331,Ozero Sinovino
+4332,Spaster Lake
+4333,Ozero Studenetskoye
+4334,Suystamonyarvi
+4335,Ozero Sukkozero
+4336,Loch Maol a' Choire
+4337,Guanyin Lake
+4338,Blake Mere
+4339,Manistikwan
+4340,Athapapuskow Lake
+4341,Sho tsaka
+4342,Sho Tsakha
+4343,Xiaochaka
+4344,Yao Lake
+4345,Yaohu
+4346,Sap Bulak Kol
+4347,Ozero Turichinskoye
+4348,Ozero Udvyat
+4349,Ozero Uzhinskoye
+4350,Ozero Uzhovo
+4351,Filinskoye Lake
+4352,Khalaktyrskoye
+4353,Cheremenec Lake
+4354,Cheremenets Lake
+4355,Cheremenetskoye Ozero
+4356,Ozero Shaydom-Ozero
+4357,Ozero Shiritskoye
+4358,Ozero Yandomozero
+4359,Jarica
+4360,Kertusjärvi
+4361,Kiärdusjävri
+4362,Antaccocha
+4363,Laguna Antaccocha
+4364,Krugsdorfer Kiessee
+4365,Kalemovo Jezero
+4366,Malo Plivsko Jezero
+4367,Middle Fryken
+4368,Lake Qionghai
+4369,Qiong Hai
+4370,Lago Chinacocha
+4371,Hoglins Water
+4372,Laguna Llacsacocha
+4373,Laguna Samaccota
+4374,Taullicocha
+4375,Long Water
+4376,Lago Orccococha
+4377,Wiqruqucha's lake
+4378,Huegroncocha's lake
+4379,Lake Yanacocha
+4380,Otiliatjärnen
+4381,Holmträsk
+4382,"Grundtjärn, Lappland"
+4383,Estany d'Ivars
+4384,Ostra Arhustjarnen
+4385,Great Old Pond
+4386,Lake Boali
+4387,Danau Tamblingan
+4388,Lake of Núria
+4389,Presa de Terradets
+4390,Koz'zye
+4391,Koźzie
+4392,Kozzye
+4393,Kol'ukok
+4394,De Poel (Amstelveen)
+4395,Furusjön
+4396,Tahesjön
+4397,Laguna Chica del Huasco
+4398,Sallohaure
+4399,Sjursjukjauratj
+4400,Skallojaure
+4401,Snavvajaure
+4402,Staddajaure
+4403,Jamekjaure
+4404,"Jurunjávvre, Jurunjaure, Juronjaure"
+4405,Kassajauratj
+4406,Tjårokjaure
+4407,Vaimok
+4408,Stuor Tsakak
+4409,Stuotakjaure
+4410,Taktejauratj
+4411,Tarraluoppal
+4412,Tjeurakjauratj
+4413,Tuottarjaure
+4414,Unnatsåkak
+4415,Iso Veikijaure
+4416,Maukojaureh
+4417,Pajep Skuokejaure
+4418,Ritjemjauratjah
+4419,Satihaure
+4420,Svartiluoppal
+4421,Sårkåjaure
+4422,Upmasluoppal
+4423,Vuolep Appojaure
+4424,Kallojaure
+4425,Uppmask
+4426,Vajkijaure
+4427,Vallatj-Jauratj
+4428,Vuolle-Råvvejaure
+4429,Änojaure
+4430,Pastajaure
+4431,Pielajauratjah
+4432,Låtatj-jauratj
+4433,Mattåivjauratj
+4434,Njallojaure
+4435,Pajep Meutaluoppal
+4436,Pajep Puoites
+4437,Pajep Skaitatj
+4438,Kuohkimajärvi
+4439,Pajemas Karsavagge
+4440,Kurkkiojarvi
+4441,Highlandtown Resevoir
+4442,Vastra Spjuttjarnen
+4443,Algsjotjarnen
+4444,Forsastjarnen
+4445,Littois träsk
+4446,Skiljasjon
+4447,Vägetjärn
+4448,Kaul-See
+4449,Seljänala
+4450,Säimenjärvi
+4451,Lake Sääksjärvi
+4452,Lake Sääksjärvi (Hyvinkää)
+4453,Lake Sääksjärvi (Nurmijärvi)
+4454,Sääksjärvi (Hyvinkää)
+4455,Sääksjärvi (Nurmijärvi)
+4456,Liikapuro reservoir
+4457,Merijärvi (lake)
+4458,Kalimenlampi
+4459,Pieni Ruohostenjärvi
+4460,Prästtorp pond
+4461,Trötemyr lake
+4462,Ganešjávri
+4463,Kenishjävri
+4464,Luglayarvi
+4465,Sarsa
+4466,Sarsanuoma
+4467,Tyuryanyarvi
+4468,Hretskaye
+4469,Žiedelis
+4470,"Lake ""Žiedelis"" of Kaukinė"
+4471,Lake of Redona
+4472,Lake of Tramonti
+4473,Lake Sept-Iles
+4474,Lake Sept-Îles
+4475,Gile Flowage 70
+4476,"Man Sagar, Jaipur"
+4477,Mansagar lake
+4478,Bashkiri Lakes
+4479,Nalter Lakes
+4480,Ozero Valentorskoye
+4481,Jezero Komarnik
+4482,Lake Mbakaou
+4483,Mbakaou reservoir
+4484,Jezioro Tomasznie
+4485,Jezioro Staw
+4486,Koyashskoe
+4487,Groot Waschmeer
+4488,Lake Jalanti
+4489,(Upper) Bucket Lake
+4490,Dano Ledulu
+4491,Lejas Ezers
+4492,Balsa del Pall
+4493,Bassa de l'Estrella
+4494,Balsa de La Platjola
+4495,Balsa de las Ollas
+4496,Jomfrusto
+4497,Lacs des Hôpitaux
+4498,Onilsavatn
+4499,Farsjøen
+4500,Morgâmjävri
+4501,Morganjávri
+4502,Auleja lake
+4503,Bēšonu ezers
+4504,Dubola ezers
+4505,Dubulis
+4506,Dūbulis
+4507,Dūbuļs
+4508,Erkules Lake
+4509,Erkulis Lake
+4510,Godrinka
+4511,Gordinka
+4512,Gordrinka
+4513,Ilze
+4514,Ilza II
+4515,Ižūns
+4516,Ižuņu Ezers
+4517,Ļudviki
+4518,Ļudvikova
+4519,Lazdiņu ezers
+4520,Mazais Subates ezers
+4521,Dunski
+4522,Mukšs
+4523,Mušeņš
+4524,Mušs
+4525,Ilza I
+4526,Soreits
+4527,Sorička
+4528,Hridsko Lake
+4529,Östra och Västra Kyrksundet
+4530,Pitkämö
+4531,Laguna Casacocha
+4532,Huguenot Lake
+4533,Chandan Lake
+4534,Dacquel a Danum
+4535,Nango Chatt
+4536,Phandar Lake
+4537,Phunder Lake
+4538,Laguna Huarurumicocha
+4539,Laguna Huascocha
+4540,Ozero Yedritsa
+4541,Adaman
+4542,Lacul Căldărușani
+4543,Lake Strachina
+4544,Night Pasture Lake
+4545,Laguna Veluyoc Cocha
+4546,Rétszilas Fishponds Nature Conservation Area
+4547,Vustsye
+4548,Ozero Sholakbulaksor
+4549,Saumalkol
+4550,Tuzdykol
+4551,Kuspek
+4552,Dūdėnai
+4553,Vanki Lake
+4554,Vishapalich Lake
+4555,Lake Üldna
+4556,lac Pellaud
+4557,lacs du Pellaud
+4558,Čierrunjávri
+4559,Désert Lake
+4560,Lake Papineau
+4561,Loch Abhaich
+4562,Alaški
+4563,Panchdham
+4564,Davachi limany
+4565,Wakolo
+4566,Ranu Bedali
+4567,Ranu Klakah
+4568,Kenohan Melintang
+4569,Melintang Lake
+4570,Igesundsvatnet
+4571,Llyn Llenyrch
+4572,Creiglyn Dyfi
+4573,Llyn Arran
+4574,Bearded Lake
+4575,Craig-y-Pistyll
+4576,Brymbo Water Works
+4577,Lake Cynwch
+4578,Pond Glandwgan
+4579,Hafod-y-llyn
+4580,Llyn lwerddon
+4581,Llyn Lliwbran
+4582,New Pool
+4583,Pond Rhosrydd
+4584,Llyn y Sarnau
+4585,Llyn Shotwick
+4586,Llyn Corun
+4587,Llyn Coryn
+4588,Llyn y Gader
+4589,Llyn Gaseg-fraith
+4590,Llynau Diwaunedd
+4591,Llynau Diwaunydd
+4592,Gloyw Lyn
+4593,Tyn-y-Mynydd
+4594,Loch Airidh na Saorach
+4595,Loch Airigh na Suiridhe
+4596,Great Uchaly
+4597,Loch Barabhaig
+4598,Nikulsk
+4599,Sielpie
+4600,Syelpye
+4601,Churylava
+4602,Čuryłava
+4603,Kabylinskaye
+4604,Yaz'myenka
+4605,Kaciłava
+4606,Katsilava
+4607,Krasivoye
+4608,Akunyovyets
+4609,Krasnowskaye
+4610,Chebacco Pond
+4611,Palo Blanco Lagoon
+4612,Pauta Dimon Lagoon
+4613,Laguna Sunie Pequeña
+4614,Laguna Tarpon
+4615,Laguna Teconapa
+4616,La Top
+4617,Toplock Lagoon
+4618,Laguna Tuba
+4619,Dzyemya
+4620,Audeļi lake
+4621,Ludzile lake
+4622,Cobbossee Lake
+4623,Pig's Eye Lake
+4624,Āq Gol
+4625,Kanzoba Gölü
+4626,Davatvri
+4627,Kurkasjärvi
+4628,Lago Fontanej
+4629,Lac Gacamirinda
+4630,Loch a' Bhana
+4631,Loch Bioda Mhòir
+4632,Loch Bioda Mor
+4633,Loch a' Chadha charnaich
+4634,Loch a' Chadha chàrnaich
+4635,Loch a' Chadha-charnaich
+4636,Loch Coir a' Ghobhainn
+4637,Coir' an Lochain
+4638,Loch Cuither
+4639,Lochan Dubh na Bric
+4640,Loch Dubh Eathar Sgotha
+4641,Grenspoel
+4642,Loch an Fhir-bhallaich
+4643,Loch an Fhuar Thuill Mhoir
+4644,Loch Fiachanis
+4645,Loch Fiadh-innis
+4646,Loch Ghabhsgabhaig
+4647,Lochan guh Ghrunnd
+4648,Ashworth's Model Loch
+4649,Loch Ich Caime
+4650,Loch Leum nu Luirginn
+4651,Loch Leurabhaigh
+4652,Loch Meàchdannach
+4653,Loch Meadal
+4654,Loch Mhic Charmhicheil
+4655,Loch Nighean Fhionnlaidh
+4656,Loch an Sgùirr Mhòir
+4657,Loch an Tachdaich
+4658,Lange Lits
+4659,Loch Tuigh
+4660,Noorder Ee
+4661,Volsia
+4662,Coon-Sandwick Lake
+4663,Shaokatan Lake
+4664,Lake Nahwatel
+4665,Lake Nawatzel
+4666,Lake Nowatzel
+4667,Loch an Staca
+4668,Ghyll Pool
+4669,Ghyll Pool Reservoir
+4670,Iso Oijusjärvi
+4671,Oijusjärvi
+4672,Ojusjärvi
+4673,High Dam
+4674,Low Birker Pool
+4675,Lower Birker Tarn
+4676,Low Taggleshaw Tarn
+4677,Barrow Plantation Tarn
+4678,Lake Marois
+4679,Lake Lancre
+4680,Biełahałovaje
+4681,Byelahalovaye
+4682,Małoje Kamajskaje
+4683,Maloye Kamayskaye
+4684,Joe Ben Lagoon
+4685,Laguna Kokolaya
+4686,Laguna Playitas
+4687,Laguna Nartaya
+4688,Laguna Cosigüina
+4689,Laguna de Asososca
+4690,Laguna Moyuá
+4691,Laguna Tisma
+4692,Haulover Lagoon
+4693,Laguna de Huanta
+4694,Laguna de Huaonta
+4695,Laguna de Wuonta
+4696,Laguna Huaunta
+4697,Laguna Hununta
+4698,Laguna Cachital
+4699,Laguna Playón
+4700,Lake Yirrol
+4701,Yirrol
+4702,Yirul
+4703,بحيرة ييرول
+4704,Breidungen
+4705,Manengouba Lakes
+4706,Acıgöl
+4707,"Castle Loch, Dumfries and Galloway"
+4708,"Castle Loch, Mochrum"
+4709,Beauchene lake
+4710,Nucșoara Lake
+4711,Elchozero
+4712,Segdenskoe Lake
+4713,Stiebsdorfer See
+4714,Uglovoye Ozero
+4715,Lago Siempre Viva
+4716,Amlis Tingni Lagoon
+4717,Amlistingni Lagoon
+4718,Laguna Amlis Tingni
+4719,Laguna Awas Kira
+4720,Haulover
+4721,Lake Dalekoje
+4722,Reynolds
+4723,Lake Scandrett
+4724,Øvre Sandvatn
+4725,Lake Spate
+4726,T'uan-chieh Hu
+4727,T'uan-chieh Lake
+4728,Lake Blundell
+4729,Lake Kamala
+4730,Lake Jaya
+4731,Lake Ardley
+4732,Yanou Hu
+4733,Laguna Santana
+4734,Colhué Huapi Lake
+4735,Lago Colhué Huapi
+4736,Campos Bajos
+4737,Lake Campos Bajos
+4738,Schmiedinger Gletschersee
+4739,Lake Ordovo
+4740,Valkoŭskaje  Vozera
+4741,Hölltalsee
+4742,Seetalsee
+4743,Finetsee
+4744,Tilisuna See
+4745,Lacken
+4746,Unterer Sonntagskarsee
+4747,Knappenkarseen
+4748,Oberer Landawirsee
+4749,Unterer Landawirsee
+4750,Čornaje lake (Miory District)
+4751,Wilson
+4752,Greenfield Ponds
+4753,Mahaka Ponds
+4754,Pukeko Pond
+4755,Parera Pond
+4756,Kaki Ponds
+4757,Cameron
+4758,Lake Druzhby
+4759,Bižs
+4760,Lake Farrell
+4761,Enigma Lake
+4762,Gaoshan Lake
+4763,Lake Hand
+4764,Reticule Lake
+4765,Jingbo Hu
+4766,Azarasi Irie
+4767,Lake Jaques
+4768,Lake Barkell
+4769,Lake Lorna
+4770,Tornower See
+4771,Iso Iijärvi
+4772,Isso-Iyyarvi
+4773,Yavaş Göl
+4774,Crno jezero
+4775,Khawr Kalba
+4776,Khor Kalba
+4777,Khor Kalbā
+4778,Houz-e Weghnan
+4779,Ḩowẕ-e Wīghnān
+4780,Wighnan Lake
+4781,Kul-e Chaqmaqtin
+4782,Lake Chakmaktyn
+4783,"Lake Toho, Benin"
+4784,Lake Aheme
+4785,Lake of Taxara
+4786,Laguna Chitapa
+4787,Laguna Chitiopa
+4788,Santo Corazon Lake
+4789,Lake Goto
+4790,Daral Dana
+4791,Daral Dand
+4792,Jiménez Lagoon
+4793,Oberbockhartsee
+4794,Oberer Schönalmsee
+4795,Oberer Sonntagskarsee
+4796,Palfnersee
+4797,Rauhenberg See
+4798,Rauhenbergsee
+4799,Vyerawskaye
+4800,Malochnaye
+4801,Małočnaje
+4802,Hradskaye
+4803,Padshap'ye
+4804,Łodasi
+4805,Zadzyewskaye
+4806,Ropno
+4807,Miadźviedna
+4808,Myadzvyedna
+4809,Byertsa
+4810,Lago Sapodilla
+4811,Haradzišča
+4812,Lake Plissa
+4813,Grasstallsee
+4814,Dürreneck-See
+4815,Lugingersee
+4816,Raggingersee
+4817,Anneks Sø
+4818,Anneks-Søen
+4819,Annekssø
+4820,Annexsø
+4821,Mirtzlsee
+4822,Gastlsee
+4823,Baderlacke
+4824,Lake Hazlett
+4825,Yellanup Lake
+4826,Lake Towerrinning
+4827,"Lake Richmond, Western Australia"
+4828,Naragebup
+4829,"Shark Lake, Western Australia"
+4830,Knuckeys Lagoon
+4831,Karrkurutinyja
+4832,Mc Minns Lagoon
+4833,Heathers Lagoons
+4834,Eyre North
+4835,Lake Gnangara
+4836,"Lake Chinocup, Western Australia"
+4837,Coogee
+4838,Coojee
+4839,Koojee
+4840,Kou-Gee
+4841,Lake Munster
+4842,Bibra's Lake
+4843,Lake Bibra
+4844,Walliabup
+4845,Walubup
+4846,Charling Lake
+4847,Threefold Lake
+4848,"Serpentine Lake, Rottnest Island"
+4849,Aulds Lagoon
+4850,Booloombayt Lake
+4851,Bombah Broadwater
+4852,Cordeaux Reservoir
+4853,Thurntalersee
+4854,Pattemore Lagoon
+4855,Berringer Lake
+4856,Bundaburrah Lagoon
+4857,"Salt Lake, Australia"
+4858,"Lake Terrinallum, Australia"
+4859,"Lake Terrinallum, Victoria"
+4860,"Salt Lake, Victoria"
+4861,Lake Weroona
+4862,"Lake McLaren, Australia"
+4863,"Lake McLaren, Victoria"
+4864,"Lake Bunga, Victoria"
+4865,"Lake Bunga, Victoria, Australia"
+4866,"Jack Smith Lake, Australia"
+4867,"Jack Smith Lake, Victoria"
+4868,"Jack Smith Lake, Woodside"
+4869,"Salt Lake, Woodside"
+4870,Minnetonka Lagoon
+4871,Brime Shrimp Lake
+4872,Julurupuluru
+4873,Lake Neerabub
+4874,Davilak Lake
+4875,Dgilgie’s Lake
+4876,Naaranyirrap
+4877,Drakesbrook Weir
+4878,Storviken
+4879,Dalkarby träsk
+4880,Mehman
+4881,Garanohur
+4882,Lake Garanohur
+4883,Clint Lake
+4884,Baker's Lake
+4885,Du Bon Lake
+4886,Açude Poço Verde
+4887,Grand lac a Desalliers
+4888,Great Lake at Desalliers
+4889,Nohurgol lake
+4890,Nohurgöl lake
+4891,AL06
+4892,Liqen i Madh
+4893,"Liqeni i Madh, Lurë"
+4894,Gjiri i Shën Nikollës
+4895,St. Nikolla Bay
+4896,Liqeni i Tiranes
+4897,Armeridha Bay
+4898,Mutuca
+4899,Lagoa do Paraiso
+4900,Ozero Sobakty
+4901,Ozero Tsingol'
+4902,Lago da Guariúba
+4903,lac à Bélisle
+4904,lac à Bourgeois
+4905,lac Breen
+4906,Lac Sairs
+4907,lac St-François
+4908,Nirituttuup Nulia Lake
+4909,Sèzúwe
+4910,Ikkattujuq Lake
+4911,Pikangikum Lake
+4912,Peekahchekahmeewee Sahkaheekahn
+4913,Lac Mirepoix
+4914,Laponen Lake
+4915,St Joseph's Lake
+4916,St. Joseph's Lake
+4917,Amirikananik
+4918,Stainger Lake
+4919,Youxpell Lake
+4920,Keechewahshaykahmeeshek
+4921,lac Dubuc
+4922,lac Carrick
+4923,Lake Namego
+4924,Stayback Lake
+4925,Uningalik Lake
+4926,Ukiallivik Lakes
+4927,Ukiaqsiiviarjuk Lake
+4928,Lac Duloin
+4929,Ukpillik Lake
+4930,Échouani Lake
+4931,Peekwatahmaewee Sahkaheekahn
+4932,Upper Laponen Lake
+4933,Kamassekutinat-nipi
+4934,Lac Oeuf
+4935,Mahkahtahkahmaekoo Sahkaheekahn
+4936,Lac Clasyfranc
+4937,Lac Emmanuel-Thériault
+4938,Usiariaq Lake
+4939,Enrigosie Lake
+4940,Stolen Nets Lake
+4941,Stolz Lake
+4942,Nunariaqturliq Lake
+4943,Amittunajuk Lake
+4944,Lake Orde
+4945,Anah Lake
+4946,Angajurjualuk Lake
+4947,Pilik Lake
+4948,Anigorchli Lake
+4949,Cornélia Lake
+4950,Stum Lake
+4951,Lake Ferroue
+4952,Sannirut Lake
+4953,Kinguk Lake
+4954,Lac Coteau
+4955,Eshulik Lake
+4956,Lake Condon
+4957,Angmaluqtuarjuk Lake
+4958,Imaqtuuq Lake
+4959,Lake Coyuga
+4960,In and Out Lake
+4961,Wahshaykahmeesheeng
+4962,Big Woman Lake
+4963,Petegem Lake
+4964,Old Joe Lake
+4965,Crossing Creek Lake
+4966,Little Roger Lake
+4967,lac Gabriel
+4968,Onepine Lake
+4969,Inuktorfik Lake
+4970,Downpour Lake
+4971,Iqi Lake
+4972,Poutrincourt Lake
+4973,Rawcourt Lake
+4974,Wahshaykahmeesheseek
+4975,Atasko Lake
+4976,lac de la Cuiller Tournante
+4977,Lake de la Fabrique
+4978,Lake of the Fabrique
+4979,Taluarusiq Lake
+4980,Talut Lake
+4981,Attoe Lake
+4982,Iviangirnalik Lake
+4983,"Rosen Lake, East Kootenay"
+4984,Taraltie Lake
+4985,Tasers Lake
+4986,Ayr Lake
+4987,Keechewahweeyaykahmahk
+4988,Jamesee Lake
+4989,Mikwasew Ipakan Sakahikan
+4990,Chinaidlai Lake
+4991,Pattullo Lake
+4992,Oooowee Sahkaheekahn
+4993,Fishing Bear Lake
+4994,Tenlen Lake
+4995,Pangnik Lake
+4996,Jiggle Lake
+4997,Sans Bout Lake
+4998,Lake Schmon
+4999,Lac des Orignaux
+5000,K'ài Tēdlī
+5001,K'ī Zhìt
+5002,Lac des Escoumins
+5003,Sosia
+5004,lac des Méandres
+5005,Metigoshe Lake
+5006,Thultue Lake
+5007,Lac Ti-lac
+5008,Horfield Lake
+5009,lac Tim
+5010,Tikirajujuk Lake
+5011,Peisk Lake
+5012,Titittiaqtalik Lake
+5013,Lake Dolan
+5014,Penyck Lake
+5015,lac Valentine
+5016,Lac Valilée
+5017,Toquart Lake
+5018,Mingo Lake
+5019,Lake Minipi
+5020,Tournene Lake
+5021,Petit lac Bitobi
+5022,Petit lac Black
+5023,Travaillant Lake
+5024,Troisième lac des Soeurs
+5025,Third Perdu Lake
+5026,Lac Waconichi
+5027,Mitsitiq Lake
+5028,Lacs du Château
+5029,Bathing Lake
+5030,Lac Grattoir
+5031,Lake Grattoir
+5032,Kapurvik Lake
+5033,Lacs Sans Nom
+5034,Kawaseecheewonk Lake
+5035,Laguna Torres
+5036,Tso Lake
+5037,Lago Miniques
+5038,Torca Lake
+5039,Laguna Butaco
+5040,Embalse El Planchón
+5041,Laguna de Tordillo
+5042,Lake Annette (Alberta)
+5043,Tujjaajjuaq Lake
+5044,Department of Transportation Lake
+5045,Konegon Lake
+5046,Sheshepaeseewee Sahkaheekahn
+5047,Committee's Punch Bowl
+5048,Hillfoot Lake
+5049,lac Gardner
+5050,Lake Garos
+5051,Premier lac en Coeur
+5052,Weskusko Lake
+5053,Dark Water Lake
+5054,Gorbio Lake
+5055,Lake Gorbio
+5056,Jean-Peré lake
+5057,Lac à Grenat
+5058,Lac Hynes
+5059,Lac à Joe-Bob
+5060,Premier Lac Perdu
+5061,Lac Hearsey
+5062,Kitci Antcikami Sagahigan
+5063,Kirwa Lake
+5064,lake Cayo
+5065,Boas Lake
+5066,Nasiqsurvik Lake
+5067,RCAF Lake
+5068,Lower Overflow Lake
+5069,Lac à Mercouiller
+5070,lac à Patry
+5071,Piché Lake
+5072,lac a Proulx
+5073,Lac La Chesnaye (Baie-Comeau)
+5074,lac La Dauversière
+5075,Lac Apricot
+5076,Lac Harcouet
+5077,Whirl Lake
+5078,Lake Aux Mouches
+5079,MacAdam's Lake
+5080,MacDonald's Lake
+5081,Heeney Lake
+5082,Puaqqinalik Lake
+5083,Lac Atirtusiurvik
+5084,Lake Atta
+5085,Niendo Lake
+5086,High Point Lake
+5087,Pahkayyahkahmahk
+5088,Little Nipissi Lake
+5089,Giant's Lake
+5090,Qallik Lake
+5091,Lac Mékiskine
+5092,Wood Bridge Lake
+5093,Wounded Bear Lake
+5094,De Gannes Lake
+5095,Yaaguun Suu
+5096,Giltana Lake
+5097,Wisakunipi
+5098,Meeteekooneekahmeeng
+5099,Hunter's Point Lake
+5100,Lac Hunter's Point
+5101,Yohetta Lake
+5102,Lac Itomamo
+5103,Vuogojávri
+5104,Vasarajärvi
+5105,Uramojärvi
+5106,Alainen Utkujärvi
+5107,Ylinen Utkujärvi
+5108,Mazey Lake
+5109,Vahterusjärvi
+5110,Valkerpyynjärvi
+5111,Tsharmijärvi
+5112,Čieŋâlisjävri
+5113,Dietersheimer Weiher
+5114,Zaborje
+5115,Šeševska
+5116,Šešķi
+5117,Au-Weiher
+5118,Lake lukulu
+5119,Lac Munkamba
+5120,Ginny Lake
+5121,Turpeisenjärvi
+5122,Buksaljávri
+5123,Puujarvi
+5124,Peurunka
+5125,Peurunkajärvi
+5126,Pieni Toramajärvi
+5127,Toramajärvi
+5128,Pienivesi (Pertunmaa)
+5129,Piikkijärvi
+5130,Lake of Emosson
+5131,"Mahistratske Lake, Chernihiv"
+5132,Laguna de la Vocesa
+5133,Embalse de La Minilla
+5134,bassa de l’Arena
+5135,Kovajärvi (Suomussalmi)
+5136,Köyryjärvi
+5137,Kuhnustainen
+5138,Kulkemusjärvi
+5139,Kiitämö
+5140,Saajunvesi
+5141,Saapunkijärvi
+5142,Saarvanjärvi
+5143,Nihkolasluoppal
+5144,Nikolâsluobâl
+5145,Nissi
+5146,Njuhčâjävri
+5147,Koantausjärvi
+5148,Pitkä-Hoilua
+5149,Kolvankijärvi
+5150,Gárbbojávri
+5151,Kaarbuljävri
+5152,Gaskkamuš Rievssatjávri
+5153,Lake Saastna
+5154,Mehtiönjärvi
+5155,Megonjávri
+5156,Mierašjávri
+5157,Molnbyträsket
+5158,Lake Mourunginjärvi
+5159,Mourunginjärvi
+5160,Mourunki
+5161,Sakarajärvi
+5162,Salvosjärvi
+5163,Ávžžášjávri
+5164,Rávdujävri
+5165,Rautayarvi
+5166,Rukajärvi (Finland)
+5167,Kärinä Kõrbjärv
+5168,Yardi
+5169,Caddabassa
+5170,Diaribet
+5171,Kaddabasa
+5172,Kaddabassa
+5173,Orkjärv
+5174,Cheleleka
+5175,Shallo
+5176,Dalol
+5177,Humigebet
+5178,Beda
+5179,Boio
+5180,Abay
+5181,Abaya
+5182,Chernyavskoe Lake
+5183,Two Woods Lake
+5184,Lake Larder
+5185,Gülden-See
+5186,"lago Löwenborg, lago lowenborg"
+5187,Lake Gutiérrez
+5188,Lake Awing
+5189,Bromme Maglesø
+5190,Tăul Adânc Lake
+5191,Neičiūnai
+5192,Velký Panský Rybník
+5193,Kurtna Saarejärv
+5194,Niettaanselkä
+5195,Vuolimuš Rievssatjávri
+5196,Vuöllimus Riusakjävri
+5197,Paajeeb Vuodâsjävri
+5198,Moškisjävri
+5199,Venetekemä
+5200,Vaddjávri
+5201,Vaijävri
+5202,Löysäkinjärvi
+5203,Luotoinjärvi
+5204,Máttajávri
+5205,Mainuajärvi
+5206,Menkijärvi (lake)
+5207,Lapoonjärvi
+5208,Kevätönjärvi
+5209,Geavojávri
+5210,Kaartjärvi
+5211,Iso Peranka
+5212,Suuri Heinäjärvi
+5213,Helvetinjärvi
+5214,Hernejärvi
+5215,Frankböleträsket
+5216,Eimisjärvi-Lauttalammit
+5217,Lappomträsket
+5218,Kuoliojärvi
+5219,Basadanjávri
+5220,Ancenjärvi
+5221,Kivisaarijärvi
+5222,Geađesuolojávri
+5223,Geađgesuolojávri
+5224,Ǩeä'dǧǧsuâljäu'rr
+5225,Keđgisuáluijävri
+5226,Bergholmvatn
+5227,Čoahppejávri
+5228,Føllvatn
+5229,Følvatnet
+5230,Vársaljávri
+5231,Varsselinjärvi
+5232,Kapperijärvi
+5233,Iso Rummukkajärvi
+5234,Uva (lake)
+5235,Hinjärvträsket
+5236,Loch Greanach
+5237,Loch Grenoch
+5238,Loch Raoin
+5239,Loch Ruaidh
+5240,Loch of Saint Tredwell
+5241,Loch Sallochy
+5242,Loch Sgalabsdail
+5243,Loch Sgamadail
+5244,Loch Saighe
+5245,Loch Sigh
+5246,Loch na Siolaig
+5247,Loch na Sheallag
+5248,Loch Shechernich
+5249,Loch Sionasgaig
+5250,Loch Skinaskink
+5251,Loch Sròine
+5252,Loch Thoma Dùbha
+5253,Lochan Oisinneach Mhòr
+5254,Loch Owskeich
+5255,Loch Phitiùlais
+5256,Loch Recar
+5257,Loch Regar
+5258,Lough Nilly
+5259,Lower Lough MacNean
+5260,Marlee Loch
+5261,Marlie Loch
+5262,Loch na Meide
+5263,"Loch More, Sutherland"
+5264,Loch Mór Barvas
+5265,Loch More Barvas
+5266,Loch Mor na Caorach
+5267,Loch na Caorach Mòr
+5268,Portmore Reservoir
+5269,Loch Rà
+5270,Loch Ratha
+5271,Lochan Lairig Eala
+5272,Loch an Leothaid Bhuain
+5273,Loch Liáth
+5274,Loch Turret Reservoir
+5275,Loch Turraid
+5276,An Loch Meadhanach
+5277,Loch nan Cuidhean
+5278,Loch na h-Airbhe
+5279,Loch of Hayland
+5280,Loch Horn
+5281,Loch na Fuar-laraiche
+5282,"Fionn Loch, Ross-shire"
+5283,Loch Gainmheach
+5284,Loch Gairbh
+5285,Loch a' Gharbh Bhaid Mhòir
+5286,Loch a' Gharbh-bhaid Mòr
+5287,Lochan Gleann Asdale
+5288,Glentoe Loch
+5289,Dupplin Loch
+5290,Loch Eadairlinne
+5291,Loch Eadar Linne
+5292,Loch-Eilde Beag
+5293,Loch Éilde Mòr
+5294,Loch-Eilde Mòr
+5295,Loch-Éilde Mòr
+5296,Lochan Eoin
+5297,Lochan Eòin
+5298,Loch Earrann Chreagaich
+5299,Loch Dionard
+5300,Loch an Dherue
+5301,Loch an Dheurue
+5302,Loch an Dithreibh
+5303,Loch Dilate
+5304,Loch Durinemart
+5305,Loch Durinemast
+5306,Loch Dulaich
+5307,Loch Leum a' Chlamhain
+5308,Jagau Lake
+5309,Ha Lake
+5310,Jamur Meer
+5311,Little Tolire Lake
+5312,Tanemot Lake
+5313,Tilope Lake
+5314,Tolire-jaha
+5315,Tage Lake
+5316,Tare Lake
+5317,Tahoen Lake
+5318,Tahui
+5319,Songa Lake
+5320,Sewiki Lake
+5321,Sedajoe Lake
+5322,Ranu Segaranduwes
+5323,Aaletajärvi
+5324,Äkäslompolo (lake)
+5325,Lake Äkäslompolo
+5326,Áhujävri
+5327,Kenohan Padamapi
+5328,Pepeke Lake
+5329,Prince Bernhard Lake
+5330,Tasikpulaubesar
+5331,Lake Raja
+5332,Ngidiho Lake
+5333,Noesa Lake
+5334,Kenohan Madu
+5335,Kenohan Maou
+5336,Lake Maou
+5337,Lake Danau
+5338,Mapi Lake
+5339,Mappi Lake
+5340,Lago A Pot
+5341,Koemkabiaf Lake
+5342,Lake Koemkabiaat
+5343,Lagoena Lake
+5344,Lairini Lake
+5345,Daryācheh-ye Chaghākhvor
+5346,Laamora Lake
+5347,Lake Tzaravina
+5348,Nezeros
+5349,Nizeros
+5350,Nageen Lake
+5351,Nagin lake
+5352,Drakolimni of Gistova
+5353,Drakolimni of Grammos
+5354,Gistova
+5355,Gkistova
+5356,Kamakawalar Lake
+5357,Tangkas Lake
+5358,Tanjung Kaos
+5359,Antiniotis lagoon
+5360,Maotha Lake
+5361,Akkel
+5362,Ak-Gyol
+5363,Habbema Lake
+5364,Hubbema Lake
+5365,Horoehiaha Lake
+5366,Iloloi Lake
+5367,Moeroe Lake
+5368,"Blind Lake, Shigar"
+5369,Jarbaso
+5370,Zharba Tso
+5371,Jezioro Głębiniec
+5372,Lake Gelinggang
+5373,Anggi Gigi
+5374,Anggi Giji
+5375,Lake Gigi
+5376,Manswon
+5377,Sobe
+5378,Anggi Gita
+5379,Anggi Giyi
+5380,Sobè
+5381,Gorogoro Lake
+5382,Setu Pendongkelan
+5383,Lochan Dubh nan Geòdh
+5384,Loch an Duin
+5385,Loch a' Coire Ardair
+5386,Loch na Crìche
+5387,Loch nan Clar
+5388,Loch Nan Clar
+5389,Loch Coir' an Fheàrna
+5390,Loch Coire
+5391,Loch Coire na Saighe Duibhe
+5392,Loch Coire Saighe Duibhe
+5393,Loch Con-ain
+5394,Loch Carsaig
+5395,Loch Cùmhlainn
+5396,"Loch Cròcach, Lochinver"
+5397,Loch na Cuaich
+5398,Culcraigie Loch
+5399,Loch Caol Na Doire
+5400,Loch Dubh Mòr
+5401,Loch Gown
+5402,"Loch Broom, Pitlochry"
+5403,Loch Bhrùra
+5404,Loch Badanloch
+5405,Loch Badenloch
+5406,Loch Baile Mhic Chailein
+5407,Loch Bàlaigil
+5408,Loch Bee
+5409,Loch na Beinne Baine
+5410,Loch a' Bhanain
+5411,Loch Bhradain
+5412,Lochan Bhe
+5413,Lochan Bhith
+5414,Loch Bog
+5415,Loch a' Bhlàir
+5416,Blairs Loch
+5417,Loch Ach na Mòine
+5418,Loch Achadh na Mòine
+5419,Loch an Alltain Fhearna
+5420,Loch an Alltain Fheàrna
+5421,Loch an Alltan Fhearna
+5422,Am Fiar Loch
+5423,Loch Achanalt
+5424,Bolder Mere
+5425,Hollow Ponds
+5426,Verulamium Park Lake
+5427,Boating Lake
+5428,Little Harold’s Water
+5429,Park Loch
+5430,Loch Acha Mor
+5431,Loch Achmore
+5432,St Johns Loch
+5433,St. John's Loch
+5434,St. Johns Loch
+5435,Loch na Curaich
+5436,Maclyn Bach
+5437,Auchenchapel Loch
+5438,Lochna Cloiche
+5439,Locknagar
+5440,Bargate Broad
+5441,Snape's Water
+5442,Loch Na Gainimh
+5443,Loch Aisir Mor
+5444,Loch na Lureach
+5445,Kemerton
+5446,Stantons
+5447,Springside
+5448,Saham Toney Mere
+5449,Paskia
+5450,Zreskis
+5451,Lake Kopatadze
+5452,Bueng Senat
+5453,Ranca Cibeureum
+5454,Tjileuntja Lake
+5455,Bitjara Lake
+5456,Tasikbawah
+5457,Ranca Balong
+5458,Todoke
+5459,Baretta Lake
+5460,Ranca Anggarahan
+5461,Aiwasa Lake
+5462,Limnopoula
+5463,Låjärv
+5464,Sarlam
+5465,Pentalaträsket
+5466,Sarvalaxträsket
+5467,Viksbergträsket
+5468,Klappträsk
+5469,Lake Vaaksi
+5470,Vuosttojávri
+5471,Western Sydney Lakes
+5472,Iguela
+5473,Lagune Iguela
+5474,Ngobe
+5475,Nguene
+5476,Anenge
+5477,Anengué
+5478,Loch Uiriollaich
+5479,Loch Oire
+5480,Loch of Yarehouse
+5481,Loch Steisebhat
+5482,Taparang Lasenang
+5483,Laguna Turpoccocho
+5484,Laguna Sacacanicocha
+5485,Lake Sacacanicocha
+5486,Rano Baf
+5487,Taparang Aheopenge
+5488,Lake Huallcacocha
+5489,Bashigram Danda
+5490,Asem River
+5491,Limni Agias (Chania)
+5492,Ančkini lake
+5493,Feimanka reservoir
+5494,Šķiļteri reservoir
+5495,Talue Teungku Cotbagoh
+5496,Mardinding Lake
+5497,Baua Etutu
+5498,Danau Telukkedjuit
+5499,Mon Ikeuen
+5500,Danau Tandjungpait
+5501,Danau Langgaitinggi
+5502,Bawa Lauloh
+5503,Laguna Chaupijocha
+5504,Laguna Quiula
+5505,Khandowa Lake
+5506,Jāz Dhand
+5507,Millimocket Lake
+5508,Millino'kett
+5509,Millnocket Lake
+5510,Lake Tahiea
+5511,Ramuk Dangawali 2
+5512,Ramuk Dangawali 1
+5513,Ramuk Wairinding 1
+5514,Ramuk Wairinding 2
+5515,Khangchung Tso
+5516,Jezioro Dłagie
+5517,Jezioro Linie
+5518,Jezioro Wierzbieńskie
+5519,Biharugra Fish ponds
+5520,Cseke-tó
+5521,Jezioro Żerdno
+5522,Gant
+5523,Lanuto
+5524,Muromskoe
+5525,Dollgow-See
+5526,Cherek-Kyol
+5527,Nizhneye Goluboye ozero
+5528,Bhulla Lake
+5529,Bhulla tal
+5530,Lac Ouey
+5531,Pahapilli Lake
+5532,Wononskopomuc Lake
+5533,Szklarnia
+5534,Brejdyny
+5535,Jakhera Taal
+5536,Zgniłek
+5537,Skomack
+5538,Rangitahi
+5539,Lutten-See
+5540,Klinge Pond
+5541,Halasuru lake
+5542,Halasuru Lake
+5543,Ulsoor
+5544,Ulsoor Lake'
+5545,Schroon Lake (lake)
+5546,Schroon Lake (New York lake)
+5547,Lake Mono
+5548,Hitchins Pond
+5549,Sagamore Pond
+5550,Lough Naglack
+5551,Bolluk Gölü
+5552,Khapiro Lake
+5553,Sumendu Lake
+5554,Lake Hamurpert
+5555,Lac Petpenoun
+5556,Ozero Tsagan-Khag
+5557,Ystiged
+5558,Vuorkelluoppal
+5559,Gazzaboahkánluoppal
+5560,Dámmošjávri
+5561,Vuolit Nieidajávri
+5562,Guorgajávri
+5563,Rgotsko Jezero
+5564,Rgotsko Lake
+5565,Krupačko Jezero
+5566,Lake Uyuz
+5567,Lake Akgöl
+5568,Lake Çorak
+5569,Vaniku
+5570,Ylä Tyrjänjärvi
+5571,Yulya Tyuryanyarvi
+5572,Kukkarolakhti
+5573,Lake Käyrälampi
+5574,Ngomo Tingting Tso
+5575,Ngomothingthing tso
+5576,Wumudingdingcuo
+5577,Dunglung Co
+5578,Dzanangting tso
+5579,Zhalangding Co
+5580,Zhalangdingcuo
+5581,Zhayedingcuo
+5582,Kasha cuo
+5583,Ayong Cuo
+5584,Pelenkino Lake
+5585,Kenworth Lake
+5586,Jezioro Łękuk
+5587,Lake Brateş
+5588,Success Lake (Connecticut)
+5589,Yanzi Hu
+5590,Ow-hap Lake
+5591,Offut Lake
+5592,Hewitts Lake
+5593,Ozero Selezyan
+5594,Ozero Svetets
+5595,Grubependity
+5596,Korortnoye ozero
+5597,Lake Kurortnoe
+5598,Zabolotye Lake
+5599,Shuoniyaur
+5600,Whangioterangi
+5601,Whāngioterangi
+5602,Whangioterangi (Echo Lake)
+5603,Lake Pulangi
+5604,Lake Wamgumbaug
+5605,South Coventry Lake
+5606,Wamgumbaug Lake
+5607,Wangombaug Lake
+5608,Wangombog Lake
+5609,Wangumbog
+5610,Wangunbog Lake
+5611,Waumgumbaug Lake
+5612,Waungumbaug Lake
+5613,Lake Kasi
+5614,Loch a Bhiocair
+5615,Loch a' Vicair
+5616,Loch Lundhi
+5617,Loch Tarvie
+5618,Loch Lannsaidh
+5619,Loch a' Ghuibhais
+5620,Lake Baima
+5621,Chagchung tso
+5622,Chakchung tso
+5623,Longchö tso
+5624,Makucuo
+5625,Markhu tso
+5626,Seqiongcuo
+5627,Serchung tso
+5628,Yakgen tso
+5629,Vyeli-Áhujävri
+5630,Aganozero
+5631,Ayranne
+5632,Al-Ozero
+5633,Buolbmatgeašjávri
+5634,Argusjärvi
+5635,Ala-Säynelampi
+5636,Pitkä Polvijärvi
+5637,Iso-Kalaja
+5638,Simmaahjävri
+5639,Simmatjävri
+5640,Ravadasjávri
+5641,Rovâdâsjärvi
+5642,Pukšezers
+5643,Muttomträsket
+5644,Sulkavaträsket
+5645,Koirusjärvi
+5646,Vissavesi
+5647,Vähä-Lamujärvi
+5648,Äälisjäu'rr
+5649,Äälisjävri
+5650,Jezioro Sołtmany
+5651,Aarnejärvi
+5652,Paajeeb Njuhčâjävri
+5653,U'cc Tuõlbjäu'rr
+5654,Jezioro Żyweckie
+5655,Żywki Małe
+5656,Jezioro Krzywa Kuta
+5657,Cuonidajian
+5658,Suolin Nuoer
+5659,Wulagaigebi Lake
+5660,Yang Tso
+5661,Zongxiong Cuo
+5662,Zongxiong Co
+5663,"Lake Elysian, Minnesota"
+5664,Checagon Lake
+5665,Checayon Lake
+5666,Chicgon Lake
+5667,ruba cuo
+5668,Päällin (Karstula)
+5669,Särkämänjärvi
+5670,Naulajärvi
+5671,Heinäselkä-Tekojärvi
+5672,Iso-Tainio
+5673,Harinjärvi
+5674,Bach-See
+5675,Bolshozero
+5676,Bolshoe Virandozero
+5677,Bruchteich
+5678,Mŕtve rameno Váhu
+5679,Bid-shahr lake
+5680,Barbee Lake
+5681,Corgar Lake
+5682,Naugartener See
+5683,Bozshaköl
+5684,Nierower See
+5685,Meshkeisor
+5686,Barsen
+5687,Kenali Lake
+5688,Piamfon Lake
+5689,Pinangradan
+5690,Danau Pinang Radan
+5691,Lake Sipin
+5692,Tibu Tapala
+5693,De-Witt-See
+5694,Great De Witt Lake
+5695,Gransee
+5696,Daryācheh-ye Hāmūn Şāberī
+5697,Hamun-e Sabari
+5698,Daryācheh-ye Ḩowẕ-e Solţān
+5699,Gadaria Lake
+5700,Gadhisar Lake
+5701,Gadi Sagar
+5702,Gadisagar
+5703,Gadsisar Lake
+5704,Jaisalasar Lake
+5705,Köpernitzer See
+5706,Röhrichtteich
+5707,Swietensee
+5708,Reitgar
+5709,Vorderer Kargow See
+5710,Loughavaul
+5711,Ballydawley Lough
+5712,Bolshaya Koskopa
+5713,Shagan
+5714,Lake Saarise
+5715,Pärtli järv
+5716,Raupatsi järv
+5717,Kokuidynkol
+5718,Tuzdy Kol
+5719,Granston Lough
+5720,Hemans Drain
+5721,Michuaga Lake
+5722,Nitchwage Lake
+5723,Khygar Tso
+5724,Kiagar Tso
+5725,Kyagar Tso
+5726,Kondakarla Ava
+5727,Washwomen Lake
+5728,Castlebar Lough
+5729,La Salle Lake
+5730,Lough Avaghon
+5731,Esker Lough
+5732,Lough Firib
+5733,Pomme De Perre Lake
+5734,Sabbathday Lake
+5735,Sarāb-e Ţāq-e Bostān
+5736,Saints Lough
+5737,Lough Truskar
+5738,Love's Lake
+5739,Sixth Debsconeag Lake
+5740,Gárcojávri
+5741,Fraktevatn
+5742,Gaskavuonjávri
+5743,Soicajávri
+5744,Trollvannet
+5745,Lago di Montespluga
+5746,Lago di Spluga
+5747,Badje-Rumbojávrre
+5748,Bálddesjávri
+5749,Bashkargol Lake
+5750,Suovvejávri
+5751,Njuanajaevrie
+5752,Brannvatn
+5753,Breukeleveensche Plas
+5754,Uhca Dávgejávri
+5755,Urumkay
+5756,Qīyaqty
+5757,Şayandıköl
+5758,Hakanoa Lake
+5759,Bolshoy Kamkaly
+5760,Laguna Amderma
+5761,Lake Hakapōua
+5762,Haehae aku mata
+5763,Lake Waikopiro
+5764,Lake Rammolt
+5765,Okaro
+5766,Okoia Lake
+5767,Defiance Lake
+5768,Polevskoe
+5769,Old Elbe
+5770,Guhkesgálšajávri
+5771,Bajit Gulmmajávri
+5772,Guovttemáhtejávri
+5773,Goddeluoppal
+5774,Gåddetjavrit
+5775,Korsvannet
+5776,Geaidnorátkkohatjávri
+5777,Gearretjávri
+5778,Khayka
+5779,Áibmejávri
+5780,Hallervatn
+5781,Pikku Evettijärvi
+5782,Stuorra Hálsejávri
+5783,Kvanndalsvannet
+5784,Khankasyarvi
+5785,Iskløvervatnet
+5786,Jiekŋaluoddananjávri
+5787,Čáđđerjávri
+5788,Isoristirääppä
+5789,Kullvatn
+5790,Ivargammevatn
+5791,Ivvárgoahtejávrrit
+5792,Njoammelsealgejávri
+5793,Jezero Liverovići
+5794,Lake Liverovići
+5795,jezioro Borzymowskie
+5796,Chłop
+5797,Dobre
+5798,Jezioro Gorzuchowskie
+5799,Grabino
+5800,Jędzelewo
+5801,Kikity
+5802,Kuc
+5803,Jezioro Linówko
+5804,Jezioro Pereszpa
+5805,Grabniak
+5806,Jezioro Sitno
+5807,Sunia
+5808,Symsar
+5809,Jezioro Tarcżyńskie
+5810,Jiekŋajávrrit
+5811,Junger
+5812,Buiten IJ
+5813,Látnajávri
+5814,Hofteich (Güntersberge)
+5815,Bajit Áhpeluokjávri
+5816,Kholboo Lake
+5817,Gálašanjávri
+5818,Store Holmvatn
+5819,Ikhoyarvi
+5820,Lille Buevatnet
+5821,Yelomskoye
+5822,Urayama Reservoir
+5823,Lake Mikhaylovskoye
+5824,Pertyarvi
+5825,Ealjeluoppal
+5826,Ellentjern
+5827,Ellentjørna
+5828,Ellilompola
+5829,Lagoon Anony
+5830,Antagnavo lake
+5831,Antanavo lake
+5832,"Finnknevatnet, litle"
+5833,Litle Finnknevatnet
+5834,Oaggunjávri
+5835,Onkajärvi
+5836,Flataråkervatnet
+5837,Ankiyarvi
+5838,Karbozero
+5839,Karmalanyarvi
+5840,Khangozero
+5841,Khizozero
+5842,Kotchozero
+5843,Kunevo
+5844,Kunyevo
+5845,Kyasiyarvi
+5846,Lake Rwampanga
+5847,Lacul Babadag
+5848,Fortuna Lake
+5849,Furtuna Lake
+5850,Lake Oltina
+5851,Bacino di Campliccioli
+5852,Lago di Campliccioli
+5853,lago di Lagorai
+5854,Asiaccocha's lake
+5855,Piñones Lagoon
+5856,Kiani Lagoon
+5857,La Torrecilla Lagoon
+5858,Playa Grande Lagoon
+5859,Quistococha
+5860,Laguna Rinconada
+5861,Baudzhansor
+5862,Bauzhan-Sor
+5863,Bobrovskoe
+5864,Bednoye
+5865,Bolshoye Krivoye
+5866,Bolshoye Lagijärvi
+5867,Bolshoye Lagiyarvi
+5868,Lagi-Järvi
+5869,Lagijärvi
+5870,Ozero Bol’shoye Okunevoye
+5871,Bolshoye Shklo-Ushkaly
+5872,Krestnoye
+5873,Krotovo Lake (south)
+5874,Krotovo Lake (southwest)
+5875,Ilya-Kukkausyarvi
+5876,Kuukkausyarvi
+5877,Kupinasyarvi
+5878,Eninjärvi
+5879,Lower Eninjärvi
+5880,Nizhneye Eninyarvi
+5881,Nizhneye Posadskoye
+5882,Ozero NIzhneye Posadskoye
+5883,Lower Vuopajärvi
+5884,Norviyarvi
+5885,Nuoluttijärvi
+5886,Nuoluttiyarvi
+5887,Navolotskoe
+5888,Kuroyarvi
+5889,Kurusskoye Lake
+5890,Ilya-Kyalkyanyarvi
+5891,Kyamenitskoye
+5892,Kyubyarayni
+5893,Kylmajärvi
+5894,Lower Kylmajärvi
+5895,Nizhneye Kyulmayarvi
+5896,Lake Lamerskoye
+5897,Adams Mill Pond
+5898,Melton Pond
+5899,Langsmedvatnet
+5900,Labiyarvi
+5901,Lávvojávrrit
+5902,Lávvoriggejávri
+5903,Liti-Leirsjøen
+5904,Lake Indel
+5905,Verkhnee Kuzhenga
+5906,Kuljujarvi
+5907,Lake Starskoye
+5908,Chernozero
+5909,Matriyarvi
+5910,Niyasyarvi
+5911,Leschyovo
+5912,Severnoye Upochnoye
+5913,Sysoyevskoye
+5914,Taurunjärvi
+5915,Agmyarvi
+5916,Alaniyarvi
+5917,Alinen-Liusyarvi
+5918,Orchezhyarvi
+5919,Irutyarvi
+5920,Iskindel
+5921,Itkayarvi
+5922,Ity-Kul
+5923,Ozero Laykhayarvi
+5924,Leppyalampi
+5925,Levitskoe
+5926,Lipovskoye Lake
+5927,Ozero Lipovskoye
+5928,Logijärvi
+5929,Urkjärvi
+5930,Loyanskoye
+5931,Lupanovanjärvi
+5932,Oezero
+5933,Oyozero Lake
+5934,Ozero Oyozero
+5935,Pakhkalampi
+5936,Kangiyarvi
+5937,Karelskoye
+5938,Kelty Gorkoye
+5939,Khagoyarvi
+5940,Poytamoyarvi
+5941,Lake Pun-ozero
+5942,Palkyarvi
+5943,Pyayvayarvi
+5944,Rakovitskoe
+5945,Maksim-Yarvi
+5946,Maksimyarvi
+5947,Maximyarvi
+5948,Malginskoye
+5949,Ozero Malginskoye
+5950,Donskoye
+5951,Pelkulskoye
+5952,Pertiyarvi
+5953,Elmisyarvi
+5954,Elmyudyarvi
+5955,Khapo-Kalayarvi
+5956,Khilipyayyarvi
+5957,Khirmushyarvi
+5958,Khirvisyarvi
+5959,Khullarinyarvi
+5960,Maloye Kukhto
+5961,Little Lagijärvi
+5962,Maloye Lagiyarvi
+5963,Little Varpajärvi
+5964,Peseksimeyarvi
+5965,Ozero Razdolinskoye
+5966,Razdolinskoye
+5967,Rogozino Ozero
+5968,Ozero Zhuravlëvskoye
+5969,Ozero Zhemchuzhina
+5970,Yupengiyarvi
+5971,Ylä-Tolvajärvi
+5972,Yulya-Tolvayarvi
+5973,Yulinenyarvi
+5974,Yulisenyarvi
+5975,Yud-Ozero
+5976,Yezhezerskoye
+5977,Yenguyarvi
+5978,Yelisey
+5979,Ozero Verkhnyaya Yeldanka
+5980,Yekondyarvi
+5981,Egut
+5982,Ozero Yegozero
+5983,Yaliyarvi
+5984,Vuottojärvi
+5985,Vuotsiyarvi
+5986,Vuortanayarvi
+5987,Kivikko-Syunyas
+5988,Kiyekuanyarvi
+5989,Konetskoye
+5990,Kongeloyarvi
+5991,Kormusyarvi
+5992,Korpiyarvi
+5993,Kosoye
+5994,Koveroyarvi
+5995,Matkoyarvi
+5996,Minsyarvi
+5997,Vuontelenyarvi
+5998,Vozhozero
+5999,Ozero Voydoma
+6000,Voruzyarvi
+6001,Lake Volozero
+6002,Ozero Volozero
+6003,Volochayevskoye
+6004,Voitskoye
+6005,Vidozero
+6006,Vezhungiyarvi
+6007,Verkhnyaya Shoba
+6008,Ozero Verkhnyaya Onigma
+6009,Ozero Verkhniye Kichany
+6010,Ozero Verkhneye Yernozero
+6011,Verkhneye Vuopayarvi
+6012,Verkhneye Venozero
+6013,Verkhneye Vaskozero
+6014,Verkhneye Shuabyarvi
+6015,Verkhneye Piyenzhungi
+6016,Verkhneye Puakanyarvi
+6017,Verkhneye Nilmozero
+6018,Verkhneye Kotozero
+6019,Ozero Verkhneye Khaapa-Yarvi
+6020,Verkhneye Khappayarvi
+6021,Ozero Verkhneye Kapustnoye
+6022,Ozero Verkhneye Ivanovo
+6023,Verkhneye Avneozero
+6024,Verkhnegorskoye
+6025,Vegarusyarvi
+6026,Vaykulskoye
+6027,Ozero Vaykne
+6028,Ozero Valgmozero
+6029,Vaarakyulya
+6030,Ozero Unzhinskoye
+6031,Ozero Unitskoye
+6032,Unitskoye
+6033,Ozero Ulovnoye
+6034,Ulovnoye
+6035,Ozero Ulita
+6036,Tumbazhskoye
+6037,Ozero Tisovskoye
+6038,Ozero Tishidra
+6039,Tarkozero
+6040,Talviyarvi
+6041,Takkayarvi
+6042,Syuvya Salmi-Yarvi
+6043,Syuvyasalmiyarvi
+6044,Ozero Syuskyuyarvi
+6045,Syuskyuyarvi
+6046,Ozero Syarg-Yarvi
+6047,Syargyarvi
+6048,Syargi-Yarvi
+6049,Syargiyarvi
+6050,Morozovskoye
+6051,Morozovskoye Lake
+6052,Ozero Morozovskoye
+6053,Ozero Mosylinskoye
+6054,Mozhokiyarvi
+6055,Mualyarvi
+6056,Muannonyarvi
+6057,Yaitskoye
+6058,Ozero Verkhneye Tambichozero
+6059,Vikheltayarvi
+6060,Veyyalanyarvi
+6061,Poykelusyarvi
+6062,Paykyarvi
+6063,Ilya-Lavayarvi
+6064,Ylä Lavajärvi
+6065,Suuri-Kotayarvi
+6066,Andronino
+6067,Satisenjärvi
+6068,Grebnoye
+6069,Sundejávri
+6070,Lake Sturtevant
+6071,Šiššaluoppal
+6072,Lille Føllvatn
+6073,Vársalluoppal
+6074,Varsselinlompola
+6075,Isolompola
+6076,Sortbrysttjern
+6077,Sorttabeahluoppal
+6078,Svartbrysttjørna
+6079,Ozero Sulos-Yarvi
+6080,Middle Vuopajärvi
+6081,Vuopajärvi
+6082,Songeryarvi
+6083,Solodyarvi
+6084,Soitinyarvi
+6085,Shurvyayarvi
+6086,Ozero Shokshozero
+6087,Schokshozero
+6088,Ozero Shogarvi
+6089,Shirotnoye
+6090,Ozero Yefimozero
+6091,Semch-Ozero
+6092,Sel'skoye Ozero
+6093,Ozero Sapsango-Yarvi
+6094,Saarar-Yarvi
+6095,Saararyarvi
+6096,Ozero Rudinskoye
+6097,Ozero Royka
+6098,Routayarvi
+6099,Roukken-Yarvi
+6100,Roukkenyarvi
+6101,Pust-Ozero
+6102,Pechevskoye
+6103,Pechevskoye Ozero
+6104,Vernis-Yaur
+6105,Lake Svetloe
+6106,Ozero Rybezhskoye
+6107,Rybnoye
+6108,Veyshyarvi
+6109,Shaniyarvi
+6110,Shapiyarvi
+6111,Verhneye Dorozhnoye
+6112,Ozero Verkhneye Nigrozero
+6113,Verkhneye Nigrozero
+6114,Uzkoye
+6115,Varatskoye
+6116,Verkhneye Letneye
+6117,Vasil'yevo Ozero
+6118,Upper Greider Lake
+6119,Mosquito Lakes
+6120,Bromps Pond
+6121,Buškojávri
+6122,Borsejávri
+6123,Båtvatn
+6124,Venelompola
+6125,Lake Solyonoye (Sladkovsky District)
+6126,Syrkovoye Lake
+6127,Syrkovoye Ozero
+6128,Sort-Tur
+6129,Shaytanskoye Ozero
+6130,Saltosarayskoye Ozero
+6131,Utkul'
+6132,Yeromo
+6133,Syugdzher
+6134,Ozero Suringda
+6135,Ozero Suturuokha
+6136,Serkovskoye Ozero
+6137,Ozero Sorovskoye
+6138,Čuolgujavrit
+6139,Cuolgujávrrit
+6140,Dagenvatnet
+6141,Goikemuorjávri
+6142,Dávgeluoppal
+6143,Buetjern
+6144,Crane's Lake
+6145,Dumkie Lake
+6146,Dumpky Lake
+6147,Dumpkys Lake
+6148,Kibergvatnet
+6149,Siddick Ponds
+6150,Whangape Lake
+6151,Huangqi Hai
+6152,Pakka 71 Lake
+6153,Age 16 years
+6154,Old Shalkar
+6155,Omchino Lake
+6156,Watuppa Pond South
+6157,Lower Green Ridge Lake
+6158,Whitmer Lake
+6159,Granite Lake Number 3
+6160,Løytavatnet
+6161,Masons Lake
+6162,Magesekkvatn
+6163,Rääppävattalompola
+6164,Magistervatnet
+6165,Mágisttarjávri
+6166,Markkinavatn
+6167,K'l-loot
+6168,Lake Kitsap
+6169,Sultenvikvatna
+6170,Handys Lake
+6171,Service Lake
+6172,Lake Kullakulla
+6173,No Ketchum Lake
+6174,Pugsley Lake
+6175,Lake Rose Tead
+6176,Rose Teed Lake
+6177,Lake 22
+6178,Lake Twenty-Two
+6179,Twenty Two Lake
+6180,Twentytwo Lake
+6181,Lertoria Lake
+6182,Letora Lake
+6183,Holmevannet
+6184,Sandfjordvatnet
+6185,Gaskkamus Roavvejávri
+6186,Muŋkajávri
+6187,Lake Enegaramai
+6188,Lake Nasikie Engeda
+6189,Little Magadi
+6190,Nástejávri
+6191,Renuk
+6192,Sáttojávri
+6193,Shibetoro-numa
+6194,O-vatnet
+6195,Oaggonjavri
+6196,Store Fiskevatn
+6197,Ortojärvi
+6198,Olskardvatnet
+6199,Lake Dobroye
+6200,Naibo-numa
+6201,Kake Takkobu
+6202,Takkobu-ko
+6203,Nikishoro-ko
+6204,Lesozavodskoe
+6205,Lake Saint Sophia
+6206,Priest Butte Lakes
+6207,Lake Puckaway
+6208,Ráššavuolesjávri
+6209,Reichet Lake
+6210,Riebiņu ezers
+6211,Kämpäristirääppä
+6212,Korsvatn
+6213,Ristirääppä
+6214,Rohtojávri
+6215,Tommavatn
+6216,Toppvatnet
+6217,Koon Lake
+6218,Koon Lake Fish Management Area
+6219,Stuorrastivrranjávri
+6220,Lake Secor
+6221,Swans Pond
+6222,Shandoor Lake
+6223,Taung tha man Lake
+6224,Loch Stànail
+6225,Korshullet
+6226,Stokkerup Dam
+6227,Lille Lyngby Sø
+6228,Oyster Pond (New York)
+6229,Ławki Małe
+6230,Nicolet
+6231,"Nicolet, Lake"
+6232,"Robin Hood, Lake"
+6233,Zernow See
+6234,Lake Tambo
+6235,Loch Tearnait
+6236,Ch'akajabena Lake
+6237,Nerka Lake
+6238,Veidvatnet
+6239,Årdalsvatnet
+6240,Østervatnet
+6241,Skierrajávri
+6242,Skiipajávri
+6243,Stølsætervatnet
+6244,Vuolimus Roavvejávri
+6245,Red Iron Lake
+6246,Squaw Pond
+6247,Msquepunauket
+6248,Bálojávri
+6249,Store Valavatnet
+6250,Zébané Fitti Bangou
+6251,Wilber May Lake
+6252,Breisetevatnet
+6253,Gullfiskvatnet
+6254,lac à Bon-Dieu
+6255,Čižžejávri
+6256,Šķaune lake
+6257,Fetid Lake
+6258,Lake Sasik
+6259,Lake Sassigh
+6260,Lake Sussugh
+6261,Sasik Kul
+6262,Sasik Lake
+6263,Sasik-Kul
+6264,Sassigh Kul
+6265,Sassigh Lake
+6266,Sussugh Kol
+6267,Sussugh Lake
+6268,Uhcajávri
+6269,Opsata Lake
+6270,Urračohkajávri
+6271,Vággahovsuolojávri
+6272,Vindalsvatnet
+6273,Vuččoljávri
+6274,"Vužžuljavraš, ucca"
+6275,Fállečievrrajávri
+6276,Mebar Tsho
+6277,Mebar Tsho (Bumthang)
+6278,Birva
+6279,Moluvėnai lake
+6280,Rammusaare  Bay
+6281,Metstoa Kaasikjärv
+6282,Lake Roosna
+6283,Mare de Kokoro
+6284,Taril Lake
+6285,Mare de Dandoutchi
+6286,Khan lake
+6287,Khan Talav Having Water Let out
+6288,Radonovoye
+6289,Mostovoe
+6290,Loch Aichilidh
+6291,Yellow Walker Lake
+6292,Lake Korodskoe
+6293,Ozero Vosemnadtsatoye
+6294,Gausļa
+6295,Gauslis
+6296,Lielais Gauslis
+6297,Gyllebosjön
+6298,Lake Hongcheng
+6299,Fleetwood’s Lake
+6300,Lake Kabetogama
+6301,Kuura laht
+6302,Yeongrang Lake
+6303,Yeongrangho
+6304,Paje-Áhujävri
+6305,Skruvdalstjernet
+6306,Skruvedalstjednet
+6307,Lođejávri
+6308,lake Canzolino
+6309,lac à Henri-Caron
+6310,Lake of Mitrovica
+6311,situ ulujami
+6312,situ tmp kalibata
+6313,situ rawa gelam
+6314,Lake Rotongaru
+6315,Te Wāhipuku
+6316,Wahi Lake
+6317,Belmoor Lake
+6318,Lochan Saorach
+6319,Kinwamakwad (Long) Lake
+6320,Boebeis Lacus
+6321,Boibeïs
+6322,palus Boebeis
+6323,Βοιβηίς
+6324,Βοιβιάς
+6325,Stora Majalam
+6326,Lilla Majalam
+6327,Pikku Majaslampi
+6328,Peshevit
+6329,Ilkam Lake
+6330,Naidžiai lake
+6331,Erelių Balos Lake
+6332,Apsingė
+6333,GR-20
+6334,Laknysh
+6335,North Haa Loch
+6336,North-Haa Loch
+6337,Lake Shadau
+6338,Shadau lake
+6339,Ruollajávri
+6340,Nordre Kapervatnet
+6341,Lemurian Lake
+6342,Kameshtashtan
+6343,Sejgijarv
+6344,Braselvvatn
+6345,Guolleveaijávri
+6346,Bárdevuonjávri
+6347,Vesterelvvannet
+6348,Duolbajávri
+6349,Jakobselvvatn
+6350,Vuoremijärvi
+6351,Vuorjámjávri
+6352,Lavdnjejávri
+6353,Gerddosjávri
+6354,Neverskrukkevatn
+6355,Wólka
+6356,Nedre Åkrevatnet
+6357,Åkrevatnet
+6358,Kleppevannet
+6359,Vuosttamusjavri
+6360,Jezioro Trzcinowe
+6361,Trzcinno
+6362,Øvre Sagvatn
+6363,Ozero Deryugina
+6364,Kittilbutjerna
+6365,Chistoozyornoye Lake
+6366,Chistozerskoye Lake
+6367,Ossudu Lake
+6368,Dalssætervatnet
+6369,Barur Eri
+6370,Nupurträsket
+6371,Karkaray Lake
+6372,Kharkhari Jheel
+6373,Centrumsø
+6374,Christmas Valley Lake
+6375,Dhankar Tso
+6376,Labažis
+6377,Riddojávri
+6378,Håhellervatnet
+6379,Ballaghdacker Lough
+6380,Loch Garrán an Chuilinn
+6381,Ronghu Reservoir
+6382,Kugushi-ko
+6383,Nesheimvatnet
+6384,Kupetskoe Lake
+6385,Ozero Usachyova
+6386,Ala-Myllylampi
+6387,Vendurskoe lake
+6388,Vendyurskoe lake
+6389,Karjakaivo-Lehmänämpäri
+6390,Märlam
+6391,Tuckuri
+6392,Kolmuslampi
+6393,Ełpotek
+6394,Black Mere
+6395,Llyn Coed y Dinas
+6396,Chahafi
+6397,Lake Kazinga
+6398,Lake Zrugskoe
+6399,Lake Wilcacocha
+6400,Lake Willcacocha
+6401,Lake Willkacocha
+6402,Bladka
+6403,Blyadka
+6404,Lago dei Cavalli
+6405,Lago di Cheggio
+6406,Młynok
+6407,Lake Reparin
+6408,Sikalammarna
+6409,Stora Sikalam
+6410,Jezioro Panieńskie
+6411,Lago Kastel
+6412,lac à Bazile
+6413,"Ward's Lake, Shillong"
+6414,"Wards Lake, Shillong"
+6415,Narakis
+6416,Šilagilušis
+6417,Khitolanyarvi
+6418,Rayvattalanlampi
+6419,Matkaselkälampi
+6420,Matkaselkyalampi
+6421,Ozero Uymuze-Yarvi
+6422,Regoyarvi
+6423,Suovanyarvi
+6424,Naistenjärvi
+6425,Ala Vieksjärvi
+6426,Ala-Viyeksyarvi
+6427,Verkhnee Volozero
+6428,Varguno 1st
+6429,Varguno 2nd
+6430,Myanduyarvi
+6431,Bolshoe Shimanijärvi
+6432,Bolshoye Shimaniyarvi
+6433,Churaniyarvi
+6434,Takhkoyarvi
+6435,Khyuroyarvi
+6436,Maloe Aytozero
+6437,Murdoyarvi
+6438,Erspoyarvi
+6439,Khatalo
+6440,Sigayarvi
+6441,Syargoyarvi
+6442,Nizhnee Kadiozero
+6443,Lake Te Hapua
+6444,Lyuikhi
+6445,Suuri-Kyappyayarvi
+6446,Loukhiyarvi
+6447,Ressinlampi
+6448,Yevchenyarvi
+6449,Kheppoynlampi
+6450,Ulismaysenyarvi
+6451,Oravayarvi
+6452,Kavadyarvi
+6453,Pieni-Retsuyarvi
+6454,Suri-Retsuyarvi
+6455,Suuri Retsunjärvi
+6456,Mulyana
+6457,Vepsyaislampi
+6458,Sudimusyarvi
+6459,Kaynazyarvi
+6460,Tilvayarvi
+6461,Oravuyarvi
+6462,Turumyusyarvi
+6463,Vityari
+6464,Selgemyuslampi
+6465,Uradyarvi
+6466,Kineyarvi
+6467,Kedyarvi
+6468,Lilla Sorlam
+6469,"lake Mallín, lake Meillín"
+6470,Cracked Lake
+6471,Gabzaruli Tba
+6472,Tskvarami
+6473,Syano-ozero
+6474,Syanozero
+6475,Viks
+6476,Viksi
+6477,Ozero Vikoozero
+6478,Viks-ozero
+6479,Lake Ratavuloira
+6480,Vuaryarvi
+6481,Petusyarvi
+6482,Teronvaranyarvi
+6483,Yanis
+6484,Ilya-Kiltsunyarvi
+6485,Anoksenyarvi
+6486,Ala-Sulkiojarwi
+6487,Pitkyjärvi
+6488,Ritkäjärvi
+6489,Ritkyayarvi
+6490,Kortelanyarvi
+6491,Lyappyayarvi
+6492,Ryamenyarvi
+6493,Hackjärv
+6494,Uhca Sopmir
+6495,Meghla lake
+6496,Lake Tararhua
+6497,Heinästräsket
+6498,Stora Sorlam
+6499,Häckelträsk
+6500,Round Loch of Lundie SSSI
+6501,Chini lake
+6502,Lutek
+6503,Tuomaanlampi
+6504,Khelmiyarvi
+6505,Kolosenyarvi
+6506,Ala-Mielunyarvi
+6507,Ilya-Mielunyarvi
+6508,Kukhilaslampi
+6509,Soanyarvi
+6510,Pertinyarvi
+6511,Koytonyarvi
+6512,Valkamayarvi
+6513,Luopasyarvi
+6514,Kaukoyarvi
+6515,Sarka-järvi
+6516,Sarkayarvi
+6517,Lake Kareaotahi
+6518,Lake Penewaka
+6519,Penewaka Lagoon
+6520,Otamatearoa Lake
+6521,Puketi Lake
+6522,Lake Te Koutu
+6523,Te Koutu Lake
+6524,Lake Ngahewa
+6525,Lake Ngapouri
+6526,Lake Ngapouri (Lake Opouri)
+6527,Lake D
+6528,Lake D (Lake Kainui)
+6529,Hapopo kākāpō
+6530,Guddopps Lake
+6531,Lake Hogg
+6532,Lake Otamataraha
+6533,Otemataraha Lake
+6534,Tiritea Dams
+6535,Lake Serpentine
+6536,Rotopiko
+6537,Pouarua Lake
+6538,Lake Roto-atua
+6539,Lake Rotoatua
+6540,Lake Windemere
+6541,Ōkāritoiti
+6542,Pehiakura Lake
+6543,Tigverinyarvi
+6544,Puskuyarvi
+6545,Peyziyarvi
+6546,Kimuselgskoye Lake
+6547,Pyureyarvi
+6548,Galvat-Sellyanyarvi
+6549,Tedriyarvi
+6550,Sadiyarvi
+6551,Nurdasyarvi
+6552,Lindoyarvi
+6553,Sarmyagi
+6554,Pigayarvi
+6555,Rovkulskoye
+6556,Yermakyarvi
+6557,Ozero Yudalo
+6558,Lake Kolvas
+6559,Vichchayarvi
+6560,Palayarvi
+6561,Ozero Voloyarvi
+6562,Talvizyarvi
+6563,Kyulyun-Pertalampi
+6564,Vozhyarvi
+6565,Iso Sakkalinyarvi
+6566,Isosakkalinyarvi
+6567,Keskim-Kaarijärvi
+6568,Keskim-Karijarwi
+6569,Keskimäinen Kaarijärvi
+6570,Ala-Tolvayarvi
+6571,Sarsayarvi
+6572,Suuri Kuokhayarvi
+6573,Pinisyarvi
+6574,Tulennusyarvi
+6575,Liyevyayarvi
+6576,Eytyarvi
+6577,Luorikkojärvi
+6578,Bogatyrskoye
+6579,Tausyarvi
+6580,Nevskoye
+6581,Lake Rotoitipaku
+6582,Lake Rotongata (Mirror Lake)
+6583,Whakarewarewa Lagoon
+6584,Hikaka
+6585,Purimu Lake
+6586,Lake Browning
+6587,Lake Kāurupātaka
+6588,Lake Rahui
+6589,Fred's Tarn
+6590,St Annes Lagoon
+6591,Lake Rotopai
+6592,Ozero Semiostrov'ye
+6593,Bolshoye Yershovoye
+6594,Bolshoye Pamyatnoye
+6595,Teinijärvi
+6596,Ozero Vesnino
+6597,Torajärvi
+6598,Borodinskoye Ozero
+6599,Äksjärvi
+6600,Mömmönsalmi
+6601,Bolshoye Borovskoye
+6602,Lugovoye
+6603,Reuhunselkä
+6604,Malav Lake
+6605,Malav Tank
+6606,Puglyarvi
+6607,Ozero Voyepol'
+6608,Voyepol
+6609,Toloknyannoye
+6610,Toloknyanoye
+6611,Jezioro Jełmuń
+6612,Khizhyarvi
+6613,Kibokhayni
+6614,Venyarvi
+6615,Virnavolokskoe
+6616,Oskhotlampi
+6617,Sernoyarvi
+6618,Tuksheyarvi
+6619,Tarayarvi
+6620,Korboyarvi
+6621,Kervayarvi
+6622,Ozero Verkhneye Leveshko
+6623,Lake Letneye
+6624,Shag-Ozero
+6625,Ozero Shuyezero
+6626,Simononyarvi
+6627,Koppaloyarvi
+6628,Unos-Ozero
+6629,Nautekhyarvi
+6630,Kontokkiyarvi
+6631,Koivajärvi
+6632,Koyvayayarvi
+6633,Poshtayarvi
+6634,Zakuryarvi
+6635,Bolshiye Tetry
+6636,Tatashyarvi
+6637,Tetashyarvi
+6638,Coca Cola Lake
+6639,Rotopokaka (Coca Cola) Lake
+6640,Ozerskoye
+6641,Ozero Savozero
+6642,Pieni Pyhäjärvi
+6643,Piyeni-Pyukhyayarvi
+6644,Iso-Pyukhyayarvi
+6645,Soymiyarvi
+6646,Ozero Vottomuks
+6647,Vekhkarvi
+6648,Kyal'g-Ozero
+6649,Zalzaal Lake
+6650,ZalZal Lake
+6651,Zalzala Lake
+6652,Zilzal Lake
+6653,As Encrobas Lake
+6654,Lake Meirama
+6655,Loch ic Colla
+6656,Kawah Ijen
+6657,Kawah Ijen crater lake
+6658,Kawah Ijen lake
+6659,Bear Fell
+6660,Ozero Vozhanskoye
+6661,Lake Cayar
+6662,Lake Cayor
+6663,Lake R’Kiz
+6664,Lake Rkiz
+6665,Apayarvi
+6666,Ozero Tenniyëyarvi
+6667,Tenniyoyarvi
+6668,Koros-Ozero
+6669,Ozero Teg-Ozero
+6670,Ozero Ryb-Ozero
+6671,Sulat-Ozero
+6672,Lake Pohue
+6673,Lake Te Pohue
+6674,Ozero Uros-Ozero
+6675,Syurezhskoe
+6676,Khaugyarvi
+6677,Imanyarvi
+6678,Perganeyarvi
+6679,Kheyzyarvi
+6680,Ruagyarvi
+6681,Maimyarvi
+6682,Peyyarvi
+6683,Suryarvi
+6684,Kalgyarvi
+6685,Kyalgyarvi
+6686,Yeleyarvi
+6687,Nurmisyarvi
+6688,Amindomayarvi
+6689,Orinyarvi
+6690,Pedroyarvi
+6691,Talvisyarvi
+6692,Chiasyarvi
+6693,Lake Matkozero
+6694,Goule
+6695,Jiucai River Lake
+6696,Yazdy
+6697,Kiuku Lake
+6698,Kivki Lake
+6699,Mørkavatnet
+6700,Ciši lake
+6701,Mannapalla Lake
+6702,Lake Baiba
+6703,lake Tavon
+6704,Grišāni
+6705,Olousi
+6706,Oloveca
+6707,Lake Wanum
+6708,Hans Raj Lake
+6709,Stībraišs
+6710,Saulezers
+6711,Užuņi
+6712,Sáhkkarasluoppal
+6713,Boazovuonrámsojávri
+6714,Akšujavri
+6715,Saŋasjávri
+6716,Shaoriyarvi
+6717,Padashulkayarvi
+6718,Toraisjärvi
+6719,Bolshoye Kurkiyarvi
+6720,Ozero Tirozero
+6721,Tiroyarvi
+6722,Yeutsoyarvi
+6723,Malviaynen
+6724,Nolayarvi
+6725,Poppaliyarvi
+6726,Ozero Shoperka
+6727,Shariyarvi
+6728,Yelutlaksha
+6729,Yelutlakshi
+6730,Ozero Sudno
+6731,Myadasyarvi
+6732,Muri-Myagiyarvi
+6733,Shuri-Pirtiyarvi
+6734,Chirppayarvi
+6735,Lower Kalliojärvi
+6736,Nizhneye Kallioyarvi
+6737,Koptiyarvi
+6738,Peryalampi
+6739,Yeuzhiyarvi
+6740,Ryakhmeyarvi
+6741,Pizmayarvi
+6742,Kyatkayarvi
+6743,Alanyarvi
+6744,Kulyanyarvi
+6745,Verkhneye Nolmyarvi
+6746,Paukoliyarvi
+6747,Khaykolya
+6748,Skálžojávri
+6749,Leakšajávri
+6750,Vuolep Rumbojávrregaska
+6751,Máhccutjávri
+6752,Uhcit Šákšajávri
+6753,Ánnagrehtajávri
+6754,Suoidneluobbalat
+6755,Sárajávri
+6756,Ozero Matkozero
+6757,Palosjärvi
+6758,Little Palosjärvi
+6759,Pitkoyarvi
+6760,Mushtayarvi
+6761,Sjuäjärvi
+6762,Khargo
+6763,Podkozero
+6764,Ozero Yevzhozero
+6765,Yevzhozero
+6766,Šuojärvi
+6767,Kokhtalambi
+6768,Marjarwi
+6769,Silkayarvi
+6770,Silkjarvi
+6771,Silkyarvi
+6772,Vilksjarvi
+6773,Vilksyarvi
+6774,Khanpur Lake
+6775,Khanpur Sar
+6776,Khanpursar Lake
+6777,Heri Sencha Gannouri
+6778,Lake Uzur
+6779,Sambariin Tsagaan Nuur
+6780,Sumburiin Tsagan Nuur
+6781,Chaohao Ermaori Tenuo'er
+6782,Ha Ernuo'er
+6783,Baruun Shavar Lake
+6784,Sand Creek Pond
+6785,Le Louché
+6786,Gravel pit at the MTS
+6787,Lake Pieškalnu
+6788,Pieškaļi lake
+6789,Pieškalni lake
+6790,Pieškalnu ezers
+6791,Pieškalnu lake
+6792,Pieškaļu lake
+6793,Olkolammit
+6794,Rakkajärvi
+6795,Njearreveaijávri
+6796,Bealjáidjávrrit
+6797,Jurrajávri
+6798,Dápmotjávrrit
+6799,Ánddilguollejávri
+6800,Startu lake
+6801,Kyagiyarvi
+6802,"Flaggvann, Flagervatnet"
+6803,Carlspond
+6804,Ozero Verkhneye Kumch-Ozero
+6805,Søndre Sneisa
+6806,Vesle Dypingen
+6807,Yurkinyarvi
+6808,Pitsoynyarvi
+6809,Evvájávri
+6810,Ozero Tubozero
+6811,Bissojávri
+6812,Koppol-Ozero
+6813,Pogostskoye
+6814,lei hu
+6815,Geyzernoe ozero
+6816,Geyzernoye ozero
+6817,Cwm Celyn
+6818,Lake Succut
+6819,Llyn Du-bâch
+6820,Llyn Dubâch
+6821,Hanmere Mere
+6822,Llyn Login
+6823,Pentwyn Reservoir
+6824,Permeyarvi
+6825,Khangoluyarvi
+6826,Pitkayarvi
+6827,Ozero Shombozero
+6828,Bolshoye Shuoyarvi
+6829,Shyuvyakaugi
+6830,Naziyarvi
+6831,Votina
+6832,Ozero Vatulma
+6833,Gravel pit
+6834,Lake Hatuma
+6835,Lake Whatuma
+6836,Hatuma Lake
+6837,Yettozero
+6838,Muezero
+6839,Sumoyarvi
+6840,Ozero Van'giozero
+6841,Leikštėnai lake
+6842,Leikštinis
+6843,Lukšteliai lake
+6844,Ozero Verkhneye Pulongskoye
+6845,Varakskoye
+6846,Travyanoye
+6847,Nizhneye Topornoye
+6848,Ikholayni
+6849,Lake Iiswoot
+6850,Vengozero
+6851,Bolshoye Severnoye
+6852,Lazarevoe Lake
+6853,Lazarevskoe Lake
+6854,Lake Soha
+6855,Volochanskoye
+6856,Ozero Tantsuyushikh Khariusov
+6857,Kaikondanahalli Lake
+6858,Nagawara Lake
+6859,Kulia Bill
+6860,Kulia Jheel
+6861,Murtolammit
+6862,Kaakamojärvi
+6863,Lake Toras-Sieppi
+6864,Toras-Sieppi (lake)
+6865,Pähtivááráájáávráš
+6866,Sáltájanjálmjávri
+6867,Čorrojávri
+6868,Bordejávri
+6869,Ráhpesoaijávri
+6870,Urdfjellsvatnet
+6871,Knausvatn
+6872,Olangijärvi
+6873,Suohpášjávri
+6874,Kolmisjärvi
+6875,Irgavuonluobbalat
+6876,Kelk-Ozero
+6877,Ozero Sobach'ye
+6878,Sobachye
+6879,Engabrevatnet
+6880,Haugevatn
+6881,Kaytayarvi
+6882,Kaytoyarvi
+6883,Plotina Mustayarvi
+6884,Vikhtimyarvi
+6885,Ilyalakhti
+6886,Ylälahti
+6887,Ozero Tiksha
+6888,Petrovskoye
+6889,lac à Ulric-Bérubé
+6890,Katpanah Lake
+6891,lac du Gros-Ruisseau
+6892,lac à Larrivée
+6893,Petriyarvi
+6894,Teterev Lake
+6895,Teterev-Ozero
+6896,Bolshoye Yelovoye
+6897,Novoye
+6898,Ozero Verkhneye Chërnoye
+6899,Verkhneye Chyornoye
+6900,Yeletyozero
+6901,Ozero Severnoye Kamennoye
+6902,Yazevo
+6903,Pizemskoye
+6904,Lake Nganoke
+6905,Ozero Verkhneye Nizhemskoye
+6906,Ozero Stantsinnoye
+6907,Kalozero
+6908,Kasachye
+6909,Shorijärvi
+6910,Polipnitsa
+6911,Valitskaha
+6912,Vang-Ozero
+6913,Muromozero
+6914,East Punangozero
+6915,Kutko
+6916,Yaroshyarvi
+6917,Kieki
+6918,Kiyeki
+6919,Kiyekki
+6920,Yuzhnoye Rybnoye
+6921,Sineyarvi
+6922,Karyalan
+6923,Yunoshyarvi
+6924,Khutariyarvi
+6925,Ladvayarvi
+6926,Nizhneye Khappayarvi
+6927,Uhca Geavojávri
+6928,Gahčahatjávri
+6929,Suohpajávri
+6930,Moanahuna
+6931,Mare d'Akadanay
+6932,Mare d'Akadaney
+6933,Mare d'Akadany
+6934,Mare d'Akaddaney
+6935,Mare de Tchiguitou
+6936,Mare de Téguitaout
+6937,Mare de Tiguitaout
+6938,Mare de Tiguittaou
+6939,Seloi Lake
+6940,"Ancum Loch, North Ronaldsay"
+6941,Samoarsee
+6942,Loch Ach'an Lochaidh
+6943,Kolmperänjärvi
+6944,Lokvanjsko lake
+6945,Guolleveailuoppal
+6946,Holmfjellvatnet
+6947,Lumipilkkajärvi
+6948,Villreinvatn
+6949,Finnesvatnet
+6950,Lutsi
+6951,Ruksesvuonjávri
+6952,Siertijärvi
+6953,Dega Lake
+6954,Lake Dega
+6955,Stuorra Loapmejávri
+6956,Doggeluoppal
+6957,Jámežiidjávri
+6958,Laktajávri
+6959,Goalsevágejávri
+6960,Lilla Simi
+6961,Pingtian Hu
+6962,Lagh Doss
+6963,Lago Dosso
+6964,Linok
+6965,n105
+6966,n015
+6967,n142
+6968,n095
+6969,n059
+6970,n166
+6971,n018
+6972,n163
+6973,Galšjávri
+6974,Kalsilompola
+6975,Moalkevuonjávri
+6976,Semskevatnet
+6977,Damas Lake
+6978,Houshanpi
+6979,Giu-giung Lake
+6980,Yelovoye
+6981,Lower Kurkijärvi
+6982,Nizhneye Kurkiyarvi
+6983,Shuriyarvi
+6984,Yuzhnoye Bolshoye
+6985,Ozero Shoppi-Yarvi
+6986,Shoppijärvi
+6987,Tukhkalskoye
+6988,Kalladiyarvi
+6989,Ikhiyarvi
+6990,Ozero Tukhka
+6991,Maninkiyarvi
+6992,Karnisyarvi
+6993,Severnoye Rybnoye
+6994,Kelljärvi
+6995,Kellyarvi
+6996,Kuorinkijärvi
+6997,Vatayarvi
+6998,Pukarinyarvi
+6999,Tolpanyarvi
+7000,Khaulaselka
+7001,Piyeni-Laykhayarvi
+7002,Sovayarvi
+7003,Kautisyarvi
+7004,Piyeni-Siyeppiyarvi
+7005,Iso-Siyeppiyarvi
+7006,Pieni Nupayarvi
+7007,Nupayarvi
+7008,Iso-Niyeriyaysyarvi
+7009,Yuvyayarvi
+7010,Gol Ramian
+7011,Poluyarvi
+7012,Kemisyarvi
+7013,Khankusyarvi
+7014,Nizhneye Soyayarvi
+7015,Lake Mackinnon
+7016,Skadjajávrrit
+7017,Skjåvatnan
+7018,Badukskoe ozero 1
+7019,Badukskoye ozero 1
+7020,Pervoe Badukskoe ozero
+7021,Pervoye Badukskoye ozero
+7022,Badukskoe ozero 2
+7023,Badukskoye ozero 2
+7024,Vtoroe Badukskoe ozero
+7025,Vtoroye Badukskoye ozero
+7026,Baduk Lake 3
+7027,Badukskoye ozero 3
+7028,Tretye Badukskoe ozero
+7029,Tretye Badukskoye ozero
+7030,Dabo hu
+7031,Dabo lake
+7032,Loch of Queyon
+7033,Belmont Loch
+7034,Loch Belmont
+7035,Easter Loch Site of Special Scientific Interest
+7036,Easter Loch SSSI
+7037,Étang de Bolleman
+7038,Lake Rotokuru
+7039,Eabbarašláttu
+7040,Nihkopierjávri
+7041,Ahmapahtajärvi
+7042,Jervvatn
+7043,Čoarvesuolojávri
+7044,Jussájávri
+7045,Guhččájávri
+7046,Valpvatn
+7047,Päskijärvi
+7048,Store Peskvatn
+7049,Nutukasjärvi
+7050,Ule-Kristtášjávri
+7051,Mutkanenlompola
+7052,Soarveluoppal
+7053,Tørrfurutjern
+7054,Tørrfurutjørna
+7055,Vággejávri
+7056,Čádjetjávri
+7057,Lower Askijärvi
+7058,Nizhneye Askiyarvi
+7059,Ozero Viziyarvi
+7060,Iso-Siyeminki
+7061,Vyakhyaynen-Siyeminki
+7062,Alim-Noukajärvi
+7063,Alim-Noukkayarvi
+7064,Noukajärvi
+7065,Ala-Nyatyayarvi
+7066,Ili-Nyatyayarvi
+7067,Aukhtiyarvi
+7068,Karayarvi
+7069,Kuopsuyarvi
+7070,Ozero Vuosnayarvi
+7071,Vuosnayarvi
+7072,Tutiyarvi
+7073,Niluttiyarvi
+7074,Lesnoye
+7075,Lokhtyarvi
+7076,Velikoye
+7077,Kholmogorskoye
+7078,Arahaki Lagoon
+7079,Loch of Houllsquay
+7080,"Punds Water, Virdins of Hamar"
+7081,Loch of Swinster
+7082,Loch of Griesta
+7083,Loch of Grista
+7084,Njugals Water
+7085,Loch of Yaawater
+7086,Loch of Browbeck
+7087,"Djuba Water, Brindister"
+7088,Loch of North House
+7089,Upper Loch of Brouster
+7090,Oron
+7091,Ahmo
+7092,Lake Pourtère
+7093,Lake Montferrat
+7094,Lake Maucapera
+7095,Mowyn Kulijak
+7096,Easter Loder
+7097,Luimisheddon
+7098,Rossie's Loch
+7099,Da Dry Loch
+7100,Da Loch o Ouvrafandal
+7101,Loch of Turquoy
+7102,Loch of Garso
+7103,Loch of Sjaivar
+7104,Hooking Loch
+7105,Bride’s Loch
+7106,Loch of Malpow
+7107,Loch of Roithisholm
+7108,Loch of Loomachun
+7109,Lowrie’s Water
+7110,Helldale Water
+7111,Santragachi Lake
+7112,Tittersee
+7113,"Kailash Kund, Bhaderwah"
+7114,Moulting Lagoon Wetland of International Importance (Ramsar Site)
+7115,Ozero Telemba
+7116,Stansbury Lake
+7117,Tasik Raban
+7118,Hashmat Khan Park
+7119,Kol-e Hashmat Khan
+7120,Kol-e-Hashmat Khan
+7121,Kol-i-Hashmat Khan Waterfowl Sanctuary
+7122,Qala-e Hashmat Khan
+7123,Lago del Vajont
+7124,Zlatno jezero
+7125,Goađášjávri
+7126,Kobbkrokvatnet
+7127,Gavrelijærvi
+7128,Fárrenjávri
+7129,Færdesvatn
+7130,Jámežiidgožžaláttu
+7131,Ruovddášjávri
+7132,Isokivenjärvi
+7133,Homejärvi
+7134,Muglvatn
+7135,Savetjávri
+7136,Guhkesmohkejávri
+7137,Gáldojávri
+7138,Pieni- ja Iso Korpilampi
+7139,Lake Bental
+7140,Wugong wu
+7141,Loch na h-Innse Odhair
+7142,Loch Spiggie
+7143,Loch Brow
+7144,Flagnafield Water
+7145,Green Water
+7146,Osborne Lakes
+7147,Osbourn Lakes
+7148,Fosens Lake
+7149,Rangimarie Tarn
+7150,Rotomaninitua
+7151,Thakurnagar pond
+7152,Chaika
+7153,Lake Chaika
+7154,Lake Chayka
+7155,"Naval Sagar Lake, Bundi"
+7156,Lebed
+7157,Lake Lebed'
+7158,Lebed Lake
+7159,Lebed'
+7160,Oborotnoye Ozero
+7161,Caussade dam
+7162,Loch beg Saighe
+7163,Amparihibe-South
+7164,Amparihibe-North
+7165,cisoka blue lake
+7166,Farihy Ampahana
+7167,Lagoon Ampahana
+7168,Lagoon Masianaka
+7169,Lagoon Masihanaka
+7170,Masianaka
+7171,Farihy Nosive
+7172,Koksha
+7173,Koksha Lake
+7174,Sacred Emerald Green Lake
+7175,Pieni Vuorijärvi
+7176,Lake Isinga
+7177,Lake Scuro
+7178,Kōhaka Takahea
+7179,Te Wai-o-Pani
+7180,Nizhneye Torzhem
+7181,Loch Arnoil
+7182,Paston Lake
+7183,Schallow Lake
+7184,Finailsee
+7185,Loch of Hestecruive
+7186,Stadium Pond
+7187,Lake Pirmako
+7188,Castlehill Dam
+7189,Loch Strathclyde
+7190,Loch na h-Airidh Fraoich
+7191,Laguna Masirpe
+7192,Ma Sirpe Lagoon
+7193,Neel Dariya
+7194,Nil Darya
+7195,Day's Lake
+7196,Killibrew Lake
+7197,Killibrew's Lake
+7198,Loch Cè-Glais
+7199,Loch Ceò Glais
+7200,Lochan a' Chaoruinn
+7201,Laguna de Tarapaya
+7202,Laguna Tarapaya
+7203,Inge Laguna
+7204,Inge Lake
+7205,Lake Inge
+7206,Moanapākura
+7207,Loch Àiridh na Lic
+7208,Loch Airigh na Lic
+7209,Loch Vatandip
+7210,Olgublyanka
+7211,Loughanmore
+7212,Knockboy Lough
+7213,Black Lough (South)
+7214,Lough Nacallagy
+7215,Achridigill Loch
+7216,Kreelsche Plas
+7217,Glavaš
+7218,Loch Sheannabhait
+7219,Lochan Ulabhath
+7220,Lochan Ulabhith
+7221,Strichen Loch
+7222,Lach delle rane
+7223,Laghet de le rane
+7224,Loch Ùsaidh
+7225,Loch Airidh na Beinne
+7226,Loch Bad an Fheurloch
+7227,Rybach'ye Ozero
+7228,Sapi Sapi
+7229,Long Lake Reservoir
+7230,William Clapp Lake
+7231,Kirirua
+7232,Loch of Kilmster
+7233,Athalassa Reservoir
+7234,Mitsero Mines Lake
+7235,Humantay Ccocha
+7236,La Pinçonnière Lake
+7237,lac de la Pinçonnière
+7238,Pinçonnière
+7239,Humlebæk Lake
+7240,Kirkegårdssøen (Humlebæk)
+7241,Loch Yucal
+7242,Loch Dubhaird Mòr
+7243,Devil's Hole Vent
+7244,Te Motuparoro
+7245,Huemul Lagoon
+7246,lac à Monique
+7247,Lac Amérique
+7248,Dahlbero Ponds
+7249,Hemple Lake
+7250,Bald Mountain Lakes
+7251,Herzog's Lake
+7252,Herzogs Lake
+7253,Shepherds Lake
+7254,Steigerwald Slough
+7255,Steigerwalds Lake
+7256,Lake Hooker
+7257,Cord Lake
+7258,Mosely Lakes
+7259,Loch Bad na h-Achlaise
+7260,Wapiki Lake
+7261,Loch Beinn Domhnaill
+7262,Loch Fasgadh an t-Seana Chlaidh
+7263,Lochan nan Iritean
+7264,Loch Coire na Rainich
+7265,Songshan Lake
+7266,Songshanhu
+7267,1st Polly Loch
+7268,Loch na Dalach
+7269,Loch na Dàlach
+7270,2nd & 3rd Polly Lochs
+7271,2nd and 3rd Polly Lochs
+7272,Loch Uidh Tarraigean
+7273,Loch na h-Inghinn
+7274,Loch na h-Irine
+7275,Loch na h-Irinne
+7276,Loch na h-Airidh Bige
+7277,Loch na h-Airigh Bige
+7278,Loch na h-Airighe Bige
+7279,Loch an Leathad Rainich
+7280,"Załom, Załom Wielki"
+7281,Loch Braigh a Bhaile
+7282,Loch a Phollain Drisich
+7283,Loch a Phollain
+7284,Loch a' Phollain Luachraich
+7285,Alkyonian Lake
+7286,Loch Bhatachan
+7287,Laguna Santa Elena
+7288,Big Ulukul
+7289,Gomi Felaw
+7290,Te Roto-o-kiwa
+7291,Te Rotookiwa
+7292,Neuländer Baggersee
+7293,Guidimouni Lake
+7294,Tuz
+7295,Sager's Lake
+7296,Roko-kiri-o-pupai
+7297,Hubleska Lakes
+7298,Limosee
+7299,Llyn Bâch
+7300,Llyn Bodweni
+7301,Llyn Penffriddnewydd
+7302,Ryssänjärvi
+7303,Loken
+7304,Rolewice
+7305,Bergsche Voorplas
+7306,Mare de Rwafin Wada
+7307,Lake Zorinsky
+7308,Petukhovskoye
+7309,Urdtjørna
+7310,Linie Lac
+7311,Soiperoinen (Taivalkoski)
+7312,Howitt Lake
+7313,Dzhira
+7314,Dzhiry
+7315,lake at the Zandmotor
+7316,Dogmersfield Pond
+7317,Kajmno
+7318,Kemno Małe
+7319,Pajtuny
+7320,Jezioro Pajtuńskie
+7321,Ligoyarvi
+7322,Trico Mountain Lake
+7323,Trico Mountain Lakes
+7324,Dubočane Dam
+7325,Dubočanska Brana
+7326,Glogovica Reservoir
+7327,Glogovičko Jezero
+7328,Glogovičko Lake
+7329,Three Queen Lake
+7330,Jezioro Sierakowskie
+7331,Lake Tantai
+7332,Tantaihu
+7333,Komiti
+7334,Lake Saanalampi
+7335,Kurgskoye Lake
+7336,Satcher Lake
+7337,Britannia Sø
+7338,Devils Punchbowl
+7339,Bucklands Pool
+7340,Loch a Ghille Ghobaich
+7341,Trefork Sø
+7342,Gflirerweiher
+7343,Campfire Girls Lake
+7344,Lake Campfire Girls
+7345,Lochnaw Castle Loch
+7346,Agam Katif
+7347,Gush Katif Lake
+7348,lago di Fiavé
+7349,Lillies Loch
+7350,Contemplation Lake
+7351,Rune Lake
+7352,Grone Tarn
+7353,Lochan Dubh Torr an Tairbeirt
+7354,Loch Àirde Glais
+7355,Piperdam
+7356,Loch a Phuill Bhuidhe
+7357,Lake Bridham
+7358,Lake Jason
+7359,Hoopal Lake
+7360,Loch an Iaimh
+7361,Loch Roinn Aird
+7362,Loch a' Gharbh-airde
+7363,Loch Airigh Meall Bhreide
+7364,Loch a Ghruibe
+7365,Lake Miravi
+7366,Wagenborgermeer
+7367,Loch an Dubh-lochain
+7368,Lochan Ropach
+7369,Crosby Marine Lake
+7370,Lochan a' Chleirich
+7371,Lochan nan Eun
+7372,Lochan Fèith a' Mhath-Ghamhna
+7373,Lagunas
+7374,Barbaras Lake
+7375,Prairie Pothole Lake
+7376,Loch Doir a Ghearrain
+7377,Loch Doire a' Ghearrain
+7378,Mare de Falké
+7379,Elokomin Lake
+7380,Sebago Lake
+7381,Lake Take Tie
+7382,Lake Take-tie
+7383,Lake Toke-tie
+7384,Lake Toke-Tie
+7385,Toke-Tie Lake
+7386,Great Pool
+7387,Great Pool (The)
+7388,Coeur D'Alene Lake
+7389,Kwaddis Lake
+7390,Lake Naha
+7391,Nahe Lake
+7392,Umtux Lake
+7393,Basin Lakes
+7394,Loch Olaidh an Iar
+7395,Loch Olaidh an Ear
+7396,Tumanly
+7397,North Genesee Lake
+7398,South Genesee Lake
+7399,Waterville Millpond
+7400,Waterville pond
+7401,Lac de Madarounfa
+7402,Madarounfa Lake
+7403,Nizhnekamenskoye Lake
+7404,Vuliavre
+7405,The Loch that Ebbs and Flows
+7406,Sihailongwan Lake
+7407,Lake Xena
+7408,Panorama Lake Stormwater Pond
+7409,Xena Lake
+7410,kvaglund sø
+7411,Kvaglund soe
+7412,Knappenbeutel-See
+7413,Knappenbeutelsee
+7414,Ivarvatn
+7415,Uruscocha
+7416,Lille Fiskevatn
+7417,Lake Beqan
+7418,etang de Moliets
+7419,Loch an t-Siùmpain
+7420,Nieradzino Małe
+7421,Nieradzino Duże
+7422,etang de la Prade
+7423,etang de La Prade
+7424,étang de la Prade
+7425,etang de Laprade
+7426,étang de Laprade
+7427,etang de Moisan
+7428,étang de Moisan
+7429,etang de Moysan
+7430,étang de Moysan
+7431,Lago Bolívar
+7432,Laguna El Carmen
+7433,Laguna Rosario
+7434,Laguna Indiquique
+7435,Laguna Walay
+7436,Mare d’Alamboulé
+7437,Mare d’Alemboulé
+7438,Mare d’Ingui-Ezak
+7439,Mari Bangou
+7440,Mare de Zégué
+7441,Thal Lake
+7442,Lochan a Garbh Coire
+7443,Lake Leput
+7444,Charlie Lake Number 4
+7445,Nimme Lake
+7446,Wielkie Drzeźno
+7447,Kraľovanské jazero
+7448,Šutovské jazero
+7449,Obdzonek
+7450,Obzonek
+7451,Felderweiher
+7452,Vikfjärden
+7453,Brandsvatn
+7454,Branntjern
+7455,Devil's Lake (Montenegro)
+7456,Jezero Vražje
+7457,Lake Vražje
+7458,Vrazje Lake
+7459,Bajimus Roavvejávri
+7460,Loch Bornish
+7461,Lago del San Juan
+7462,Loch Coradail
+7463,Sáhkkarasjávri
+7464,Okruglo Pliva Lake
+7465,Okruglo Plivsko Lake
+7466,Storsandvatnet
+7467,"Jezírko nad Dolními Mlýny, Jezernice"
+7468,Sotonasakaura
+7469,Maour
+7470,Mezhgornoye
+7471,Balkyldak
+7472,Jamish
+7473,Loch Faoghail Chiorabhal
+7474,Loch Airigh na h-Airde
+7475,Loch Àirigh na h-Àirde
+7476,Khadat Nuur
+7477,Dover Bay
+7478,Salow Lake 1
+7479,Lake Rutoto
+7480,Liqeni i Rrasave
+7481,Lower Tembenchi Lake
+7482,Longwater Lake
+7483,Potaka
+7484,Malyj Vudyavr
+7485,Narayanbagh Lake
+7486,Kontturijärvi
+7487,An Gorm-Lochan
+7488,Bjørntjørna
+7489,Loch Sgalpaidh
+7490,Loch Palasgaig
+7491,Loch Poit na h-I
+7492,Abbortjørna
+7493,Drumbrock Loch
+7494,Craigton Loch
+7495,Loch a Ghlinnein
+7496,Loch Fèith an Leòthaid
+7497,Loch Sìtheannach
+7498,Loch a Chaorainn
+7499,Loch Sionadail
+7500,Loch Uir
+7501,Mavathuru Lake
+7502,Mavatura Kere
+7503,Tefatvatn
+7504,Vakkervatn
+7505,Eteläristirääppä
+7506,Øvre Kullvatn
+7507,Jezioro Kukskie
+7508,Jagocin Duży
+7509,Łowne
+7510,Loch Olaidh Meadhanach
+7511,Hattvatn
+7512,Høvatn
+7513,Maurvatn
+7514,Honnammana Lake
+7515,Lunnevatn
+7516,Törmäjärvi
+7517,Underbakkevatn
+7518,Speicherteich Fulseck
+7519,Lake Quacumquasit
+7520,Quacumquasit Lake
+7521,Ruhčeveaijávri
+7522,Suoinnejávre
+7523,Daŋasbávtjávre
+7524,Limgambergtjørna
+7525,Uhcit Hálsejávri
+7526,Gangasvannet
+7527,Loch Tòrr nan Uidhean
+7528,Loch Mhic' Ille Riabhaich
+7529,Loch Mhicille Riabhaich
+7530,Prestevannet
+7531,Small De Witt Lake
+7532,Lille Peskvatn
+7533,Jernvatn
+7534,Lomvatn
+7535,Lake Kamudebeli
+7536,Linbrook East Lake
+7537,Yam Sar
+7538,Yem Sar
+7539,Yemsar Lake
+7540,Devils Bathtub
+7541,Upper Sakatah Lake
+7542,Tonskoye Lake
+7543,Gallagher Head Lake
+7544,Sharmishtha Talav
+7545,Sammalnjavejavri
+7546,Unterer Wirpitschsee
+7547,Jezioro Dębowa
+7548,Rotokanapanapa
+7549,Wherowhero Lake
+7550,Otopotehetehe Lake
+7551,Lake Opowehe
+7552,Opouahi Lake
+7553,Opowehe Lake
+7554,Potaka Lake
+7555,Susannah Lake
+7556,Lake Earnslaw
+7557,Lake Taumurenui
+7558,Hinemoa's Bath
+7559,Loch a Choire Bhuidhe
+7560,Loch Airidh an Eilein
+7561,Loch an Airigh an Eilein
+7562,Gosnold Pond
+7563,Gosnold's Pond
+7564,Gosnolds Pond
+7565,West End Pond
+7566,Кара-Камыш
+7567,Zahara-El Gastor Reservoir
+7568,Dolgie Male
+7569,Jezioro Dolgie Male
+7570,Jezioro Dołgie Małe
+7571,Môłé Wiôldżé
+7572,Loch Thotta Bhridein
+7573,Ashgrove Loch
+7574,Loch Errol
+7575,Lake Kayumba
+7576,Lake Nyamisigeri
+7577,Lettenbach Lake
+7578,Lagunas de Montellano
+7579,Lompola
+7580,Lapinsaarijärvi
+7581,Čoavvejávri
+7582,Lake Little Gem
+7583,Viinajärvi
+7584,Skråvatn
+7585,Eckelgrubensee
+7586,Ecklgrubsee
+7587,Großer Tauern-See
+7588,Windschnursee
+7589,Mare de Gambam
+7590,Mare de Gamban
+7591,Mare de Guémban
+7592,Mare de Gaouey
+7593,Mare de Gaoy
+7594,Mare de Gawey
+7595,Mare de Gawèye
+7596,Mare de Rafi
+7597,Mare de Rwafi
+7598,Mare de Dosey
+7599,Mare de Dosseye
+7600,Mare de Folakame
+7601,Mare de Follakam
+7602,Mare de Tiantoubarak
+7603,lake Siranda
+7604,Kleiner Palfner-See
+7605,Kleiner Palfnersee
+7606,Oberer Höhkarsee
+7607,Unterer Höhkarsee
+7608,Storvatn
+7609,Lake Rotopopo (Black Lake)
+7610,Lake Pongahurahura
+7611,Weijenbus
+7612,Put-hish-go-hap Lake
+7613,Puthishgohap Lake
+7614,Puthishgohop Lake
+7615,Tamihi Lake
+7616,Taminy Lake
+7617,Tummeahai Lake
+7618,Tummeahia Lake
+7619,"It is a natural tourist attraction located in Anseong-si, Gyeonggi-do, a lake, and is connected like Park Doo-jin Munhak-gil."
+7620,"Located in Anseong, Gyeonggi Province, Gosam Lake is also known as a sunrise spot, but the foggy appearance at dawn is a place that makes you feel a dreamy and lyrical mystery"
+7621,Danica Esplanade Pond
+7622,Longbush Road Pond
+7623,Longbush Pond
+7624,Neumann's Flashes
+7625,Neumanns Flash
+7626,Neumanns Flashes
+7627,Reagons Lake
+7628,Devil's Hole
+7629,Reicherts Lake
+7630,Lac de Sidi-Boughaba
+7631,Oustoya Lake
+7632,Anthony C. Beilenson Park
+7633,De Gouw
+7634,Loch a Chairn Mór
+7635,Loch a' Chàirn Mòr
+7636,Lake eleyele
+7637,Pawn Lakes
+7638,"Harohalli Kere, Mysuru Taluk"
+7639,"Harohalli Lake, Mysore Taluk"
+7640,Wakonabo Sagaiigun
+7641,Kaipo Lagoon
+7642,Treugol'noye
+7643,Papinlampi
+7644,Greenlaw Moor
+7645,Lake Hasse
+7646,Limes Pond
+7647,Neuwirtshaus Lake
+7648,Stuorra Šákšajávri
+7649,Lom Kvetnica
+7650,Zaplavený lom Kvetnica
+7651,Upper Lough MacNean
+7652,Ngodrak tso
+7653,Wozhacuo
+7654,Goŋatjávri
+7655,Oažželuovttsuolojávri
+7656,Willouby Lake
+7657,Bergsche Achterplas
+7658,Jazero Ontário
+7659,Ontário
+7660,Aberogwen Lagoon
+7661,Keighley Tarn
+7662,Enders Pond
+7663,Uchi-numa
+7664,Bashplemi Lake
+7665,Bashplemi Reservoir
+7666,"Sawyers Lake Northfleet, Blue Lake"
+7667,Patangata Lagoon
+7668,Čuđđejávri
+7669,Sutijärvi
+7670,Laguna Juárez
+7671,"Laguna Hanson, Parque Nacional Constitución de 1857"
+7672,Lake Lagarja
+7673,Byvatnet
+7674,Navarsvatnet
+7675,Nedre Akslavatnet
+7676,Øvre Akslavannet
+7677,Lille Valavatnet
+7678,Urnesvatnet
+7679,Skallnesvatnet
+7680,Multebærvatnet
+7681,Portvatnet
+7682,Bondevatnet
+7683,Pettervatnet
+7684,Long Jim Reservoir
+7685,Salkam Lake
+7686,Mordy-Mal-To
+7687,Stagno di Crezzo
+7688,Lago di Crezzo
+7689,Lake Tâncăbeşti
+7690,Tâncăbești (lake)
+7691,Tancabesti lake
+7692,Lake Delavan
+7693,"Loch na Bà Ruaidhe, Glen Urquhart"
+7694,Loch na Ba Ruaidhe
+7695,Seatter Lake
+7696,Cuiying Hu
+7697,Heargejávri
+7698,Hergevatnet
+7699,Hamnelvvatnet
+7700,Barton's Lagoon
+7701,"Gorodskoe lake, Taldom"
+7702,Lamont Lakes
+7703,Lamontt Lake
+7704,Pervatn
+7705,Lake Bungaree
+7706,Røyevatnet
+7707,Oil Lake
+7708,Emissærvatnet
+7709,Seltersvatnet
+7710,Dungi Dam
+7711,Uhca Loapmejávri
+7712,Nedre Kløft-vatnet
+7713,Davidsenvatnet

@@ -1,0 +1,799 @@
+id,title
+0,anti-bacterial agent
+1,anti-bacterial agents
+2,antibacterial agent
+3,antibacterial drug
+4,flebogammadif
+5,human gammaglobulin
+6,human igg
+7,human immunoglobulin g
+8,human normal immunoglobulin
+9,human normal immunoglobulin (ivig)
+10,igiv
+11,immunoglobulin g
+12,immunoglobulin g (human)
+13,"immunoglobulin g, human"
+14,ivig
+15,newgam
+16,normal immunoglobulins
+17,npb-01
+18,ACTH
+19,adrenocorticotropic hormone
+20,Acthar
+21,adrenocorticotropin
+22,adrenomone
+23,corticotrophin
+24,Cortigel
+25,Cortrophin
+26,H.P. Acthar Gel
+27,POMC(138-176)
+28,Purified Cortrophin Gel
+29,epididymis secretory sperm binding protein
+30,alpha-1-antiproteinase
+31,SERPINA1
+32,"serine (or cysteine) proteinase inhibitor, clade A, member 1"
+33,serpin A1
+34,"serpin peptidase inhibitor, clade A (alpha-1 antiproteinase, antitrypsin), member 1"
+35,alfa-1-antitrypsin
+36,alpha-1 antitrypsin
+37,alpha-1 protease inhibitor
+38,alpha-1-antitrypsin
+39,alpha-1-antitrypsin null
+40,alpha-1-antitrypsin short transcript variant 1C4
+41,alpha-1-antitrypsin short transcript variant 1C5
+42,"protease inhibitor 1 (anti-elastase), alpha-1-antitrypsin"
+43,"serpin peptidase inhibitor clade A (alpha-1antiproteinase, antitrypsin) member 1"
+44,serpin peptidase inhibitor clade A member 1
+45,AGP101
+46,Mumia vera aegyptiaca
+47,mummia
+48,mummy powder
+49,rifamycins
+50,Chondroitin 4-sulfate
+51,chondroitin 4'-sulfate
+52,Poly-1(2/3)-N-acetyl-2-amino-2-deoxy-3-O-beta-D-glucopyranurosyl-4-(6)sulfonyl-D-galactose
+53,Chondroitin Sulfates
+54,Gramicidin
+55,Gramicidin A
+56,Gramicidin C
+57,Bacillus brevis gramicidin D
+58,Gramicidine
+59,selenium sulfide
+60,selenium disulphide
+61,selenium sulphide
+62,selenium(IV) disulfide
+63,selenium(IV) disulphide
+64,selenium(IV) sulphide
+65,CCB
+66,calcium antagonist
+67,calcium channel antagonist
+68,Calcium Channel Antagonists
+69,calcium channel blockers
+70,Calcium Channel Blocking Drugs
+71,"Channel Blockers, Calcium"
+72,AST-120
+73,activated coal
+74,active carbon
+75,placebos
+76,cobicistat / elvitegravir / emtricitabine / tenofovir disoproxil
+77,elvitegravir / cobicistat / emtricitabine / tenofovir disoproxil fumarate
+78,Estratest
+79,Estrostep
+80,GLP-1 receptor agonist
+81,Glucagon-like peptide-1 receptor agonist
+82,Glucagon-Like Peptide-1 Receptor Agonists
+83,incretin mimetics
+84,GLP-1 agonists
+85,GLP-1RAs
+86,GLP-1s
+87,"dna (synthetic adeno-associated virus 1 vector amt-011), complex with protein vp1 (adeno-associated virus 1) and protein vp2 (adeno-associated virus 1) and protein vp3 (adeno-associated virus 1)"
+88,recombinant adeno-associated virus serotype 1 (aav1) vector expressing the s447x variant of the human lipoprotein lipase (lpl) gene
+89,Pylera
+90,LY2181308
+91,Antileprotic Agents
+92,Leprostatic Agents
+93,Leprostatics
+94,theophylline/ephedra/hydroxyzine
+95,Menopause Formula 101
+96,MF-101
+97,pre-exposure prophylaxis
+98,PrEP
+99,generic medicine
+100,generic pharmaceutical
+101,Ferrosoferric Oxide
+102,Ferumoxytol
+103,Dopastat
+104,Intropin
+105,Revimine
+106,ethambutol/isoniazid/pyrazinamide/rifampin
+107,Lung surfactant
+108,Pulmonary Surfactant
+109,Pulmonary Surfactants
+110,"Surfactant, Pulmonary"
+111,"Surfactants, Pulmonary"
+112,tetanus antitoxin
+113,neo
+114,BGB-A317
+115,Gamifant
+116,NI-0501
+117,AP 12009
+118,AP-2-09
+119,OT-101
+120,carticel
+121,characterised viable autologous cartilage cells expanded ex vivo expressing specific marker proteins
+122,human protein c
+123,protein c
+124,"antihemophilic factor (recombinant, fc fusion protein)"
+125,coagulation factor viii recombinant immunoglubulin g1 fusion protein
+126,eloctate
+127,coagulation factor ix (recombinant)
+128,"factor ix,recombinant"
+129,nonacog alfa
+130,nonacogum alfa
+131,recombinant factor ix
+132,"human erythropoietin-(1-165)-peptide, glycoform .theta."
+133,Vokanamet
+134,dapagliflozin / Metformin
+135,Coagulation factor IX recombinant immunoglubulin G1 fusion protein
+136,Avandamet
+137,Metformin / rosiglitazone
+138,susoctocog alfa
+139,donepezil / Memantine
+140,alogliptin / Metformin
+141,Clopidogrel/Acetylsalicylic acid Zentiva (previously DuoCover)
+142,"Vantavo (previously Alendronate sodium and colecalciferol, MSD)"
+143,Icandra
+144,Vildagliptin / metformin hydrochloride Novartis
+145,Irbesartan Hydrochlorothiazide Zentiva (previously Irbesartan Hydrochlorothiazide Winthrop)
+146,emtricitabine / Rilpivirine / tenofovir alafenamide
+147,Prezcobix
+148,Amlodipine / Hydrochlorothiazide / valsartan
+149,amlodipine besylate / valsartan / hydrochlorothiazide
+150,Amlodipine / telmisartan
+151,telmisartan / amlodipine besilate
+152,ic-51
+153,ic51
+154,japanese encephalitis vaccine ic51
+155,jespect
+156,hbsag
+157,hepatitis b antigen
+158,hepatitis b surface antigen
+159,hepatitis b surface antigen (rdna)
+160,hepatitis b surface antigen vaccine
+161,hepatitis b surface antigens
+162,hepatitis-b surface antigen
+163,antihemophilic factor b
+164,human coagulation factor ix
+165,replenine
+166,human herpesvirus 3 live (attenuated) antigen
+167,varicella virus vaccine live (oka-merck) strain
+168,varicella zoster live (attenuated) antigen
+169,varicella zoster live(attenuated) antigen
+170,"varicella-zoster virus (live, attenuated)"
+171,varicella-zoster virus strain oka/merck live (attenuated) antigen
+172,zoster vaccine live (oka/merck)
+173,"coagulation factor ix (recombinant), albumin fusion protein"
+174,water
+175,ORS
+176,oral rehydration salt formulation
+177,Rova-T
+178,ACE-536
+179,luspatercept–aamt
+180,Reblozyl
+181,Neovasculgen
+182,CTL019
+183,KYMRIAH
+184,marketed as Kymriah
+185,HIV-PrEP
+186,Robitussin
+187,Metformin / sitagliptin
+188,sitagliptin / metformin hydrochloride
+189,"Sitagliptin Phosphate, Metformin Hydrochloride Drug Combination"
+190,Tarka
+191,trandolapril / Verapamil
+192,ecbolic
+193,Varicella zoster immune globulin
+194,thyroid
+195,desiccated thyroid
+196,Concerta®
+197,methylphenidate ER
+198,methylphenidate ER‑C
+199,"Specific Substance Maruyama, SSM"
+200,Corvalolum
+201,Korvalol
+202,Derinat
+203,ethyl polyenoate
+204,Lovaza
+205,omega-3 ethyl ester
+206,omega-3 fatty acid ethyl esters
+207,ω-3 fatty acid ethyl esters
+208,Pirogenal
+209,Pseudomonas aeruginosa and Salmonella typhi lipopolysaccharide
+210,sulfozin
+211,sulfozinum
+212,sulfazin
+213,colloidal sulphur
+214,Sulfoidol Robin
+215,Sulfosin Leo
+216,Anaesthesulf
+217,Collosol Sulphu
+218,Colsul
+219,Neosulfosin
+220,Sulfosin fortifor
+221,Thi-lip Aguettant
+222,colloidal sulfur
+223,antipsoriatic agent
+224,antipsoriatic drug
+225,prostaglandins E
+226,Saeng-Maek-San
+227,Ephedra
+228,Trifluridine / tipiracil
+229,trifluridine / tipiracil hydrochloride
+230,an-0772
+231,an0772
+232,botulin b
+233,botulinum b toxin
+234,Botulinum neurotoxin type B
+235,"botulinum neurotoxin type b from clostridium botulinum (bont/b, ec 3.4.24.69)"
+236,Botulinum neurotoxin type B precursor
+237,Botulinum toxin B
+238,botulinum toxin type b
+239,BTX-B
+240,Myobloc
+241,RimabotulinumtoxinB
+242,erbisolum
+243,DAT
+244,co-cyprindiol
+245,Diane-35
+246,Enterosgel
+247,Polymethylsiloxane polyhydrate
+248,polymetilsiloxan
+249,BMS-182248
+250,cBR96-Dox
+251,SGN-15
+252,CoricidinHBP
+253,Diphos
+254,Artekin
+255,Duocotecxin
+256,Malacur
+257,Timequin
+258,umeclidinium / vilanterol
+259,Umeclidinium / vilanterol
+260,umeclidinium bromide / vilanterol
+261,Breo Ellipta
+262,fluticasone furoate / vilanterol
+263,Relvar Ellipta
+264,metformin hydrochloride / pioglitazone hydrochloride
+265,Piomet
+266,BAT
+267,H-BAT
+268,HBAT
+269,Antigout Agent
+270,gout suppressant
+271,Gout suppressants
+272,EMD
+273,Emdogain
+274,R-HTBP-1
+275,Velphoro
+276,emtricitabine / rilpivirine / tenofovir disoproxil
+277,emtricitabine / Rilpivirine / tenofovir disoproxil
+278,PTH
+279,Natpara
+280,harvoni
+281,antianemic
+282,"Ig gamma-2A chain C region, membrane-bound form"
+283,radiolabeled murine anti-CD20
+284,ATMP
+285,new oral anticoagulant
+286,Direct Factor Xa Inhibitors
+287,Factor Xa Inhibitors
+288,balsamic liniment
+289,Ringer solution
+290,Human cranium
+291,Hoffmann's anodyne
+292,miotics
+293,Lorenzo oil
+294,Lorenzo’s oil
+295,CAB-2001
+296,Fiblast
+297,recombinant human basic fibroblast growth factor
+298,rhbFGF
+299,DHT
+300,Andractim
+301,stanolone
+302,glecaprevir / pibrentasvir
+303,Ajovy
+304,fremanezumab-vfrm
+305,TEV-48125
+306,Beyaz
+307,diphenoxylate/atropine
+308,SBP002
+309,MPFF
+310,Sulfonated Phenolics and Sulfuric Acid
+311,spodion
+312,polygeline
+313,Artificial Tears
+314,Lubricant Eye Drops
+315,Lubricating Eye Drops
+316,"Tears, Artificial"
+317,carminativum
+318,fish oils
+319,Omega-3 marine triglycerides
+320,Haarlemmerolie
+321,medicamentum gratia probatum
+322,Fragmin
+323,Heparin Fragment KABI 2165
+324,Tedelparin
+325,King To Nin Jiom
+326,Capital Nin Jiom Loquat syrup
+327,Jingdu Nianci Anchuan Pei Pipa Gao
+328,King-to Nin Jiom Pei Pa Koa
+329,Pei Pa Koa
+330,ADCT-402
+331,Zynlonta
+332,Onpattro
+333,IONIS-HTTRx
+334,ISIS 443139
+335,ISIS-HTTRx
+336,protopic ointment
+337,Acetaminophen / Tramadol
+338,Ixprim
+339,paracetamol/tramadol
+340,paracetamol/tramadol combination
+341,Tramadol acetaminophen
+342,tramadol/acetaminophen
+343,tramadol/paracetamol
+344,Vosevi
+345,sofosbuvir/velpatasvir/voxilaprevir
+346,Ciprodex
+347,"Albuterol, Ipratropium Drug Combination"
+348,Enalapril/hydrochlorothiazide
+349,co-triamterzide
+350,Allegra-D
+351,fexofenadine / pseudoephedrine
+352,fexofenadine + pseudoephedrine
+353,Tribenzor
+354,Amlodipine / Hydrochlorothiazide / olmesartan
+355,Vabomere
+356,meropenem / vaborbactam
+357,Glucovance
+358,ethinylestradiol / norethindrone
+359,Obredon
+360,guaifenesin / hydrocodone
+361,Benicar HCT
+362,olmesartan/hydrochlorothiazide
+363,estradiol/levonorgestrel
+364,Solensia
+365,Acetylcholine Agents
+366,Cholinergic Agents
+367,Cholinergic Drugs
+368,Cholinergics
+369,ratany
+370,rattany
+371,ALXN1210
+372,Hernicore
+373,BAN2401
+374,Leqembi
+375,Rechembi
+376,ALN-AS1
+377,Givlaari
+378,Carrel-Dakin fluid
+379,Carrel-Dakin method
+380,neuromuscular-blocking agent
+381,blood volume expansion solution
+382,plasma expander
+383,plasma substitute
+384,plasma volume expander
+385,antiparkinson agent
+386,antiparkinson drugs
+387,antiparkinsonian agents
+388,antiparkinsonians
+389,management of Parkinson's disease
+390,pharmacological treatment of Parkinson's disease
+391,Antiparkinson Agents
+392,gripe cordial
+393,soothing syrup
+394,anti-gonadotropin-releasing hormones
+395,GnRH Antagonist
+396,trastuzumab-MCC-DM1
+397,trastuzumab-DM1
+398,rabies immunoglobulin
+399,rabies antiserum
+400,Botox
+401,AbobotulinumtoxinA
+402,BoNT/A
+403,Bontoxilysin A
+404,Botulinum toxin Type A
+405,"Botulinum toxins, Type A"
+406,Botulotoxin A
+407,BTX-A
+408,OnabotulinumtoxinA
+409,Conjugated Estrogens
+410,pre
+411,Morestin
+412,Evex
+413,Cenestin
+414,Conestoral
+415,Conjugated estrogen
+416,Enjuvia
+417,Estrogenic substances (conjugated)
+418,Estrogens
+419,"Estrogens, Conjugated"
+420,"Estrogens, Conjugated (USP)"
+421,Hyhorin
+422,Elixir Pectoralе Regis Daniae
+423,netupitant / palonosetron
+424,netupitant / palonosetron hydrochloride
+425,ombitasvir / paritaprevir / ritonavir
+426,empagliflozin / linagliptin
+427,Anacaulase
+428,Debrase
+429,Pineapple protease
+430,Cerebrolycin
+431,Cerebrolysin
+432,Cerebrolyzin
+433,FPE 1070
+434,Atazanavir / cobicistat
+435,Evotaz
+436,azole antifungal
+437,Anti-thymocyte globulin (rabbit)
+438,rabbit ATG
+439,rATG
+440,Thymoglobulin
+441,Interferon alpha
+442,Interferon-α
+443,natural alpha interferon
+444,ASL-607
+445,Pentaspan
+446,Warfarin Na 1 mg tab-cap
+447,ophthalmic corticosteroid
+448,Kanuma
+449,Lipegfilgrastim
+450,lipegfilgrastimum
+451,xm-22
+452,xm22
+453,elbasvir / grazoprevir
+454,lumacaftor / ivacaftor
+455,PCSK9 inhibitor
+456,monoclonal antibodies
+457,insulin degludec / liraglutide
+458,esterified estrogen
+459,CDX-110
+460,Epclusa
+461,sofosbuvir / velpatasvir
+462,Sofosvel
+463,Velasof
+464,Velpanat
+465,LAG525
+466,Russian Sputnik vaccine
+467,Russian vaccine
+468,Sputnik V
+469,Sputnik vaccine
+470,Anavip
+471,pit viper (Crotalinae) immune globulin antivenin (equine)
+472,Viltepso
+473,BBV152
+474,Covaxin
+475,Indian vaccine
+476,VECTOR vaccine
+477,Besremi
+478,LY-CoV555
+479,LY3819253
+480,LY3832479
+481,"Immunoglobulin G1, anti-(Zaire ebolavirus glycoprotein) (human monoclonal REGN3471 gamma1-chain), disulfide with human monoclonal REGN3471 kappa-chain, dimer"
+482,"Immunoglobulin G1, anti-(Zaire ebolavirus glycoprotein) (human monoclonal REGN3479 gamma1-chain), disulfide with human monoclonal REGN3479 kappa-chain, dimer"
+483,"Immunoglobulin G1, anti-(Zaire ebolavirus glycoprotein) (human monoclonal REGN3470 gamma1-chain), disulfide with human monoclonal REGN3470 kappa-chain, dimer"
+484,ALN-GO1
+485,Danyelza
+486,naxitamab-gqgk
+487,ACE-011
+488,MK-7962-020
+489,AK002
+490,VLA2001
+491,VLA2101
+492,LY3002813
+493,Amondys 45
+494,SRP-4045
+495,QazVac
+496,Sclerosing Solutions
+497,Oscillo
+498,acetylsalicylic acid and metoclopramide
+499,Edinburgh University Solution Of Lime
+500,abortion pill
+501,antimycobacterial agent
+502,antimycobacterial drug
+503,Activated charcoal
+504,"Carbon, Activated"
+505,"Charcoal, Activated"
+506,Medicinal carbon
+507,KRG
+508,hongsam
+509,Korean red ginseng
+510,GTN
+511,glyceryl trinitrate
+512,medical nitroglycerin
+513,nitroglycerin (medication)
+514,pharmaceutical nitroglycerin
+515,Abecma
+516,bb2121
+517,CIGB-66
+518,IPP-201101
+519,CAD106
+520,"Receptor, interferon α/β (human isoform p40 precursor)"
+521,ME-503
+522,mistletoe lectin-I
+523,rViscumin
+524,toxin ML-I
+525,rismorelin porcine
+526,gadolinium xanthan gum complex
+527,RX-0201
+528,RX-201
+529,BMS-200980
+530,SUN 9216
+531,SUN-9216
+532,CJC 1134
+533,8-190-Somatotropin (swine clone pPGH-1)
+534,ShK-186
+535,NOX-E36
+536,(34-L-glutamine)pancreatic hormone
+537,26-L-alaninelymphokine MIP 1alpha (human clone pAT464 macrophage inflammatory)
+538,ECI301
+539,d(P-Thio)(C-T-C-T-C-G-C-A-C-C-C-A-T-C-T-C-T-C-T-C-C-T-T-C-T)-DNA
+540,GEM91
+541,ACC-001
+542,Axokine
+543,36-L-Aspartic acid-141-L-serineinterleukin 1alpha (human clone p10A)
+544,NOX-H94
+545,Longidaze
+546,"antihemophilic factor (recombinant), glycopegylated-exei"
+547,Esperoct
+548,N8-GP
+549,(88-Arginine)interleukin 2 (human clone pTIL2-21a) (partly glycosylated)
+550,human interleukin-3 (nonglycosylated)
+551,interleukin-3 human (recombinant)
+552,NA-1
+553,ARC1779
+554,butirosin A disulfate dihydrate (80-85%) and butirosin B disulfate dihydrate (15-20%)
+555,CI-642
+556,VivaGel
+557,DiaPep 277
+558,DIAPEP-277
+559,Peptide p277
+560,APT 070
+561,APT-070
+562,APT070
+563,macrophage colony-stimulating factor
+564,Leukoprol
+565,M-CSF
+566,recombinant human interleukin-2
+567,G-CSF
+568,recombinant granulocyte colony-stimulating factor
+569,APL-2
+570,Empaveli
+571,GSK4182136
+572,VIR-7831
+573,Xevudy
+574,plasminogen
+575,"plasminogen, human-tvmh"
+576,Ryplazim
+577,IFN-κ
+578,Gelesis100
+579,Plenity
+580,GSK-2696275
+581,BMN-270
+582,BMN270
+583,DNA (synthetic adeno-associated virus 5 vector BMN 270 human blood-coagulation factor VIII sq variant-specifying)
+584,Roctavian
+585,Valrox
+586,CTX001
+587,exa-cel
+588,allogeneic cultured postnatal thymus-derived tissue
+589,dabocemagene autoficel
+590,Amtagvi
+591,AZD8895/AZD1061
+592,COV2-2130/COV2-2196
+593,Evusheld
+594,tixagevimab/cilgavimab
+595,GZ-402666
+596,Nexviadyme
+597,Joycle
+598,Delstrigo
+599,MK-1439A
+600,β3 adrenergic receptor agonist
+601,β3-adrenergic agonist
+602,β3-adrenoceptor agonist
+603,β3-AR agonist
+604,AVXS-101
+605,onasemnogene abeparvovec-xioi
+606,Zolgensma
+607,SA237
+608,sapelizumab
+609,Elzonris
+610,SL-401
+611,tagraxofusp
+612,Asparlas
+613,calaspargase
+614,calaspargase pegol
+615,EZN-2285
+616,anti-PDCD1 monoclonal antibody IBI308
+617,IBI308
+618,Tyvyt
+619,UB421
+620,phenolsulfonic acid
+621,Tussigon
+622,NKTR-214
+623,RIF
+624,Compound Huangdai
+625,RIF oral arsenic formulation
+626,"(2S)-2-[3-(2-chlorophenoxy)-5-oxo-2H-pyrrol-1-yl]-N-[1-[(2R)-2,3-dihydroxypropyl]pyrazol-3-yl]-4-methylpentanamide"
+627,DS-8201
+628,DS-8201a
+629,Enhertu
+630,fam-trastuzumab deruxtecan
+631,Femodene
+632,Jemperli
+633,Tegsedi
+634,Palforzia
+635,GV-971
+636,GV971
+637,SNMC
+638,CVO
+639,Covid-Organics
+640,birch bark extract
+641,Laviv
+642,RSV vaccine
+643,BAX-111
+644,Veyvondi
+645,Vonvendi
+646,Idefirix
+647,Minjuvi
+648,belantamab mafodotin-blmf
+649,Blenrep
+650,GSK2857916
+651,Hepcludex
+652,Myrcludex B
+653,Gam-COVID-Vac Lyo
+654,Gamaleya Research Institute COVID-19 vaccine candidate
+655,SI-613
+656,Tivdak
+657,GSK 2696274
+658,Libmeldy
+659,"coagulation factor IX (recombinant), glycopegylated"
+660,N9-GP
+661,ARGX-113
+662,efgartigimod alfa-fcab
+663,Vyvgart
+664,Trofak
+665,IMGX003
+666,ADI-PEG 20
+667,arginine deiminase pegylated
+668,pegylated arginine deiminase
+669,IMCgp100
+670,Kimmtrak
+671,tebentafusp-tebn
+672,MIPD
+673,Model-Informed Precision Dosing
+674,LY-CoV1404
+675,LY3853113
+676,BI 655130
+677,Spevigo
+678,MED-18897
+679,MEDI8897
+680,BTCT4465A
+681,RG7828
+682,iron isomaltoside
+683,ALN-65492
+684,Amvuttra
+685,CTV-05
+686,Lactobacillus crispatus CTV-05
+687,Lactobacillus crispatus strain CTV-05
+688,ethoxylated dodecan-1-ol
+689,lauryl alcohol ethoxylate
+690,polyethylene glycol lauryl ether
+691,JNJ-64007957
+692,alkali citrates
+693,alkaline citrate
+694,Daxxify
+695,BoNT
+696,botox
+697,botulinum neurotoxin
+698,gangaria
+699,Elahere
+700,IMGN-853
+701,IMGN853
+702,PL 08081/0060
+703,CIS43LS
+704,VRC-MALMAB0100-00-AB
+705,Zynyz
+706,"cobalt (III) hexaammine, ruthenium (III) hexaammine, chloropentaammine cobalt (III) chloride"
+707,Columvi
+708,RO7082859
+709,"fecal microbiota spores, live-brpk"
+710,SER-109
+711,Vowst
+712,Cofmix
+713,Dr Meyer's Cofmix Cough Syrup
+714,Dr. Meyer's Cough Mix
+715,Epkinly
+716,GEN3013
+717,Elevidys
+718,delandistrogene moxeparvovec-rokl
+719,SRP-9001
+720,undecoylinium chloride-iodine
+721,undecoylium chloride complex with iodine
+722,undecoylium chloride-iodine
+723,virac
+724,Rystiggo
+725,Elrexfio
+726,Veopoz
+727,Izervay
+728,Loqtorzi
+729,5-Methoxy-N
+730,N-dimethyltryptamine benzoate
+731,Intradiscal linezolid
+732,"Leukocyte Interleukin, Injection (LI), Multikine®"
+733,DCR-PHXC
+734,Rivfloza
+735,SRK-015
+736,AMG 133
+737,Lyfgenia
+738,Mifepristone-misoprostol
+739,Pemgarda
+740,ALT-803
+741,Anktiva
+742,N-803
+743,nogapendekin alfa inbakicept-pmln
+744,Lumisight
+745,badger's blood
+746,badgers' blood
+747,Amizil
+748,mood enhancer
+749,Qfitlia
+750,"(5R)-2-[4-(5-chloropyrimidin-2-yl)piperidin-1-yl]-4-{[1-(hydroxymethyl)cyclobutyl]amino}-6,7-dihydro-5H-5λ⁴-thieno[3,2-d]pyrimidin-5-one"
+751,fox's lungs
+752,hierapicra
+753,hickery-pickery
+754,hickory-pickery
+755,higry-pigry
+756,marygold juice
+757,Calendula officinalis juice
+758,flower de luce root juice
+759,juice of flower de luce roots
+760,orris root juice
+761,scurvy-grass juice
+762,spoonwort juice
+763,linctus of fox lungs
+764,lohoch of foxes' lungs
+765,Lohoch è Pulmone Vulpis
+766,Locatelli's Balsam
+767,Lucatellus' Balsam
+768,Balsamum Locatelli
+769,peony root
+770,Paeonia mascula root
+771,Radix peoniae
+772,powder of Haly
+773,Pulvis Hali
+774,Pulvis Haly
+775,Pulvis Haly Abbatis
+776,holy powder
+777,Diasenae
+778,Pulvis diasenae
+779,scabiosa flower water
+780,syrup of gillyflowers
+781,gilliflower syrup
+782,syrup of gilliflowers
+783,syrup of violets
+784,horehound and hyssop syrup
+785,hyssop and horehound syrup
+786,syrup of horehound and hyssop
+787,vinegar syrup
+788,Althaea officinalis syrup
+789,marsh mallow root syrup
+790,marshmallow syrup
+791,syrup of marsh mallows
+792,syrup of Althaea
+793,syrup of buckthorn
+794,water of angelica
+795,Pivekimab sunirine-pvzy
+796,IMGN632
+797,RASONQUE

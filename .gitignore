@@ -1,0 +1,16 @@
+# dependency clone — not ours
+AutomaticFuzzyJoin/
+
+# scratch / test outputs
+out_sample/
+out_wikidata_probe/
+out_wikidata_test/
+out_wikidata_filtertest/
+out_wikidata_parallel_test/
+
+# DBpedia cache (large downloaded dumps)
+cache/
+
+# Python
+__pycache__/
+*.pyc

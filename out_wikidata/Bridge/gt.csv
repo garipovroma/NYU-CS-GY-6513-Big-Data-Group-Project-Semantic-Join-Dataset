@@ -1,0 +1,3280 @@
+id_l,title_l,id_r,title_r
+6,Vondelbrug,0,Bridge 200
+12,Odebridge,1,Oosterdokseilandbrug
+26,Utrechtsebrug,2,Bridge 439
+31,Pont de l'Exposició,3,Puente De La Exposición
+1,Stari Most,4,Mostar bridge
+1,Stari Most,5,"Old bridge with towers, the architectural ensemble"
+1,Stari Most,6,Mostar Köprüsü
+2,"Silk Road Bridge, Ani",7,Ani Bridge
+4,Monnow Bridge,8,Monnow Bridge and Gateway
+4,Monnow Bridge,9,"Monnow Bridge Gate, Monmouth"
+65,Kazarma Mycenaean Bridge,10,Arkadiko bridge
+268,Pulaski Bridge,11,Pulaski Bascule Bridge
+47,Quaibrücke,12,Quai Brücke
+47,Quaibrücke,13,Quaibrucke
+47,Quaibrücke,14,Quaibruecke
+51,Rathausbrücke,15,Rathaus Brücke
+51,Rathausbrücke,16,Rathausbrucke
+51,Rathausbrücke,17,Rathausbrucke Zurich
+51,Rathausbrücke,18,Rathausbrücke Zürich
+51,Rathausbrücke,19,Rathausbruecke
+52,Lekkere Sluis,20,Bridge 59
+52,Lekkere Sluis,21,Lekkeresluis
+58,San Telmo bridge,22,San Telmo Bridge
+60,Red Bridge,23,Rote Brücke
+63,Timo Smeehuijzenbrug,24,Bridge 407
+422,Wiegbrug,25,Bridge 173
+424,Schollenbrug,26,Bridge 340
+430,Sluiscomplex Heumen,27,Heumensluis
+431,Suurhoff Bridge,28,Suurhoffbrug
+37,Mariniersbrug,29,Bridge 272
+38,Pivnichnyi Bridge,30,Northern Bridge
+38,Pivnichnyi Bridge,31,Moskovskyi Bridge
+38,Pivnichnyi Bridge,32,Moskow Bridge
+339,Oostbrug,33,Oostbrug (Rotterdam)
+342,Kees de jongenbrug,34,Bridge 123
+345,Fred G. Redmon Bridge,35,Selah Creek Bridge
+347,Island Bridge,36,Salu tilts
+138,Temse Bridge,37,Temsebrug
+141,Ropsy Chaudron Bridge,38,Pont Ropsy Chaudron
+141,Ropsy Chaudron Bridge,39,Ropsy Chaudronbrug
+145,Oetewalerbrug,40,Bridge 189
+150,Noorderbrug,41,D 20
+768,Stubenbrücke,42,Stubentorbrücke
+96,Uyllanderbrug,43,Bridge 2007
+99,Beulingsluis,44,Bridge 27
+101,Île de Ré bridge,45,Ile de Re bridge
+152,Hilletjesbrug,46,Bridge 125
+156,André van der Louwbrug,47,"André van der Louwbrug, Rotterdam"
+161,Freddy Heinekenbrug,48,Bridge 84
+162,Kasterensbrug,49,Kasterenbrug
+169,Willemsbrug,50,"Willemsbrug, Utrecht"
+169,Willemsbrug,51,Willemsviaduct
+214,Sint Nicolaasbrug,52,Bridge 306
+215,River Kwai bridge,53,Bridge on river Kwai
+222,Nieuwe IJsselbrug,54,Brug Katerveer II
+222,Nieuwe IJsselbrug,55,Katerveerbrug
+201,Nieuwe Amstelbrug,56,Bridge 101
+201,Nieuwe Amstelbrug,57,Ceintuurbaanbrug
+626,Nescio Bridge,58,Nesciobrug
+637,Akmens tilts,59,October Bridge
+637,Akmens tilts,60,Oktobra tilts
+645,Broom Bridge,61,Broome Bridge
+645,Broom Bridge,62,Brougham Bridge
+645,Broom Bridge,63,Quaternion Bridge
+272,Trambrug (Schipluiden),64,Trambrug
+272,Trambrug (Schipluiden),65,Trambrug Schipluiden
+270,Les Ferreres Aqueduct,66,Aqüeducte de les Ferreres
+270,Les Ferreres Aqueduct,67,Pont de les Ferreres
+508,Ponte San Michele,68,Ponte Rothlisberger
+514,Mes Bridge,69,Mes Köprüsü
+202,Deutschherrn bridge,70,Deutschherrnbrücke
+202,Deutschherrn bridge,71,Deutschherrnbruecke
+204,Alconétar Bridge,72,Alconetar Bridge
+208,Bridge at Oinoanda,73,Urluca Bridge
+210,Ravning Bridge,74,Ravninge Bridge
+171,Marie-Elisabeth-Lüders-Steg,75,Jakob Mierscheidt Bridge
+173,cable ferry,76,punt
+173,cable ferry,77,chain ferry
+173,cable ferry,78,floating bridge
+173,cable ferry,79,swing ferry
+283,Vierwindstrekenbrug,80,Bridge 381
+284,Hogesluis,81,Bridge 246
+74,General Ion Dragalina Bridge,82,Stephan the Great Bridge
+75,Garibaldi Bridge,83,Giuseppe Garibaldi Bridge
+79,Pont Serme,84,Pons Selinus
+79,Pont Serme,85,Pons Septimus
+80,Pont de Vessy,86,Bridge over the Arve river
+85,Walkway over the Hudson,87,Poughkeepsie Bridge
+348,Torontobrug,88,Bridge 350
+857,Third Bridge,89,Bridge Darcy Castelo de Mendonca
+861,Pierre Marchant Bridge,90,Klein Eilandbrug
+861,Pierre Marchant Bridge,91,Pierre Marchantbrug
+861,Pierre Marchant Bridge,92,Pont de la Petite Île
+861,Pierre Marchant Bridge,93,Pont Pierre Marchant
+867,Torensluis,94,Bridge 9
+872,Cureghem Bridge,95,Kuregembrug
+872,Cureghem Bridge,96,Pont de Cureghem
+111,Ir. B. Bijvoetbrug,97,Bridge 229
+112,Duivendrechtsebrug,98,Bridge 1267
+120,Wadi Araba Crossing,99,Wadi Araba crossing
+120,Wadi Araba Crossing,100,Yitzhak Rabin Crossing
+123,Baliqiao,101,Bali Bridge
+327,Jan Schaeferbrug,102,Bridge 2000
+327,Jan Schaeferbrug,103,Javabrug
+337,Bullebaksluis,104,Bridge 160
+337,Bullebaksluis,105,Bullebakssluis
+1014,"Brug 326, Nieuwe Nieuwe Brug",106,Nieuwe Nieuwe Brug
+1018,Teichmann Bridge,107,Pont Teichmann
+1018,Teichmann Bridge,108,Teichmannbrug
+456,Rotterdammerbrug,109,Bridge 150
+456,Rotterdammerbrug,110,Rotterdamsche Brug
+461,Kolksluis,111,Bridge 302
+464,John S. Thompsonbrug,112,John S. Thompson Bridge
+469,Đa Krông Bridge,113,Dakrong Bridge
+470,Kabouterbrug,114,Bridge 360
+470,Kabouterbrug,115,Brug 360
+470,Kabouterbrug,116,Theophile de Bockbrug
+473,Jordan River Crossing,117,Sheikh Hussein Bridge
+706,Benno Premselabrug,118,Bridge 2005
+174,Mainbrücke Ginsheim-Gustavsburg,119,Eisenbahnbrücke Hochheim
+174,Mainbrücke Ginsheim-Gustavsburg,120,Kostheimer Brücke
+309,El Alamillo bridge,121,El Alamillo Bridge and Viaduct
+314,Hercilio Luz Bridge,122,Hercílio Luz Bridge
+319,Saudi–Egypt Causeway,123,King Salman Bridge
+518,Stone Bridge in Skopje,124,Kamen Most
+518,Stone Bridge in Skopje,125,Fatih Sultan Mehmet Köprüsü
+527,Severn Bridge,126,"Severn Bridge And Aust Viaduct, First Severn Crossing"
+320,Isabel II Bridge,127,Puente de Isabeal II
+320,Isabel II Bridge,128,Puente de Triana
+185,Kamper bridge,129,Bridge 285
+191,Raampoort,130,Bridge 165
+191,Raampoort,131,Raampoortbrug
+193,Aldo van Eyckbrug,132,Bridge 413
+193,Aldo van Eyckbrug,133,Stadionbrug
+196,Overtoomse Sluis,134,Bridge 199
+750,Pont de la Porte de Flandre - Brug van de Vlaamse Poort,135,Brug van de Vlaamse Poort
+750,Pont de la Porte de Flandre - Brug van de Vlaamse Poort,136,Pont de la Porte de Flandre
+92,Taipei Bridge,137,Taipei Great Bridge
+228,Rosa Overbeek Bridge,138,Bridge 121
+229,St. George Island Bridge,139,Bryant Patton Memorial Bridge
+232,Hortusbrug,140,Bridge 239
+237,Amsterdam bridge,141,Brug 54P
+603,Zemlyanoy Bridge,142,Ground Bridge
+608,Inya Bridge,143,Ininsky most
+611,Kaluga Stone brige,144,Kamenny most
+618,Kimry Bridge,145,Kimrsky bridge
+649,Kommunalny bridge,146,Kommunalny bridge (Krasnoyarsk)
+659,Tret`yakovskij bridge,147,Luzhkov bridge
+659,Tret`yakovskij bridge,148,Luzhkov most
+659,Tret`yakovskij bridge,149,Tret`yakovskij most
+981,Preobrazhenskyi bridges,150,Preobrazhenskoho bridges
+1025,Novoarbatsky Bridge,151,New Arbat Bridge
+708,The Helix Bridge,152,Helix Bridge
+719,Maas bridge at Wezet,153,Bridge at Visé (N618)
+721,Dr. Samuel de Ranitzbrug,154,Bridge 187
+721,Dr. Samuel de Ranitzbrug,155,Spinozabrug
+445,Mumbai Trans Harbour Link,156,Mumbai Trans Harbour Link (MTHL)
+445,Mumbai Trans Harbour Link,157,Sewri-Nhava Sheva Trans Harbour Link
+446,Mahatma Gandhi Setu,158,Gandhi Setu
+446,Mahatma Gandhi Setu,159,Ganga Setu
+875,Ramspol Bridge,160,Ramspolbridge
+875,Ramspol Bridge,161,Ramspolbrug
+877,Kattenslootbrug,162,Bridge 155
+878,De Meernbrug,163,Meernbrug
+889,Pont de Saint-Cloud,164,pont de Saint-Cloud
+576,P.L. Kramerbrug,165,Bridge 400
+579,Beltbrug,166,Bridge 324
+780,Jisr ed Damiye,167,Damia Bridge
+780,Jisr ed Damiye,168,Gesher Adam
+780,Jisr ed Damiye,169,Jordan West Bank border crossing #1484
+793,Thanh Trì Bridge,170,Thanh Tri Bridge
+362,Ryōgoku Bridge,171,Ryogoku Bridge
+362,Ryōgoku Bridge,172,Ryōgoku-bashi
+500,Sanjō Ōhashi Bridge,173,Sanjō Ōhashi
+507,Písek Stone Bridge,174,Pisek Stone Bridge
+950,Zaagpoortbrug,175,Bridge 161
+950,Zaagpoortbrug,176,Zaagpoort
+958,Nieuwe Brug,177,Bridge 303
+399,Floating bridge of Sevilla,178,Floating bridge
+399,Floating bridge of Sevilla,179,Puente de barcas
+405,Arenal Bridge,180,Puente de El Arenal
+406,puente del Barrio,181,puente de la Alberca
+695,Jesus Lock,182,Jesus Green Lock And Bridge
+1039,King Abdullah Bridge,183,30
+1039,King Abdullah Bridge,184,Jordan West Bank border crossing #1492
+537,Hsinbyushin Bridge,185,Sin Phyu Shin Bridge
+290,Pol Siah,186,Siah Bridge
+290,Pol Siah,187,Siyah Bridge
+290,Pol Siah,188,Pol Siyah
+294,Altıgöz Bridge,189,Altıgöz Köprüsü
+297,Alquife mines,190,Marquesado mines
+297,Alquife mines,191,Minas del Marquesado
+300,Koyun Baba Bridge,192,Koyunbaba Bridge
+305,Babaeski Bridge,193,Murad IV Bridge
+305,Babaeski Bridge,194,Babaeski Köprüsü
+306,Uzunköprü Bridge,195,Uzun Köprü
+673,Iron Bridge,196,Semigallia Bridge
+678,General Serrador Bridge,197,Puente General Serrador
+683,Nicolás Avellaneda Bridge,198,New Nicolas Avellaneda Bridge
+683,Nicolás Avellaneda Bridge,199,Puente Nicolas Avellaneda
+833,Requejo Bridge,200,Pino's Bridge
+1052,La Linda International Bridge,201,Hallie Stillwell Memorial Bridge
+1053,La Constitución de 1812 Bridge,202,La Pepa Bridge
+1507,Lady Wimborne Bridge,203,Lady Wimborne's Bridge
+1516,Reconciliation Bridge,204,Langevin Bridge
+1527,Lewis and Clark Bridge,205,Missouri River Bridge
+1527,Lewis and Clark Bridge,206,Site No. 24RV438
+1527,Lewis and Clark Bridge,207,Wolf Point Bridge
+1390,Kellams Bridge,208,Little Equinunk Bridge
+1399,Louise Bridge,209,Hillhurst Bridge
+2068,MacArthur Causeway,210,County Causeway
+2070,Macombs Dam Bridge,211,Macomb's Dam Bridge
+2076,"Mahanadi Bridge, Boudh",212,Kiakata Bridge
+2084,Martyrs Bridge,213,Shuhada bridge
+2086,Maribyrnong River Viaduct,214,Quarter Mile Bridge
+2087,Rosie Hackett Bridge,215,Marlborough Street Bridge
+2805,Maruyama Dam,216,Maruyama-damu
+364,Mauricio Báez Bridge,217,Mauricio Baez Bridge
+373,Shuangpao Bridge,218,Shuangpaoqiao
+376,Mill Bridge,219,Mill Bridge (Pennsylvania)
+376,Mill Bridge,220,"Mill Bridge, Pennsylvania"
+384,Morell Bridge,221,Anderson Street Bridge
+387,Mueller Bridge,222,AA03-65-001; Bridge at McAlister Crossing
+393,Murrumbidgee River Railway Bridge,223,Murrumbidgee River Rail Bridge
+921,Naval Academy Bridge,224,Severn River Bridge
+925,New Bedford – Fairhaven Bridge,225,New Bedford-Fairhaven Bridge
+933,Jisr Jindas,226,Baibars Bridge
+935,Nivedita Setu,227,Second Vivekananda Bridge
+543,Old Alton Bridge,228,Goatman's Bridge
+543,Old Alton Bridge,229,Copper Canyon Road Bridge
+550,Over Bridge,230,Telford's Bridge
+559,Paul's Bridge,231,Neponset Valley Parkway Bridge
+563,Taylor Bridge,232,Peace River Bridge
+571,Petras Vileišis Bridge,233,P. Vileišio tiltas
+571,Petras Vileišis Bridge,234,Vilijampolė Bridge
+1823,Bac de Roda Bridge,235,Calatrava Bridge
+1826,Pont Biais,236,Biais bridge
+1827,Boieldieu Bridge,237,Pont Boieldieu
+1106,Fifth Bridge of Béja,238,Pont Cinquième de Béja
+1238,Henri Konan Bédié Bridge,239,Henri Konan Bedie Bridge
+1251,Lachapelle Bridge,240,Cartierville Bridge
+1125,Léopold-Sédar-Senghor bridge,241,Leopold-Sedar-Senghor bridge
+1127,Marie-Thérèse Bridge,242,Marie-Therese Bridge
+1131,Matilda Bridge,243,Pont Mathilde
+3272,Paper Bridge,244,Cau Giay
+3272,Paper Bridge,245,Giay Bridge
+2690,Trang Tien Bridge,246,Cau Trang Tien
+2691,Tiên Sơn Bridge,247,Tuyen Son Bridge
+2693,Yen Bai Bridge,248,"bridge in Yen Bai, Vietnam"
+2699,Duong River Bridge,249,Duong Bridge
+2714,Vo Nguyen Giap Bridge,250,Rao 2 Bridge
+2391,The Bridge of Siadanshui River,251,Ē-tām-tsuí-kh Railway Bridge
+2391,The Bridge of Siadanshui River,252,Kaoping River Railway Bridge
+2391,The Bridge of Siadanshui River,253,Lower Danshui River Railway Bridge
+2391,The Bridge of Siadanshui River,254,Lower Tamsui River Railway Bridge
+2391,The Bridge of Siadanshui River,255,Old Railway Bridge Across Kaoping River
+2391,The Bridge of Siadanshui River,256,Shimo Tansui-kei Railway Bridge
+2391,The Bridge of Siadanshui River,257,Siadanshui River Railway Bridge
+2394,Zhongzheng Bridge,258,Kawabata Bridge
+2398,Bazi Bridge,259,Ancient Bridges of Shaoxing
+2400,Bajiang River Bridge Remnants,260,Bajiang River Bridge
+1137,Médéric Martin Bridge,261,Mederic Martin Bridge
+1145,Paul Lamarche bridge,262,Pont Paul-Lamarche
+1800,Pont Viau,263,Ahuntsic Bridge
+1801,Pont Vieux de Cluses,264,Vieux Bridge
+1806,Vushtrri Stone Bridge,265,"Stone Bridge, Vushtrri"
+1806,Vushtrri Stone Bridge,266,Ura e Gurit (Vushtrri)
+1806,Vushtrri Stone Bridge,267,Ura e Gurit në Vushtrri
+1806,Vushtrri Stone Bridge,268,Stone Bridge (Vushtrri)
+1806,Vushtrri Stone Bridge,269,Stone Bridge Vushtrri
+1806,Vushtrri Stone Bridge,270,Vojinović Bridge
+1338,Asnières Bridge,271,pont d'Asnières
+1342,Hastière-Lavaux bridge,272,Hastiere bridge
+1345,Pont d'Issy,273,pont d'Issy-les-Moulineaux
+1408,Puente de Boyacá,274,Puente de Boyaca
+1411,Chagoua Bridge,275,Bridge of Chagoua
+899,Anna of Saxony Bridge,276,Bridge 383
+899,Anna of Saxony Bridge,277,Landlustbrug
+903,Eenhoornsluis,278,Bridge 313
+1374,Pont de Suresnes,279,pont de Suresnes
+1375,place Jan-Karski,280,place T/10
+1375,place Jan-Karski,281,voie T/10
+1376,Kinkerbrug,282,Bridge 266
+1377,Podilskyi Bridge,283,Podilsko-Voskresensky Bridge
+1068,Pont de Rennes,284,Pont de Rennes Bridge
+1068,Pont de Rennes,285,Pont de Rennes Pedestrian Bridge
+1068,Pont de Rennes,286,Rennes Bridge
+1073,Ponte Velha,287,Ponte de Padastros
+1073,Ponte Velha,288,Ponte Velha de Padastros
+1255,Ponte de Cavez do Rio Tâmega,289,Cavez Bridge
+1255,Ponte de Cavez do Rio Tâmega,290,Ponte de Cavez
+1257,Ponte de Cavalos,291,Ponte de Porto de Cavalos
+1260,Ponte de Mértola,292,Ponte Branca
+1260,Ponte de Mértola,293,Torre do Rio
+1266,Ponte de Vilela,294,Ponte medieval de Vilela
+1266,Ponte de Vilela,295,Vilela medieval bridge
+1268,Ponte do Castelo,296,Ponte do Castelo do Mau Vizinho
+1277,Portland Park Bridge,297,South Branch Goose River Bridge
+1281,Prebends Bridge,298,Prebend's Bridge
+1752,Puente de España,299,Bridge of Spain
+1753,Puente de la Pólvora,300,Puente de la Polvora
+1758,Qarah Su Bridge,301,Kara Su Bridge
+1759,Qingzhou Bridge,302,Qingzhou Min River Bridge
+1759,Qingzhou Bridge,303,Qingzhou Minjiang Bridge
+1481,Rector Road Bridge,304,Rector Road Bridge at Clear Creek
+1486,Rikers Island Bridge,305,Francis R Buono Memorial Bridge
+1486,Rikers Island Bridge,306,Francis R. Buono Bridge
+1486,Rikers Island Bridge,307,Francis R. Buono Memorial Bridge
+1491,Boško Perošević Bridge,308,Road–Railway Bridge
+1496,Sultan Ismail Bridge,309,Muar Bridge
+4358,Diping Wind-Rain Bridge,310,Diping Wind and Rain Bridge
+4360,Shouchang Bridge,311,Ancient Bridges of Deqing
+4363,Dawang Bridge,312,Dawangqiao
+4369,baroque bridge in Náměšť nad Oslavou,313,baroque bridge (Náměšť nad Oslavou)
+4369,baroque bridge in Náměšť nad Oslavou,314,Náměšť nad Oslavou bridge
+4371,Zhongxiao Bridge,315,Chunghsiao Bridge
+4371,Zhongxiao Bridge,316,Jhongsiao Bridge
+3403,Broken Bridge,317,Duanqiao
+3403,Broken Bridge,318,Duan Bridge
+3403,Broken Bridge,319,Duan Qiao
+3403,Broken Bridge,320,Tuan Chiao
+3403,Broken Bridge,321,Tuan-chiao
+3409,Zhengqi Bridge,322,Chengchi Bridge
+3409,Zhengqi Bridge,323,Jhengci Bridge
+3419,Danjiang Bridge,324,Tamkang Bridge
+4349,Yamabiko Bridge,325,Yamabiko-ohashi Bridge
+1025,Novoarbatsky Bridge,326,Novoarbatskiy Bridge
+238,New Bridge,327,"New Bridge, Barnaul"
+249,Pavlovsky pontoon bridge,328,Pavlovo bridge
+260,Big Smolensky Bridge,329,the bridge across the Neva in Kollontai street
+739,Starorublyovsky Bridge,330,Staryy Rublevsky bridge
+1085,8 November Bridge,331,Pont 8 Novembre
+1087,Ponte pênsil D. Maria II,332,Dona Maria II Bridge
+1089,Adži-paša's bridge,333,Old Bridge over the Ribnica
+1416,Pont de Chatou,334,pont de Chatou
+1422,Courbevoie Bridge,335,pont de Courbevoie
+1212,Foresthill Bridge,336,Auburn Bridge
+1212,Foresthill Bridge,337,Auburn-Foresthill Bridge
+1213,Pont de Gennevilliers,338,pont de Gennevilliers
+2129,Namêche bridge,339,Nameche bridge
+2223,Rouillon bridge,340,Godinne bridge
+1306,Bridge of Taiwan,341,Bridge of Unity
+1306,Bridge of Taiwan,342,Taiwan Bridge
+1950,Chaudière Bridge,343,Chaudiere Bridge
+3425,Przemysł I bridge,344,Przemysł I bridge in Poznań
+3427,Retmański Bridge in Kraków,345,Retmański Bridge
+3429,General August Emil Fieldorf Bridge,346,Siechnice-Łany Bridge
+3431,Siennicki bridge (Gdansk),347,Breitenbach Brücke
+3295,Bridge in Stany,348,Bicycle bridge in Stany
+3295,Bridge in Stany,349,Railway bridge in Stany
+3456,Łazienkowski Bridge,350,Łazienkowski Bridge in Warsaw
+3456,Łazienkowski Bridge,351,"Łazienkowski Bridge, Warsaw"
+4160,Binh Loi Railway Bridge,352,Binh Loi Bridge
+4170,Kulosaari bridge,353,Kulosaarensilta
+4171,Lauttasaari Bridge,354,Lauttasaaren silta
+4174,Tuomiokirkkosilta,355,Dombron
+846,Nikoloz Baratashvili Bridge,356,Baratashvili Bridge
+847,Barra Bridge,357,Bridge of Praia da Barra
+854,Bintry Watermill,358,Bintry Mill Including Bridge And Millers House
+1175,Blackfriars Bridge,359,"River Irwell, Blackfriars Street Bridge"
+985,Candaba Viaduct,360,Pulilan–Apalit Bridge
+989,Caracău Viaduct,361,Caracău bridge
+990,Cauvery Bridge,362,Kaveri palam
+995,Maha Chesadabodindranusorn Bridge,363,Chao Phraya River-crossing bridge
+1000,Chollerford Bridge,364,Chollerford Bridge Over River North Tyne
+1000,Chollerford Bridge,365,"Chollerford Bridge, with abutments of previous bridge"
+1004,Gordie Howe Bridge,366,Circle Drive South Bridge
+1009,Clifton Aqueduct,367,"Clifton Aqueduct  Manchester Bolton And Bury Canal Clifton Aqueduct, That Part In Swinton And Pendlebury"
+1011,Clopton Bridge,368,Clopton Bridge And Attached Former Toll House
+1616,Cogglesford Mill,369,Coggesford Mill
+1616,Cogglesford Mill,370,Coggesford Mill and Mill Race and Bridge
+1621,Cross Bay Link,371,"Cross Bay Link, Tseung Kwan O"
+1624,Cáhuil Bridge,372,Cahuil Bridge
+1629,Datuk Patinggi Haji Abdul Rahman Bridge,373,Jambatan Datuk Patinggi Haji Abdul Rahman
+1629,Datuk Patinggi Haji Abdul Rahman Bridge,374,New Satok Bridge
+1638,Dragon River Bridge,375,Dragon Bridge
+1784,Eglinton Tournament Bridge,376,"Irvine, Eglinton Country Park, Lugton Water, Tournament Bridge"
+1788,"Elphinstone Bridge, Chennai",377,The bridge that connected North Madras with the South
+1792,Envigado bridge,378,Los Fundadores Bridge
+2049,Fink-Type Truss Bridge,379,Fink Through-Truss Bridge
+2454,Pont de la place de la Justice - Gerechtspleinbrug,380,Brug van het Gerechtsplein
+2454,Pont de la place de la Justice - Gerechtspleinbrug,381,Gerechtspleinbrug
+2454,Pont de la place de la Justice - Gerechtspleinbrug,382,Pont de la place de la Justice
+2458,Pont du Germoir - Mouterijbrug,383,Mouterijbrug
+2458,Pont du Germoir - Mouterijbrug,384,Pont de la rue du Germoir
+2458,Pont du Germoir - Mouterijbrug,385,Pont du Germoir
+2461,Pupin Bridge,386,Zemun-Borča Bridge
+1579,Devil's Bridge,387,Saint Anthony bridge
+1586,Mont Blanc Bridge,388,Pont du Mont-Blanc
+3052,Aqüeducte de Pineda,389,Can Cua Aqueduct
+3060,Pont d'Aragó,390,Puente de Aragón
+3061,Pont d'Esplugues,391,Pont d'Espluga
+3789,Pont de la Lleura,392,Pont de l'Heura
+3804,Pont del Monestir,393,Pont de Gerri
+1712,Bullebak,394,Bridge 149
+1715,Varkenssluis,395,Bridge 204
+1716,Diaconessen Bridge,396,Bridge 454
+1717,Hradní lávka,397,lávka Unie
+1720,Jirásek Bridge,398,Jiráskův most
+1721,Lochkov Bridge,399,Lochkovský most
+1727,Bridge of General Chábera,400,Most Generála Chábery
+1729,Gdud 22 Bridge,401,Gesher Gdud 22
+1731,Dvorce Bridge,402,Dvorecký Bridge
+1741,Arslanagić Bridge,403,Arslanagića Ćuprija
+1741,Arslanagić Bridge,404,Arslanagića Most
+1741,Arslanagić Bridge,405,Arslanağa Köprüsü
+1747,Hale Boggs Memorial Bridge,406,Luling Bridge
+1747,Hale Boggs Memorial Bridge,407,Luling-Destrehan Bridge
+1565,Cherkasy Dam,408,Cherkaska damba
+1565,Cherkasy Dam,409,Cherkasy Bridge
+2294,bridge over the Dourdou,410,roman bridge over the Dourdou river
+2299,Greffeil Bridge,411,Bridge over the Lauquet
+2307,Pont tournant de la Grange-aux-Belles,412,pont de la Grange aux Belles
+2307,Pont tournant de la Grange-aux-Belles,413,"pont Hélène Duc, Paris"
+2307,Pont tournant de la Grange-aux-Belles,414,pont tournant de la Grange aux Belles
+2310,Pont Éric-Tabarly,415,Pont Eric-Tabarly
+2783,Krijtbergsluis,416,Bridge 3
+2784,Juárez–Lincoln International Bridge,417,Bridge #2
+2784,Juárez–Lincoln International Bridge,418,Bridge number 2
+2784,Juárez–Lincoln International Bridge,419,Juarez-Lincoln International Bridge
+2784,Juárez–Lincoln International Bridge,420,Puente #2
+2784,Juárez–Lincoln International Bridge,421,Puente Juárez-Lincoln
+2784,Juárez–Lincoln International Bridge,422,Puente numero 2
+2469,Talmadge Memorial Bridge,423,Eugene Talmadge Memorial Bridge
+2469,Talmadge Memorial Bridge,424,Savannah Bridge
+1683,Rutherglen Bridge,425,Shawfield Bridge
+1684,Río Cruces Bridge,426,Rio Cruces Bridge
+2138,Seán Heuston Bridge,427,Sean Heuston Bridge
+2147,Shoreham Tollbridge,428,Old Shoreham Bridge
+2150,Slade's Ferry Bridge,429,Slades Ferry Bridge
+2162,St. Peter's Bridge,430,Ambrož Bridge
+1147,Stone Arch Bridge,431,"Stone Arch Bridge, Starrucca Creek"
+1149,Vimy Memorial Bridge,432,Strandherd-Armstrong Bridge
+1157,Sungai Johor Bridge,433,Jambatan Sungai Johor
+1174,Atlantic Bridge,434,Third Bridge over Panama Canal
+2269,Thuận Phước Bridge,435,Thuan Phuoc Bridge
+2273,Tongji Bridge,436,"Tongji Bridge, Yuyao"
+2277,Traffic Bridge (1907),437,3rd Avenue Bridge
+2277,Traffic Bridge (1907),438,19th Street Bridge
+2279,Rambler Channel Bridge,439,Tsing Lai Bridge
+2282,"Union Mills, Burnham Overy",440,Watermill With Tower Windmill And Including Mill Bridge Attached To West Of Mill House
+1997,Oscar's Bridge,441,King Oscar's Bridge
+1997,Oscar's Bridge,442,Kung Oscars bro
+1997,Oscar's Bridge,443,Oscarsbron
+2642,San Pablo Bridge,444,San Pablo Bridge (Cuenca)
+2656,Thomas Viaduct,445,Latrobe's Folly
+2656,Thomas Viaduct,446,Thomas Viaduct Railroad Bridge
+2656,Thomas Viaduct,447,"Thomas Viaduct, Baltimore & Ohio Railroad"
+2657,Viaduct in Grzegórzki,448,Grzegorzki Viaduct
+2518,Saint Clement Bridge,449,Sankt Clemens Bro
+2520,Alves Lima bridge,450,Ponte Pênsil Alves Lima
+2530,Ponte da Carvalha (Sertã),451,Ponte da Carvalha
+2050,Finn Bridge,452,Annaghmullin Bridge
+2053,Forest Route 157–Tamarack River Bridge,453,San Souci Bridge
+2054,Merikoski Bridges,454,Merikosken sillat
+2054,Merikoski Bridges,455,Tuira Bridges
+2054,Merikoski Bridges,456,Tuiran sillat
+1834,Passarel·la de la Ciutat Jardí,457,GFRP Lleida Pedestrian Bridge
+1834,Passarel·la de la Ciutat Jardí,458,Lleida Footbridge
+1834,Passarel·la de la Ciutat Jardí,459,Passarel·la d'Onze de Setembre
+1838,Digha–Sonpur Bridge,460,Ganga Railroad Bridge
+1841,Gaoliang Bridge,461,Gaoliangqiao
+1847,George Westinghouse Bridge,462,Westinghouse Bridge
+1851,Turners Falls–Gill Bridge,463,Gill–Montague Bridge
+2589,Band-e Amir Dam,464,Band-e Amir
+2591,Gray's Ferry Bridge,465,Grays Ferry Bridge
+2605,Santa Ifigênia Bridge,466,Santa Ifigenia Bridge
+1644,Karim Khan Zand Bridge,467,Pol-e Karim Khan-e Zand
+1648,Hawkesworth Bridge,468,Hawksworth Bridge
+1653,Lashkar Bridge,469,Band-e Lashgar
+1653,Lashkar Bridge,470,Band-e Lashkar
+1653,Lashkar Bridge,471,Lashgar Bridge
+1653,Lashkar Bridge,472,Pol-e Band-e Lashgar
+1653,Lashkar Bridge,473,Pol-e Band-e Lashkar
+1653,Lashkar Bridge,474,Pol-e Lashgar
+1653,Lashkar Bridge,475,Pol-e Lashkar
+1654,Khoda Afarin Dam (Shushtar),476,Mahi Bazan Dam
+1459,Highbridge,477,"Spean Bridge, General Wade's High Bridge"
+1460,Old Highland Park Bridge,478,1902 Highland Park Bridge
+1464,Krúsrak,479,Akkerwinde Bridge
+1467,Kashkan Bridge,480,Kashgan Bridge
+2739,Homestead Grays Bridge,481,Homestead High Level Bridge
+2744,Qeshlaq Bridge,482,Gheshlagh Bridge
+2717,Kakareza Bridge,483,Shapuri Bridge (Kakareza)
+1919,Astiñene bridge,484,Egia bridge
+1919,Astiñene bridge,485,Loiola bridge
+1970,Kassuende Bridge,486,Ponte Kassuende
+1999,Kuldīga vaulted bridge,487,Kuldīga Brick Bridge
+2208,Gajo Bridge,488,Gajo Arch Bridge
+2210,Lotus Flower Bridge and Seven Treasure Bridge,489,"Yeonhwagyo and Chilbogyo Bridge of Bulguksa Temple, Gyeongju"
+2945,Seocheon Bridge,490,Seocheon Bridge (Gyeongju-si)
+2945,Seocheon Bridge,491,Seocheongyo
+2947,Moonlight Bridge,492,Wolyeonggyo
+2947,Moonlight Bridge,493,Woryeonggyo
+2957,Pilies Bridge (Klaipėda),494,Castle Bridge (Klaipėda)
+2321,Qazanchi Bridge,495,Gazanchi bridge
+2321,Qazanchi Bridge,496,Kazanchi Bridge
+2323,Mikhailovsky Bridge,497,Michael Bridge
+2323,Mikhailovsky Bridge,498,Vorontsov Bridge
+2325,Guram Dochanashvili Bridge,499,Chugureti Bridge
+2325,Guram Dochanashvili Bridge,500,Saarbrücken Bridge
+2325,Guram Dochanashvili Bridge,501,Saarbruken Bridge
+2332,Bridge of Poetry,502,Most na poezijata
+2335,Emperor's bridge,503,"Emperor’s bridge, the historical monument"
+2371,Chaliam La 56 bridge,504,Hua Chang bridge
+2477,Old Bridge,505,Mustafa Pasha Bridge
+2908,Viaduc de Busseau-sur-Creuse,506,Busseau Viaduct
+2920,Viaduc de Saint-Chamas,507,Saint-Chamas viaduct
+2921,Saint-Cloud Viaduct,508,Saint-Cloud Motorway Bridge
+2921,Saint-Cloud Viaduct,509,Viaduc de Saint-Cloud
+2312,viaduc de la Côtière,510,viaduc de la Cotiere
+3044,old bridge upon Vègre,511,old bridge upon Vegre
+2542,Verkhny Lebyazhy Bridge,512,Upper Swan Bridge
+2552,Borovoy Bridge,513,Borovoi Bridge
+2555,Novo-kamenniy Bridge,514,Novokamenny Bridge
+2898,Dock Bridge,515,Dock Bridge (Kronstadt)
+2902,Oakhill Down Lock and Bridge,516,Oakhill Down Lock
+2903,Bedwyn Church Lock,517,Church Lock And Accommodation Bridge
+2761,Ibër Bridge,518,Ibar Bridge
+2761,Ibër Bridge,519,Mitrovica Bridge
+3528,Phoenix-ohashi Bridge,520,Phoenix Ohashi
+3528,Phoenix-ohashi Bridge,521,Phoenix ōhashi
+3528,Phoenix-ohashi Bridge,522,Phoenix Ohashi Bridge
+3528,Phoenix-ohashi Bridge,523,Phoenix ōhashi Bridge
+3530,Ichijō Modoribashi,524,Ichijō Modori-bashi
+3530,Ichijō Modoribashi,525,Modori-bashi
+3530,Ichijō Modoribashi,526,Modoribashi
+3531,Ikkoku-bashi bridge,527,Ichikoku Bridge
+3531,Ikkoku-bashi bridge,528,Ikkoku Bridge
+3536,Kamigo Bridge,529,Kamigo-bashi
+3541,Fudō Ōhashi Bridge,530,Fudō Bridge
+3317,Uchinada Bridge,531,Sunset Bridge Uchinada
+4389,Shijō Bridge,532,Shijō Ōhashi
+4823,Ōi Dam,533,Ohi Dam
+4823,Ōi Dam,534,Oi Dam
+4827,Ote Bridge,535,Ote Ohashi
+4827,Ote Bridge,536,Ote Ohashi Bridge
+4830,Ōishi Bridge,537,Ōishi-bashi
+4830,Ōishi Bridge,538,Ōishibashi
+1296,Ojiya Bridge,539,Ojiyaohashi
+1296,Ojiya Bridge,540,Ojiyaohashi Bridge
+1594,Atago Great Bridge,541,Atago ōhashi
+3338,Antonivka Road Bridge,542,Antonivskyi Bridge
+3338,Antonivka Road Bridge,543,Antonovskiy Bridge
+3495,Vinogradovsky bridge,544,Vantovy (Cable-stayed) footbridge
+2767,Burnside's Bridge,545,Rohrback's Bridge
+2768,Loopline Bridge,546,Loop Line Railway (Dublin)
+2928,Ponte Capodarso,547,Capodarso bridge
+2933,Ponte Filippo Maria Visconti,548,Ponte dei Saraceni
+2937,Guglielmo Marconi Bridge,549,Marconi Bridge
+4137,Ponte della Scafa,550,Ponte Tor Boacciana
+4139,Ponte vecchio,551,Ponte dei Cappuccini
+4139,Ponte vecchio,552,Ponte Padre Scopetta
+4144,Ponte del Diavolo,553,Ponte del Diavolo (Cividale del Friuli)
+3465,Bridge of Gabelle,554,Ponte delle Gabelle
+3469,Bridge of Lodi,555,Napoleone Bonaparte Bridge
+3480,Liffey Railway Bridge,556,Liffey Bridge
+3321,Ponte romano di Pietralunga,557,Roman bridge in Pietralunga
+3323,Taro Bridge,558,Ponte sul Taro
+3328,Bridge 183,559,Brug 183
+4619,Old Haydon Bridge,560,Bridge at Haydon Bridge
+4619,Old Haydon Bridge,561,Old Bridge Now Footbridge
+4622,Barrack Street Bridge,562,Beaufort Street Bridge
+4499,Narayani Bridge,563,"Narayani Bridge, Bharatpur"
+4499,Narayani Bridge,564,"Narayani Bridge, Gaindakot"
+4500,Puente Santa Fé,565,Santa Fe Bridge
+4503,Chaoyin Bridge,566,"Chaoyin Bridge, Huzhou"
+4518,Skeiðará Bridge,567,Skeiðarárbrú
+4663,Pont Maurice-Martel,568,Pont Sorel-Tracy
+4881,Pont Frederick-Coburn,569,Frederick-Coburn Bridge
+4882,Pont MacKenzie,570,MacKenzie Bridge
+4836,Concordia Bridge (Matanzas),571,Puente de la Concordia
+4845,Francis I Bridge,572,François Ier Bridge
+2377,Zogu Bridge,573,Mat Bridge
+2786,Šeher-Ćehaja Bridge,574,"Šeher Ćehaja's bridge, the historic monument"
+2791,Bangor Bridge,575,Bangor Is-Coed Bridge
+2791,Bangor Bridge,576,Bangor-is-y-Coed Bridge
+2791,Bangor Bridge,577,Bangor-on-Dee Bridge
+2791,Bangor Bridge,578,Pont Bangor
+2792,Y Bont Fawr,579,Dolgellau Bridge
+2792,Y Bont Fawr,580,Bont Fawr
+2803,Beudekerbrug,581,Bridge 122
+2806,Bridge 604,582,Bananenbrug
+2806,Bridge 604,583,Brug 604
+2531,Ponte de Paço de Mato,584,Ponte da Fontinha
+2536,Ponte de Rodas,585,Bridge of Rodas
+2539,Ponte de São Gonçalo,586,Bridge of Sao Goncalo
+2539,Ponte de São Gonçalo,587,Bridge of São Gonçalo
+2540,Ponte Velha de Silves,588,Silves bridge
+2019,Ponte de Prozelo,589,Ponte do Porto
+2022,Ponte Velha sobre o rio Tua,590,Ponte sobre o rio Tua
+2023,Bridge of Paderne,591,Medieval bridge of Paderne
+2024,Ponte de D. Goimil,592,Ponte românica de Dom Goimil
+2027,Štefanik Bridge,593,Štefánikův most
+2032,Crusell Bridge,594,Crusellbron
+2032,Crusell Bridge,595,Crusellinsilta
+2036,Sundsvall Bridge,596,Sundsvallsbron
+3257,Strängnäs Bridge,597,Strängnäsbron
+2758,Jamuna Bridge,598,Jamuna Multi-Purpose Bridge
+5006,Barker's Bridge,599,MRWA 919
+3154,Warmoesbrug,600,Bridge 22
+3155,Engelschmanbrug,601,Bridge 106
+3155,Engelschmanbrug,602,Niek Engelschmanbrug
+3156,Isa van Eeghenbrug,603,Bridge 30
+3157,Johanna Borskibrug,604,Bridge 41
+3158,Koningssluis,605,Bridge 29
+3159,Aalmoezeniersbrug,606,Bridge 68
+2423,Fatih Bridge,607,Bönce Bridge
+2424,Gazi Mihal Bridge,608,Gazi Mihal Köprüsü
+2431,Pengbu Bridge,609,Second Qiantang River Bridge
+2441,Hurricane-LaVerkin Bridge,610,Hurricane–LaVerkin Bridge
+2615,Polecat Creek Bridge,611,Polecat Creek Masonry Bridge
+2626,Taleyfac Spanish Bridge,612,Taleyfac Tolai Acho
+2633,Aberdeen Channel Bridge,613,Ap Lei Chau Bridge (MTR)
+2633,Aberdeen Channel Bridge,614,Ap Lei Chau MTR Bridge
+2637,Windsor Bridge,615,Old Windsor Bridge
+2640,Dahan Bridge,616,Dahan Bridge (New Taipei)
+2994,Deweyville Swing Bridge,617,Sabine River Bridge/National Bridge Inventory Structure #201760049901001
+3010,Bideford Long Bridge,618,Bideford Bridge Including Parapet Walls and Gates of East Abutment
+3018,"Guangji Bridge, Fenghua",619,Nandu Guangji Bridge
+2679,Elswout great house bridge,620,rijksmonument 339328
+2680,Elswout gatehouse bridge,621,rijksmonument 339362
+2684,Elswout yellow bridge,622,rijksmonument 339352
+2685,Elswout garden folly,623,rijksmonument 339503
+2686,Elswout: bridge over the zanderijvaart at corner Elswout,624,rijksmonument 339520
+2687,Bridge over zanderijvaart,625,rijksmonument 339525
+3650,Minatomirai Bridge,626,Minato Mirai Bridge
+3665,Bridge 8,627,Brug 8
+3665,Bridge 8,628,Huiszittenbrug
+3665,Bridge 8,629,Huiszittensluis
+3160,Makelaarsbruggetje,630,Bridge 105
+3161,Entrepotdoksluis,631,Bridge 80
+2501,Peperbrug,632,Bridge 281
+2502,Scharrebiersluis,633,Bridge 278
+2503,Hildo Kropbrug,634,Bridge 419
+2504,Kindertjesbrug,635,Bridge 420
+2504,Kindertjesbrug,636,Kinderbrug
+2505,Lyceumbrug,637,Bridge 410
+1601,Harimayabashi Bridge,638,Harimaya Bridge
+1602,Shin-Jobu Bridge,639,Shin-Jobu Ohashi
+1607,Shin-Ōhashi Bridge,640,Shin-Ohashi Bridge
+1924,Shin-Urawa Bridge,641,Shin-Urawa-bashi
+1928,Shin Nobi Bridge,642,New Nobi Bridge
+1871,Akebono Bridge,643,Akebono-bashi
+1874,Kiso no Kakehashi,644,Kisonokakehashi
+1860,Eiichi Bridge,645,Eiichi-bashi
+1860,Eiichi Bridge,646,Eiichibashi
+1867,Eitai Bridge,647,Eitai-bashi
+1868,Eshima Ohashi Bridge,648,Eshima Bridge
+1530,Edobashi,649,Edo-bashi
+1550,Yodobashi Bridge,650,Yodobashi
+1551,Kiyosuna Bridge,651,Kiyosuna Ohashi
+1551,Kiyosuna Bridge,652,Kiyosuna Ōhashi
+1553,Watarase Bridge,653,Watarase-bashi
+1554,Shōnan Ōhashi,654,TRUSCO Shōnan Ōhashi Bridge
+1682,Jingu Bashi,655,Harajuku Bridge
+1682,Jingu Bashi,656,Harajuku Cosplay Bridge
+1682,Jingu Bashi,657,Shrine Bridge
+2816,High Bridge,658,Duke Street Bridge
+2816,High Bridge,659,"High Bridge, Reading"
+2823,Andreyevsky road bridge,660,Novoandreyevsky bridge
+2829,Koekjesbrug,661,Bridge 170
+2833,Oude Haagsebrug,662,Bridge 1864
+2834,Paulusbroedersluis,663,Bridge 215
+2844,Bridge 13,664,Brug 13
+2844,Bridge 13,665,Westelijke Toegangsbrug
+3643,Stan Musial Veterans Memorial Bridge,666,Stan Span
+3644,Whitney Young Memorial Bridge,667,East Capitol Street Bridge
+3644,Whitney Young Memorial Bridge,668,Whitney M. Young Jr. Memorial Bridge
+4416,Owensboro Bridge,669,Glover Cary Bridge
+4417,Boulevard Bridge,670,Nickel Bridge
+4424,No. 2 Road Bridge,671,Number 2 Road Bridge
+4425,Lowry Avenue Bridge,672,Lowry Bridge
+4426,Matthew E. Welsh Bridge,673,Matthew Welsh Bridge
+2507,Bridge 232,674,Brug 232
+2507,Bridge 232,675,Hortusplantsoen Bridge
+2507,Bridge 232,676,Johan van Hulst Bridge
+3738,Kleine Oostpoortbrug,677,Little Oostpoortbrug
+5085,Home Farm Bridge,678,"Home Farm Bridge, Hurst Green"
+5087,The Len Bridge,679,Len Bridge
+5087,The Len Bridge,680,"Len Bridge, Mill Street"
+5091,Old Trent Bridge,681,Old Trent Bridge Flood Arches
+5096,Helmsley Bridge,682,Rye Bridge
+5102,Old Swan Bridge,683,Pulborough Bridge
+5105,Newton Flotman Bridge,684,Bridge over River Tas
+5105,Newton Flotman Bridge,685,Newton Flotman old bridge
+5106,Ditchford Bridge and attached causeway,686,Ditchford Bridge
+5107,"Wappenshall canal bridge, Shropshire Union Canal",687,Canal Bridge North West Of Covered Canal Dock Warehouse
+5109,Stottesdon Bridge 1/3 mile (540m) N of Prescott Mill,688,Bridge To North Of Prescott
+5113,Sherburnhouse Bridge,689,"Sherburnhouse Bridge, 15m south-west of C20 roadbridge over the Sherburnhouse Burn"
+5114,Aldin Grange (or Bearpark) Bridge,690,Aldin Grange Bridge
+5114,Aldin Grange (or Bearpark) Bridge,691,Bearpark Bridge
+4115,Bonner Hall Bridge,692,"Bonner Hall Bridge, Regent's Canal"
+4116,Trepponti bridge,693,Trepponti
+4118,Bridge over the Basento river,694,Musmeci bridge
+4118,Bridge over the Basento river,695,"Musmeci, Bridge"
+4118,Bridge over the Basento river,696,جسر موزمشي
+4121,Warkworth Bridge,697,Warkworth Bridge and defensive gateway
+4122,Panters Bridge,698,Panter's Bridge
+4122,Panters Bridge,699,Pontwise Bridge
+4122,Panters Bridge,700,Pontwysebrygge
+4124,Altarnun Old Bridge,701,Altarnun Bridge
+4124,Altarnun Old Bridge,702,"Late medieval to early post-medieval bridge, 55m south east of St Nun's Church"
+4127,Redbrook Incline Bridge,703,"Incline Overbridge, At Ngr 536103 Crossing Border Into Wales"
+4127,Redbrook Incline Bridge,704,Redbrook Incline Bridge Over B4231
+4127,Redbrook Incline Bridge,705,Redbrook Incline Overbridge
+4128,Pont Llanelltyd,706,Llanelltyd Bridge
+4130,New Inn Bridge,707,Dipping Bridge
+4130,New Inn Bridge,708,The Dipping Bridge
+4134,Old Leckwith Bridge,709,Hen Bont Lecwydd
+4134,Old Leckwith Bridge,710,Leckwith Bridge
+4134,Old Leckwith Bridge,711,Leckwith Old Bridge
+3811,"St Asaph Bridge, High Street",712,St Asaph Bridge
+3812,Llawhaden Bridge,713,Llawhaden Bridge And River Bank Wall
+3817,Abergavenny Bridge,714,Usk Bridge
+3817,Abergavenny Bridge,715,Tudor Bridge
+3818,Llandrinio Bridge,716,Llandrinio Bridge (That Part In Forden R.D.)
+3819,Pontypridd Bridge,717,Hen Bont Pontypridd
+3819,Pontypridd Bridge,718,"Old Bridge, Pontypridd"
+3821,Pont Dol-y-moch,719,Pont Dol-y-Moch
+3826,"Bridge, Arbirlot",720,"Arbirlot, Bridge"
+3830,"Bridge, Balmadies House",721,"Balmadies House, Bridge"
+3831,"New Bridge, Ruthven",722,"Ruthven, New Bridge"
+3832,"Bridge, East Adamston",723,"East Adamston, Bridge"
+3833,"Chapel Hill Bridge, Glen Luss",724,"Glen Luss, Chapel Hill Bridge"
+3834,"Pack Bridge, Keithock",725,"Keithock, Pack Bridge"
+3835,Aboyne Bridge,726,"Aboyne Bridge, Bridgeview Road, Aboyne"
+3835,Aboyne Bridge,727,"Aboyne, Bridgeview Road, Aboyne Bridge"
+3836,Don Bridge,728,"Don Bridge, Kintore"
+3836,Don Bridge,729,"Kintore, Don Bridge"
+3837,Blackiemuir Mill Bridge,730,Mill Of Blackiemuir
+4457,"Bridge, Dowall Burn, Shore Road, Cove",731,"Cove, Shore Road, Dowall Burn, Bridge"
+4461,"Barbreck Bridge, Barbreck House",732,"Barbreck House, Barbreck Bridge"
+4464,"Bridge, Fowlis Den",733,"Fowlis Den, Bridge"
+6204,road bridge in Kořenov,734,"Kořenov, bridge main road"
+6206,Liuheng Bridge,735,Qinglongmen Bridge
+6207,Keladighat Bridge,736,Kaligandaki bridge Keladighat
+6207,Keladighat Bridge,737,Keladi Bridge
+6209,Pankrativskyi Bridge,738,Pankratiievskyi Bridge
+6211,Bird Bridge,739,Tseuk Jai Kiu
+6213,Pont del Riu,740,Pont del riu
+6176,Pont Nou de la Fàbrega,741,Pont de la Fàbrega
+6178,Pont de les Caixes (Constantí),742,pont de les Caixes
+6180,Pont de Vilomara,743,Pont gòtic de Vilomara
+6181,Pont del Magarola,744,Antic pont sobre la riera Magarola
+6181,Pont del Magarola,745,Pont de Magarola
+6187,Dordogne Viaduct,746,Souillac Viaduct
+5943,Portitsa Bridge,747,Portitsa bridge
+5944,Pramoritsa Bridge,748,Bridge of Pramoritsa
+4092,Sigüeiro Bridge,749,Sigüeiro Bridge in Santo André da Barciela
+4093,Ponte Taboada,750,Taboada Bridge
+4105,Verde River Sheep Bridge,751,Red Point Sheep Bridge
+3552,Dornheimer Weg bridge,752,Jugendstilbrücke Darmstadt
+3560,Aqüeducte d'en Caixa,753,Horta d'en Caixa i aqüeducte
+3510,Lincoln Road–Pine River Bridge,754,Riverdale Bridge
+3511,Paleis voor Volksvlijtbrug,755,Bridge 248
+3516,Old Hill Place Bridge,756,Old Hill Place Suspension Bridge
+3521,Atharanala,757,Atharnala
+3527,Joep Langebrug,758,Beethovenbrug
+3527,Joep Langebrug,759,Bridge 417
+4561,Bridge 43,760,Brug 43
+4562,Barbiersbrug,761,Bridge 404
+4562,Barbiersbrug,762,Bridge Ferdinand Bolstraat
+4565,Ezelsbrug,763,Bridge 1904
+4566,Bridge 48,764,Brug 48
+4566,Bridge 48,765,Felix Meritisbrug
+4570,Katterug,766,Bridge 1935
+4572,Leidsebrug,767,Bridge 174
+4573,Bridge 265,768,Henriëtte Pimentelbrug
+4573,Bridge 265,769,Brug 265
+4573,Bridge 265,770,Muiderpoortbrug
+3717,Nieuwe-Wercksbrug,771,Bridge 63
+4465,Dippen Bridge,772,"Carradale, Dippen Bridge"
+4465,Dippen Bridge,773,"Dippen Bridge, Carradale"
+4466,"Hafton House, Drybridge",774,"Drybridge, Hafton House"
+4468,"North Bridge, Glamis Castle",775,"Glamis Castle, North Bridge"
+4469,"Earl John Bridge, Glamis Castle",776,"Glamis Castle, Earl John Bridge"
+4471,"Victoria Bridge, Blackmount",777,"Blackmount, Victoria Bridge"
+4473,"Abbey Bridge, Old Deer",778,"Old Deer, Abbey Bridge"
+4475,Carloonan Bridge,779,"Carloonan Bridge, Inveraray Castle Estate"
+4475,Carloonan Bridge,780,"Inveraray Castle Estate, Carloonan Bridge"
+4476,"Old Bridge Over Black Devon, Linn Mill",781,"Linn Mill, Old Bridge over Black Devon"
+4478,Clatterin' Brig,782,Clatterin' Bridge
+4478,Clatterin' Brig,783,Clattering Bridge
+4480,Spitalburn Bridge,784,"Spitalbank Plantation, Spital Burn, Spitalburn Bridge"
+4480,Spitalburn Bridge,785,"Spitalburn Bridge, Spital Burn, Spitalbank Plantation"
+4482,Poldullie Bridge,786,"Poldullie Bridge, River Don, Strathdon"
+4482,Poldullie Bridge,787,"Strathdon, River Don, Poldullie Bridge"
+4487,Clady Bridge,788,Clady Bridge Urney Road Clady Strabane Co.tyrone
+4489,"Bridge, Lanfine",789,"Lanfine, Bridge"
+4491,Redford Bridge,790,"Edinburgh, Redford Road, Redford Bridge"
+4491,Redford Bridge,791,"Redford Bridge, Redford Road, Edinburgh"
+4492,"Old Colt Bridge, Roseburn Terrace, Edinburgh",792,"Edinburgh, Roseburn Terrace, Old Colt Bridge"
+4493,"Old Bridge, Dunglass",793,"Dunglass, Old Bridge"
+4494,Water of Leith Bridge,794,"Edinburgh, Dean Village, Dean Path, Water Of Leith Bridge"
+4495,Oldhamstocks Bridge,795,"Oldhamstocks Bridge, Oldhamstocks Burn, Oldhamstocks"
+4495,Oldhamstocks Bridge,796,"Oldhamstocks, Oldhamstocks Burn, Oldhamstocks Bridge"
+4496,"Ormiston Bridge, Tyne Water, Ormiston",797,"Ormiston, Tyne Water, Ormiston Bridge"
+4497,Riccarton Old Bridge,798,"Kilmarnock, Old Street, River Irvine, Riccarton Old Bridge"
+4497,Riccarton Old Bridge,799,"Riccarton Old Bridge, River Irvine, Old Street, Kilmarnock"
+3950,Cross Water Bridge,800,"Cross Water Bridge, Cross Water Of Luce, Main Street, New Luce"
+3950,Cross Water Bridge,801,"New Luce, Main Street, Cross Water Of Luce, Cross Water Bridge"
+3951,"Bridge, Tyne Water, Easter Pencaitland",802,"Easter Pencaitland, Tyne Water, Bridge"
+3952,"Bridge, Tour, Kilmaurs",803,"Kilmaurs, Tour, Bridge"
+3955,Clachaneasy Bridge,804,Clauchaneasy Bridge
+3957,"Ornamental Bridges, Fish Pond, House of Falkland",805,"House of Falkland, Fish Pond, Ornamental Bridges"
+3958,"Lime Tree Avenue Bridge, Whittingehame House",806,"Whittingehame House, Lime Tree Avenue Bridge"
+3959,"Drybridge Over Wallace's Loaning, Castledykes View, Glencaple Road, Dumfries",807,"Dumfries, Glencaple Road, Castledykes View, Drybridge Over Wallace's Loaning"
+3960,"Rubble Bridge, Cammo House, Edinburgh",808,"Edinburgh, Cammo House, Rubble Bridge"
+3961,"East Bridge, East Bridge Flour Mills, The Path, Kirkcaldy",809,"Kirkcaldy, The Path, East Bridge Flour Mills, East Bridge"
+3962,"Eldon Street Bridge, Eldon Street",810,"Gibson Street Bridge, Glasgow"
+3963,"Bridge, Old Place of Mochrum",811,"Old Place of Mochrum, Bridge"
+3964,"Linnpark Bridge, Netherlee",812,"Netherlee, Linnpark Bridge"
+3965,Prince of Wales Bridge,813,"Kelvingrove Park, Prince of Wales Bridge"
+3966,"Maitland Bridge, Kirkliston",814,"Kirkliston, Maitland Bridge"
+3967,"Road Bridge, Fithie Burn, Baldovie, Dundee",815,"Dundee, Baldovie, Fithie Burn, Road Bridge"
+3968,"Bridge, Balmossie, Dundee",816,"Dundee, Balmossie, Bridge"
+3969,"East Hermiston Bridge, Union Canal",817,"Union Canal, East Hermiston Bridge"
+3970,"Mid Hermiston Bridge, Union Canal",818,"Union Canal, Mid Hermiston Bridge"
+3971,"Jaw Bridge, Union Canal",819,"Union Canal, Jaw Bridge"
+3972,"Gogar Moor Bridge, Union Canal",820,"Union Canal, Gogar Moor Bridge"
+3973,"Bridge, White Cart Water, Devlin Road, Glasgow",821,"Devlin Road, White Cart Water, Bridge"
+3974,"Bridge No. 17, Union Canal",822,"Union Canal, Bridge No. 17"
+3975,"Bridge, Castlemilk House, Glasgow",823,"Castlemilk House, Bridge"
+3976,"Old Bridge, White Cart Water, Snuff Mill Road, Glasgow",824,"Snuff Mill Road, White Cart Water, Old Bridge"
+3977,Garscube Bridge,825,Killermont Bridge
+3977,Garscube Bridge,826,"Maryhill Road, Garscube Bridge"
+3978,"Road Bridge, Lammerton",827,"Lammerton, Road Bridge"
+3979,Orphange Bridge,828,"Dundee, Stannergate, Fishdock Road, Orphange Bridge"
+3979,Orphange Bridge,829,"Orphange Bridge, Fishdock Road, Stannergate, Dundee"
+3980,"Bridge Over Allt Mor, Gate Lodge, Aultmore House",830,"Aultmore House, Gate Lodge, Bridge over Allt Mor"
+3981,"Ten Shilling Side Bridge, Dippol Burn, Auchinleck House",831,"Auchinleck House, Dippol Burn, Ten Shilling Side Bridge"
+3982,"Bridge, Craigengillan",832,"Craigengillan, Bridge"
+3983,"Drive Bridge Over Farm Track, Culachy House",833,"Culachy House, Drive Bridge Over Farm Track"
+3984,"Tower Bridge, Pittencrieff Park, Dunfermline",834,"Dunfermline, Pittencrieff Park, Tower Bridge"
+3985,"Private Bridge, Castle Shotts Drive, Falkland",835,"Falkland, Castle Shotts Drive, Private Bridge"
+3987,"Bridge, Kerelaw Castle",836,"Kerelaw Castle, Bridge"
+3988,Old Kiachnish Bridge,837,"Coruanan, Old Kiachnish Bridge"
+3988,Old Kiachnish Bridge,838,"Old Kiachnish Bridge, Coruanan"
+3991,"Bridge, High Street, Lasswade",839,"Lasswade, High Street, Bridge"
+3994,"Rustic Bridge 5, Arniston House",840,"Arniston House, Rustic Bridge 5"
+3995,"Bridge, Purvies Hill Burn, Sunken Garden, Arniston House",841,"Arniston House, Sunken Garden, Purvies Hill Burn, Bridge"
+3998,Faillie Bridge,842,Bridge of Faille
+3998,Faillie Bridge,843,Bridge of Faillie
+3998,Faillie Bridge,844,Faille Bridge
+3899,"Garden Bridge, Tulloch Castle",845,"Tulloch Castle, Garden Bridge"
+3901,"Wade Bridge, Drochaid A' Bhuilg Bhuidhe",846,"Drochaid A' Bhuilg Bhuidhe, Wade Bridge"
+3902,"Laundry Bridge, Dalkeith House",847,"Dalkeith House, Laundry Bridge"
+3903,"Corrieyairack Pass Bridge, Melgarve",848,"Melgarve, Corrieyairack Pass Bridge"
+3904,Lugton Bridge,849,"Dalkeith, Edinburgh Road, Lugton Bridge"
+3904,Lugton Bridge,850,"Lugton Bridge, Edinburgh Road, Dalkeith"
+3906,"Bridge, Spynie Canal, Lossiemouth",851,"Lossiemouth, Spynie Canal, Bridge"
+3907,"Bridge, Old Military Track, Kinlochleven",852,"Kinlochleven, Old Military Track, Bridge"
+3910,Gilberts Bridge,853,Gilbert's Bridge
+3911,Gow's Bridge,854,Gaw's Bridge
+3911,Gow's Bridge,855,"Gow's Bridge, River Tilt"
+3911,Gow's Bridge,856,"River Tilt, Gow's Bridge"
+3912,Dail-an-eas Bridge,857,"River Tilt, Dail-an-eas Bridge"
+3914,"Park Bridge, Lugton Water, Eglinton Country Park, Irvine",858,"Irvine, Eglinton Country Park, Lugton Water, Park Bridge"
+3916,Bridge of Cally,859,"Bridge of Cally, River Ardle, Bridge"
+3917,"Strone Bridge, Black Water, Netherton",860,"Netherton, Black Water, Strone Bridge"
+3918,"Bridge, Brigend, Meigle",861,"Meigle, Brigend, Bridge"
+3919,Stronvar Bridge,862,"Balquhidder, River Balvag, Stronvar Bridge"
+3919,Stronvar Bridge,863,"Stronvar Bridge, River Balvag, Balquhidder"
+3921,Gairney Bridge,864,"Gairney Bridge, Gairney Water"
+3921,Gairney Bridge,865,"Gairney Water, Gairney Bridge"
+4437,Robert H. Mollohan-Jefferson Street Bridge,866,Jefferson Street Bridge
+4437,Robert H. Mollohan-Jefferson Street Bridge,867,Million Dollar Bridge
+4448,Ponte da Ribeira de Meimoa,868,Ponte da Meimoa
+3189,Donora-Monessen Bridge,869,Stan Musial Bridge
+3343,Luokou Yellow River Railway Bridge,870,"Luokou Yellow River Railway Bridge, Jinan"
+3348,Mang Gui Kiu,871,Tsung Tsai Yuen
+3350,Park Avenue Bridge,872,Clifton Bridge
+3370,Mahned Bridge,873,Leaf River Bridge
+3373,Bell Bridge,874,NEHBS No. CE00-22
+3373,Bell Bridge,875,Niobrara River Bridge
+3374,Berry State Aid Bridge,876,NEHBS No. CE00-225
+3375,Big Blue River Bridge,877,"Big Blue River Bridge (Fillmore County, Nebraska)"
+3375,Big Blue River Bridge,878,"Big Blue River Bridge (Grafton, Nebraska)"
+3376,Borman Bridge,879,NEHBS No. CE00-224
+3377,Brewer Bridge,880,NEHBS No. CE00-226
+3379,Carns State Aid Bridge,881,NEHBS No. RO00-72
+3110,Twin Bridge,882,NEHBS No. CE00-223
+3110,Twin Bridge,883,North Loup River Bridge
+3113,Nevius Street Bridge,884,Raritan Bridge
+3119,Three V Crossing,885,"Three V Crossing, North Dakota"
+3122,Conway Bridge,886,Birds Hill Bridge
+3124,Henderson Street Bridge,887,Royal Street Bridge
+3127,US 83 Bridge at the Salt Fork of the Red River,888,CG0031-03-002
+3221,Pequabuck Bridge,889,Meadow Road Bridge
+3225,Theo Fransmanbrug,890,Brug 1788
+3228,Halvemaansbrug,891,Bridge 221
+3579,Agana Spanish Bridge,892,Puente Español de Agaña
+3579,Agana Spanish Bridge,893,Sagon I Tolai Acho
+3582,Bridge in Reed Township,894,Wiconisco Canal Aqueduct No. 3
+3583,Bridge in Snake Spring Township,895,Narrows Bridge
+3586,Ferry Bridge,896,Ferrybridge
+3595,Kovin Bridge,897,Smederevo-Kovin bridge
+3509,Sint Anthoniesluis,898,Bridge 287
+3756,Doelenbrug,899,Doelenpoortbrug
+3096,Ponte D. Maria,900,Ponte de Santa Clara-a-Velha
+3923,"New Gullet Bridge, Portmoak",901,"Portmoak, New Gullet Bridge"
+3925,Almond Bridge,902,"Almond Bridge, River Almond, Inveralmond"
+3925,Almond Bridge,903,"Inveralmond, River Almond, Almond Bridge"
+3926,Doonfoot Bridge,904,"Ayr, Dunure Road, Doonfoot Bridge"
+3926,Doonfoot Bridge,905,"Doonfoot Bridge, Dunure Road, Ayr"
+3927,"Queen's Bridge, Catmoor Burn, Queen's Drive, Scone Palace",906,"Scone Palace, Queen's Drive, Catmoor Burn, Queen's Bridge"
+3929,"Bridge, Linn Burn, Paxton House",907,"Paxton House, Linn Burn, Bridge"
+3930,Callander Bridge,908,"Callander Bridge, River Teith, Bridge Street, Callander"
+3930,Callander Bridge,909,"Callander, Bridge Street, River Teith, Callander Bridge"
+3932,"Bridge, Edgerston House",910,"Edgerston House, Bridge"
+3934,Ferniehirst Bridge,911,"Ferniehirst Bridge, Newcastle Road"
+3934,Ferniehirst Bridge,912,"Newcastle Road, Ferniehirst Bridge"
+3935,Inchbonny Bridge,913,"Inchbonny Bridge, Newcastle Road, Jedburgh"
+3935,Inchbonny Bridge,914,"Jedburgh, Newcastle Road, Inchbonny Bridge"
+3936,Crieff Bridge,915,"Crieff Bridge, Crieff"
+3936,Crieff Bridge,916,"Crieff, Crieff Bridge"
+3937,Corrie Aqueduct Bridge,917,Corrie Aqueduct Bridge (former Glasgow Corporation Water Works)
+3939,Station Bridge,918,"Station Bridge, Edinburgh Road, Jedburgh"
+3940,"Avenue Bridge, Keir House",919,"Keir House, Avenue Bridge"
+3941,"Newhall Bridge, Taymouth Castle",920,"Taymouth Castle, Newhall Bridge"
+3945,"Bridge, Dichty Burn, East Drive, Ballikinrain Castle",921,"Ballikinrain Castle, East Drive, Dichty Burn, Bridge"
+3946,"Bridge, Ballikinrain Burn, West Drive, Ballikinrain Castle",922,"Ballikinrain Castle, West Drive, Ballikinrain Burn, Bridge"
+3947,Auchlyne Bridge over River Dochart,923,"Auchlyne, River Dochart, Bridge"
+3948,"Old Bridge, Coillechat Burn, Easter Coillechat",924,"Easter Coillechat, Coillechat Burn, Old Bridge"
+3666,"Annet Burn Bridge, Burn of Cambus",925,"Burn of Cambus, Annet Burn Bridge"
+3668,"Bridge, River Teith, Lanrick",926,"Lanrick, River Teith, Bridge"
+3669,Stinchar Bridge,927,"Barr, River Stinchar, Stinchar Bridge"
+3669,Stinchar Bridge,928,"Stinchar Bridge, River Stinchar, Barr"
+3671,"Bridge, Glenlora House",929,"Glenlora House, Bridge"
+3672,"Bridge, Kippen",930,"Kippen, Bridge"
+3674,"Bridge, Carnell Policies",931,"Carnell Policies, Bridge"
+3678,"Bridgend Bridge, Lochwinnoch",932,"Lochwinnoch, Bridgend Bridge"
+3681,"Bridge, Drummonds Hall",933,"Drummonds Hall, Bridge"
+3682,"Bridge, Water of May, Invermay House",934,"Invermay House, Water of May, Bridge"
+3683,Scott's Bridge,935,"Invermay House, Water of May, Scott's Bridge"
+3683,Scott's Bridge,936,"Scott's Bridge, Water Of May, Invermay House"
+3684,"Old Bridge, Galadean",937,"Galadean, Old Bridge"
+3685,Bridge of Gaur,938,"Rannoch Barrocks, River Gaur, Bridge Of Gaur"
+3686,"Park Bridge, Riddell",939,"Riddell, Park Bridge"
+3687,"Old Bridge, Kirkmichael",940,"Kirkmichael, Old Bridge"
+3690,Bridge of Balgie,941,"Glenlyon, River Lyon, Bridge Of Balgie"
+3691,"Old Bridge, Bannockburn",942,"Bannockburn, Bannock Burn, Old Bridge"
+3692,"Fossoway Bridge, River Devon, Crook of Devon",943,"Crook of Devon, River Devon, Fossoway Bridge"
+3693,"Old Bridge, Bannock Burn, Chartershall Road, Chartershall",944,"Chartershall, Chartershall Road, Bannock Burn, Old Bridge"
+3698,Old Manor Bridge,945,Old Manor Brig
+3700,"Bridge, Glendevon",946,"Glendevon, Bridge"
+3702,Melrose Bridge,947,Bottle Bridge
+3702,Melrose Bridge,948,Darnlee Bridge
+3702,Melrose Bridge,949,Lowood Bridge
+3703,"Bridge, Taymouth Sawmill",950,"Taymouth Sawmill, Bridge"
+3704,"Estate Bridge, Apollo's Temple, Taymouth Castle",951,"Taymouth Castle, Apollo's Temple, Estate Bridge"
+3705,"Estate Bridge, Gravel Pits, Taymouth Castle",952,"Taymouth Castle, Gravel Pits, Estate Bridge"
+3707,"Sawmill Bridge, Lintrose House",953,"Lintrose House, Sawmill Bridge"
+3708,"St James' Bridge, Gauze Street, Paisley",954,"Paisley, Gauze Street, St James' Bridge"
+3710,"Bridge, Anchor Thread Mills, Paisley",955,"Paisley, Anchor Thread Mills, Bridge"
+3713,Calder Bridge,956,"Calder Bridge, Calder Water, Caldermill"
+3713,Calder Bridge,957,"Caldermill, Calder Water, Calder Bridge"
+3714,Old Craig Bridge,958,"Old Craig Bridge, Avon Water, Sandford"
+3714,Old Craig Bridge,959,"Sandford, Avon Water, Old Craig Bridge"
+3715,Glenshee Bridge,960,"Spittal Of Glenshee, Shee Water, Glenshee Bridge"
+6442,"Ale Bridge, Ancrum",961,"Ancrum, Ale Bridge"
+6443,"New Ancrum Bridge, Ancrum",962,"Ancrum, New Ancrum Bridge"
+6444,Invergowrie Bridge,963,"Invergowrie Bridge, Invergowrie Burn"
+6444,Invergowrie Bridge,964,"Invergowrie Burn, Invergowrie Bridge"
+6445,"Bridge Over The Ale Water At Ancrum Old Parish Church, Ancrum",965,"Ancrum, Bridge Over The Ale Water At Ancrum Old Parish Church"
+6446,"Bridge, Kerfield House, Innerleithen Road, Peebles",966,"Peebles, Innerleithen Road, Kerfield House, Bridge"
+6449,Amulree Bridge,967,"Amulree, River Braan, Bridge"
+6451,"Bridge, Manse, Polwarth Church",968,"Polwarth Church, Manse, Bridge"
+6452,Adam Bridge,969,"Adam Bridge, Swardon Burn, Marchmont House"
+6452,Adam Bridge,970,"Marchmont House, Swardon Burn, Adam Bridge"
+6453,Carterhaugh Bridge,971,"Carterhaugh Bridge, Ettrick Water, Weatherhouse"
+6453,Carterhaugh Bridge,972,"Weatherhouse, Ettrick Water, Carterhaugh Bridge"
+6456,"Bridge, New Mill of Knapp, The Knapp",973,"The Knapp, New Mill of Knapp, Bridge"
+6457,"Bridge, Knapp Burn, The Knapp",974,"The Knapp, Knapp Burn, Bridge"
+6459,"Witches Bridge, Dollerie",975,Dollerie Bridge
+6459,"Witches Bridge, Dollerie",976,"Dollerie, Witches Bridge"
+6460,"Bridge, Stobs Castle",977,"Stobs Castle, Bridge"
+6461,Old Millhaugh Bridge,978,"Millhaugh, River Almond, Old Millhaugh Bridge"
+6461,Old Millhaugh Bridge,979,"Old Millhaugh Bridge, River Almond, Millhaugh"
+4901,"Dalcrue Bridge, Tayside",980,"Tayside, Dalcrue Bridge"
+4902,Cromwell's Bridge,981,"Cockburnspath Tower, Tower Burn, Cromwell's Bridge"
+4902,Cromwell's Bridge,982,"Cromwell's Bridge, Tower Burn, Cockburnspath Tower"
+4904,"Bridge Over River Garry, Killiecrankie",983,"Killiecrankie, Bridge Over River Garry"
+4906,Old Garrion Bridge,984,Garrion Bridges
+4906,Old Garrion Bridge,985,"Garrion Bridge, River Clyde, Dalserf"
+4909,"Bridge, Endrick Water, South Avenue, Buchanan Castle",986,"Buchanan Castle, South Avenue, Endrick Water, Bridge"
+4912,Waterfoot Bridge,987,"Waterfoot Bridge, Waterfoot Row, Waterfoot"
+4912,Waterfoot Bridge,988,"Waterfoot, Waterfoot Row, Waterfoot Bridge"
+4913,Carlows Bridge,989,"Carlows Bridge, Tweedsmuir"
+4913,Carlows Bridge,990,"Tweedsmuir, Carlows Bridge"
+4914,"Bridge No.35, Union Canal",991,"Union Canal, Bridge No.35"
+4917,"Bridge No. 47, Union Canal",992,"Union Canal, Bridge No. 47"
+4918,"Bridge No. 43, Union Canal, Linlithgow",993,"Linlithgow, Union Canal, Bridge No. 43"
+4919,Carolside Bridge,994,"Carolside Bridge, Carolside, Earlston"
+4919,Carolside Bridge,995,"Earlston, Carolside, Carolside Bridge"
+4920,West Leitholm Bridge,996,"Leitholm, Lambden Burn, West Leitholm Bridge"
+4920,West Leitholm Bridge,997,"West Leitholm Bridge, Lambden Burn, Leitholm"
+3719,Papiermolensluis,998,Bridge 57
+3720,Bridge 415,999,Brug 415
+3720,Bridge 415,1000,Parnassusbrug
+3721,Reesluis,1001,Bridge 64
+3723,Xiling Bridge,1002,Hsi Ling Chiao
+3723,Xiling Bridge,1003,Hsi-ling Bridge
+3723,Xiling Bridge,1004,Hsi-ling Chiao
+3723,Xiling Bridge,1005,Hsi-ling-chiao
+3723,Xiling Bridge,1006,West Cooling Bridge
+3723,Xiling Bridge,1007,Western Cooling Bridge
+3723,Xiling Bridge,1008,Xi Ling Qiao
+3723,Xiling Bridge,1009,Xiling Qiao
+3723,Xiling Bridge,1010,Xilingqiao
+3723,Xiling Bridge,1011,Imperial Island Bridge
+3727,Tong Bridge,1012,Tong Qiao
+3727,Tong Bridge,1013,Qinghe Bridge
+4624,Langqi Minjiang Bridge,1014,Langqi Min River Bridge
+4635,Jinheng Bridge,1015,Bailung Bridge
+4640,Huazhong Bridge,1016,Huajhong Bridge
+4640,Huazhong Bridge,1017,Huajung Bridge
+4640,Huazhong Bridge,1018,Hwachung Bridge
+4394,Ercenghang River Bridge (Western Line),1019,Ercengxing River Bridge (Western Line)
+4394,Ercenghang River Bridge (Western Line),1020,Jī-chàn-hâng River Bridge
+4394,Ercenghang River Bridge (Western Line),1021,Jī-tsàn-hâng River Bridge
+4404,Molenslootbrug,1022,Bridge 359
+4411,Kinmen–Xiamen Cross Sea Bridge,1023,Xiamen–Kinmen Cross Sea Bridge
+4023,Prinsensluis,1024,Bridge 60
+4031,Blauwehoofdbrug,1025,Bridge 163
+4032,Bridge 491,1026,Brug 491
+4032,Bridge 491,1027,Meeuwenpleinbrug
+4035,Kikkerbilssluis,1028,Bridge 279
+4594,Geumgang Bridge,1029,Geumgang-daegyo
+4596,Changgyeonggung Palace Okcheon Bridge,1030,Geumcheongyo Bridge
+4596,Changgyeonggung Palace Okcheon Bridge,1031,Okcheon Bridge
+4596,Changgyeonggung Palace Okcheon Bridge,1032,Okcheongyo
+4598,Ayang Bridge,1033,Ayanggyo
+4599,Myodo Bridge,1034,Myo Island Bridge
+4601,Donghaean Bridge,1035,Yeongilman Bridge
+4608,Lek bridge,1036,Damrong Sathit Bridge
+4611,Albert Bridge,1037,"Albert Bridge, Glasgow"
+4611,Albert Bridge,1038,"Albert Bridge, River Clyde, Glasgow"
+4613,Brady Street Bridge,1039,South 22nd Street Bridge
+4921,"Bridge No. 42, Union Canal, Linlithgow",1040,"Linlithgow, Union Canal, Bridge No. 42"
+4922,Livingston Bridge,1041,"Livingston Bridge, River Almond, Livingston Village"
+4922,Livingston Bridge,1042,"Livingston Village, River Almond, Livingston Bridge"
+4923,"Bridge, Lambden Burn, Mersington House",1043,"Mersington House, Lambden Burn, Bridge"
+4924,"Bridge, River Almond, Blackburn",1044,"Blackburn, River Almond, Bridge"
+4925,"Howden Bridge, Livingston",1045,"Livingston, Howden Bridge"
+4926,"Bridge, Murieston Water, Murieston House",1046,"Murieston House, Murieston Water, Bridge"
+4292,"Bridge, Kelloe House",1047,"Kelloe House, Bridge"
+4294,"Old Road Bridge, River Nethan, Lesmahagow",1048,"Lesmahagow, River Nethan, Old Road Bridge"
+4295,"Driveway Bridge Over River Nethan, Birkwood",1049,"Birkwood, Bridge Over River Nethan"
+4298,"Chirnside Bridge, Whiteadder Water, Chirnsidebridge",1050,"Chirnsidebridge, Whiteadder Water, Chirnside Bridge"
+4299,Dalmarnock Bridge,1051,"Dalmarnock Bridge, Dalmarnock Road, Rutherglen, Glasgow"
+4299,Dalmarnock Bridge,1052,"Rutherglen, Dalmarnock Road, Dalmarnock Bridge"
+4301,"Bridge, Ardvourlie Castle, Harris",1053,"Harris, Ardvourlie Castle, Bridge"
+4302,"The Old Bridge, Roberton",1054,"Roberton, The Old Bridge"
+4304,"Forth Bridge, Aberfoyle",1055,"Aberfoyle, Manse Road, Forth Bridge"
+4305,Cobleland Bridge,1056,"Cobleland Bridge, River Forth, Gartmore Station"
+4305,Cobleland Bridge,1057,"Gartmore Station, River Forth, Cobleland Bridge"
+4306,New Bridge of Doon,1058,"Ayr, Alloway, New Bridge Of Doon"
+4313,Gillhall Bridge,1059,Gill Hall Bridge
+4327,Ae Bridge,1060,Bridge of Ae
+4327,Ae Bridge,1061,Water of Ae Bridge
+5631,Pont de la carretera N-340,1062,Pont de la Carretera Nacional
+4706,Pont de Montolivet,1063,Montolivet Bridge
+4722,Pont del Molí d'en Bertran,1064,Pont del Bertran
+4220,Viaducte del Boixadell,1065,Pont de Boixadell
+4226,Witte Katbrug,1066,Bridge 1914
+4227,Zoutmanbrug,1067,Bridge 397
+4230,Teldreka Bridge,1068,Deleriga Bridge
+2346,Mannen Bridge,1069,Mannen-bashi
+2346,Mannen Bridge,1070,Mannenbashi
+2347,Ochiai Dam,1071,Shin Ochiai Dam
+2347,Ochiai Dam,1072,Shin-Ochiai Dam
+2347,Ochiai Dam,1073,Shin'ochiai Dam
+2347,Ochiai Dam,1074,Shinochiai Dam
+3385,West Peace Bridge,1075,Nishi Heiwa Ōhashi
+3395,Toyo Bridge,1076,Toyohashi Bridge
+3395,Toyo Bridge,1077,Toyobashi Bridge
+2500,Omokage Bridge,1078,Omokage-bashi
+2500,Omokage Bridge,1079,Omokagebashi
+2966,Komagata Bridge,1080,Komagata-bashi
+2969,Takato Bridge,1081,Takatobashi
+2972,Takasagosuwa Bridge,1082,Takasago-suwa bridge
+2986,Berlagebrug,1083,Bridge 423
+4177,Atcham Bridge,1084,Atcham Bridge (old)
+4179,Starks Bridge,1085,Shropshire Union Canal Starks Bridge
+4179,Starks Bridge,1086,Starks Lift Bridge at Windmill Lane
+4188,Sham Bridge To South Of Kenwood House,1087,"Sham Bridge, Kenwood House"
+4190,Brunel's swing bridge alongside north entrance lock,1088,Brunel's other bridge
+4190,Brunel's swing bridge alongside north entrance lock,1089,Swing bridge over north entrance lock
+4191,Series of 4 bridges over stream and inlet to west of Rotherfield Hall,1090,"Jarvis Brook, series of 4 bridges over stream and inlet to west of Rotherfield Hall"
+4195,"Roman Bridge, Birnam Burn, Murthly Castle",1091,"Murthly Castle, Birnam Burn, Roman Bridge"
+4196,Bridge of Cree,1092,"Newton Stewart, Bridge of Cree"
+4197,"Old Bridge, Musselburgh",1093,"Musselburgh, Old Bridge"
+4198,"Victoria Bridge, Aberlour",1094,"Charlestown Of Aberlour, Victoria Bridge"
+4199,Old Spey Bridge,1095,Spey Bridge
+4201,Mauldslie Bridge,1096,"Dalserf, River Clyde, Mauldslie Bridge"
+4201,Mauldslie Bridge,1097,"Mauldslie Bridge, River Clyde, Dalserf"
+4203,Bridge of Teith,1098,"Doune, River Teith, Bridge of Teith"
+4205,Crathie Girder Bridge,1099,"Balmoral Estates, Crathie, Girder Bridge"
+4205,Crathie Girder Bridge,1100,"Girder Bridge, Crathie, Balmoral Estates"
+4205,Crathie Girder Bridge,1101,Balmoral Bridge
+4205,Crathie Girder Bridge,1102,Crathie Bridge
+4207,Old Tummel Bridge,1103,"Tummel Bridge, River Tummel, Old Tummel Bridge"
+4208,Chinese Bridge,1104,"Chinese Bridge, Taymouth Castle"
+4208,Chinese Bridge,1105,"Taymouth Castle, Chinese Bridge"
+4210,Bridge of Dochart,1106,"Killin, Bridge of Dochart"
+4211,"Iron Bridge, Balthayock Den",1107,"Balthayock Den, Iron Bridge"
+4213,"Swing Bridge, Victoria Dock, Dundee Harbour",1108,"Dundee Harbour, Victoria Dock, Swing Bridge"
+4216,Guild Street Bridge,1109,"Guild Street Bridge, Aberdeen"
+6227,Ouachita River Bridge,1110,Arkadelphia Bridge
+6227,Ouachita River Bridge,1111,Highway 7/51 Bridge
+6228,Randolphville Bridge,1112,South Randolphville Road Bridge over Ambrose Brook
+6532,Shelford Bridge,1113,Bridge Over Leigh River
+6608,Striletskyi bridges,1114,Konstantinov bridges
+6611,Lapijoki Bridge,1115,Taipale Bridge
+6618,San Juan River Bridge,1116,Old Santa Mesa Bridge
+6618,San Juan River Bridge,1117,Old Sta. Mesa Bridge
+6618,San Juan River Bridge,1118,Pinaglabanan Bridge
+6618,San Juan River Bridge,1119,San Juan Bridge
+6618,San Juan River Bridge,1120,San Juan del Monte Bridge
+6619,Sant Feliu Pedestrian Bridge,1121,Pont de Sant Feliu
+6626,Viaduc de la Paudèze,1122,Viaduc de la Paudeze
+6632,Neak Loeung Bridge,1123,Tsubasa Bridge
+6046,Anny Jagiellonki Bridge,1124,Południowy Bridge
+6046,Anny Jagiellonki Bridge,1125,Southern Bridge (Warsaw)
+6046,Anny Jagiellonki Bridge,1126,Southern Bridge in Warsaw
+6046,Anny Jagiellonki Bridge,1127,"Southern Bridge, Warsaw"
+6049,railway bridge on the large beltway of Kraków,1128,Przylasek train bridge
+6050,Machineslootbrug,1129,Bridge 358
+6053,Ponte de Ponte da Barca,1130,Bridge of  Ponte da Barca
+6055,Diamantbrug,1131,Bridge 137
+7646,Mabini Bridge,1132,Nagtahan Bridge
+7659,Jänese railway bridge,1133,Jänese bridge
+3573,Pont de Móra d'Ebre,1134,Pont de Mora
+4734,Acueducto del Puente de San José,1135,Puente-Acueducto de San José
+4740,Pont del Molí la Roca,1136,Pont del Molí de la Roca
+4746,Yoroi-bashi bridge,1137,Yoroi Bridge
+4751,Hansebrücke,1138,Hansebrücke (Stade)
+5543,Hwacheon Geomeok Bridge,1139,Kkeomeok Bridge
+5551,Rijckerbrug,1140,Bridge 167
+5551,Rijckerbrug,1141,Ryckerbrug
+6171,Te Matau ā Pohe,1142,The Fish Hook of Pohe
+4860,Eendrachtsbrug,1143,Eendrachtsbrug (Groningen)
+4867,Southwark Bridge,1144,Queen Street Bridge
+4868,Belgradsky bridge,1145,Belgrad bridge
+3162,Eastern Bridge,1146,Vostochniy Bridge
+3162,Eastern Bridge,1147,Vostochniy most
+3162,Eastern Bridge,1148,Vostochny Bridge
+3162,Eastern Bridge,1149,Vostochny most
+3166,Berdychowo Footbridges,1150,Berdychowo Bridges (Poznań)
+3166,Berdychowo Footbridges,1151,"Berdychowo Bridges, Poznań"
+3168,Biskupa Jordana Bridge,1152,Bishop Jordan Bridge
+3169,Bolesław Chrobry bridge,1153,Bolesław Chrobry bridge (Poznań)
+3169,Bolesław Chrobry bridge,1154,Bolesław Chrobry bridge in Poznań
+3169,Bolesław Chrobry bridge,1155,"Bolesław Chrobry bridge, Poznań"
+3174,Dębiński Bridge in Poznań,1156,Starołęcki Bridge
+3606,Królowej Jadwigi bridge,1157,Królowej Jadwigi bridge in Poznań
+3609,Lecha Bridge,1158,Lecha Bridge in Poznań
+3615,Nowohucki Bridge,1159,Most Nowohucki
+3615,Nowohucki Bridge,1160,Most Nowohucki w Krakowie
+3615,Nowohucki Bridge,1161,Nowa Huta Bridge
+6467,Lies Visserbrug,1162,Bridge 185
+4000,Pont d'en Valentí,1163,Pont de Valentí
+4003,Pont del Vilar (Sallent),1164,Aqüeducte del Vilar
+4016,Pont des Abadòs,1165,pont des Abadòs
+4017,Pont Vielh,1166,Eth Pònt deth Joeu
+4535,Tadcaster Bridge,1167,Wharfe Bridge
+4543,Pont del Metge,1168,Pont a la Riera de Metge
+4547,Armeensebrug,1169,Bridge 293
+4549,Kutz Memorial Bridge,1170,Kutz Bridge
+4552,Cemetery Road Bridge,1171,Candlewood Drive Bridge
+4557,Wallis Annenberg Wildlife Crossing,1172,Liberty Canyon Wildlife Crossing
+4766,Fifth Thai–Lao Friendship Bridge,1173,5th Thai-Lao Friendship Bridge
+3849,Sarona Bridge,1174,Musrara Bridge
+3854,11 foot 8 Bridge,1175,11 foot 8+8 Bridge
+3854,11 foot 8 Bridge,1176,Norfolk Southern–Gregson Street Overpass
+3854,11 foot 8 Bridge,1177,The Can-Opener
+3854,11 foot 8 Bridge,1178,The Can-Opener Bridge
+5605,Ammannsbrücke,1179,Amannsbrücke
+5606,New York Avenue Bridge,1180,New York Avenue Bridge (Anacostia River)
+5613,Pont de les Merites,1181,Pont de les Marites
+5614,Pont Tilsit,1182,Pont Tilsitt
+5617,hatch bridge weir in Česká Lípa,1183,hatch weir in Česká Lípa
+5617,hatch bridge weir in Česká Lípa,1184,weir in Česká Lípa
+4996,Love Bridge (Jakarta),1185,Cinta Bridge
+4996,Love Bridge (Jakarta),1186,Jembatan Cinta
+4795,Doelensluis,1187,Bridge 220
+4818,Pont Aberarth,1188,Llanddewi-Aberarth Bridge
+4818,Pont Aberarth,1189,Pont Aberarth and attached abutment walls
+4820,Augusts Deglavs bridge,1190,Augusta Deglava bridge
+4820,Augusts Deglavs bridge,1191,Deglava bridge
+8493,Lucas Jansz Sinckbrug,1192,Bridge 36
+8493,Lucas Jansz Sinckbrug,1193,Lucas Jansz. Sinckbrug
+8510,Frans Hendricksz. Oetgensbrug,1194,Bridge 76
+7853,Bridge Number 21,1195,"Bridge Number 21 At Sp 6095 7437, Grand Union Canal"
+7855,Bridge Number 22,1196,"Bridge Number 22 (Haddon Road Bridge) At Sp611742, Grand Union Canal Leicester Line"
+7856,Coronation Bridge,1197,Coronation Bridge Over River Wear
+7864,Golborne Bridge,1198,Golborne Bridge and parapet walls 40 metres to south (that part in Golborne David civil parish)  Golborne Bridge and parapet walls 40 metres to south (that part in Handley civil parish)
+7876,Canal Bridge Number 26,1199,"Bridge 26, Peak Forest Canal"
+7876,Canal Bridge Number 26,1200,Dryhurst Bridge
+7877,"Canal bridge, Number 23 by Little Woodend",1201,"Bridge 23, Peak Forest Canal"
+7877,"Canal bridge, Number 23 by Little Woodend",1202,Stanley Hall Bridge
+7883,Canal Bridge Number 14 - carries track to Red Legg Farm,1203,"Bridge 14, Macclesfield Canal"
+7884,Haswick's Bridge,1204,Haswick's Bridge Over River Wear
+7884,Haswick's Bridge,1205,Haswicks Bridge
+8417,Perry Barr Locks Bridge,1206,Perry Barr Lock Bridge
+8418,Canal Bridge Number 20,1207,"Bridge 20, Macclesfield Canal"
+8418,Canal Bridge Number 20,1208,Ryles Bridge
+8441,"Macclesfield Canal Morris Bridge, Bridge Number 76",1209,"Bridge 76, Macclesfield Canal"
+5639,Macclesfield Canal Lambert's Lane Bridge Number 77,1210,"Bridge 77, Macclesfield Canal"
+5639,Macclesfield Canal Lambert's Lane Bridge Number 77,1211,Lambert's Lane Bridge
+5641,Macclesfield Canal Bridge Number 57 at SJ 9051 6518,1212,"Bridge 57, Macclesfield Canal"
+5641,Macclesfield Canal Bridge Number 57 at SJ 9051 6518,1213,Old Driving Lane Bridge
+5642,Macclesfield Canal Bridge Number 62 at SJ 8895 6515,1214,"Bridge 62, Macclesfield Canal"
+5642,Macclesfield Canal Bridge Number 62 at SJ 8895 6515,1215,Stanier 1st Bridge
+5642,Macclesfield Canal Bridge Number 62 at SJ 8895 6515,1216,Stanier First Bridge
+5643,Macclesfield Canal Bridge Number 61 at SJ 8899 6512,1217,"Bridge 61, Macclesfield Canal"
+5644,Macclesfield Canal Bridge Number 59 at SJ 8987 6522,1218,"Bridge 59, Macclesfield Canal"
+5644,Macclesfield Canal Bridge Number 59 at SJ 8987 6522,1219,Lomas Bridge
+5645,Macclesfield Canal Bridge Number 58 at SJ 9024 6514,1220,Bridge 58. Macclesfield Canal
+5647,Bridge over River Bollin,1221,Wilmslow Bridge
+5661,Trent and Mersey Canal Meafordhall Farm Bridge Number 102 at SJ 8873 3750,1222,"Bridge 102, Trent and Mersey Canal"
+5661,Trent and Mersey Canal Meafordhall Farm Bridge Number 102 at SJ 8873 3750,1223,Meafordhall Farm Bridge
+5663,"Trent and Mersey Canal, Malkin's Bank Bridge Number 151",1224,"Bridge 151, Trent and Mersey Canal"
+5663,"Trent and Mersey Canal, Malkin's Bank Bridge Number 151",1225,Malkin's Bank Bridge
+5676,Number 2 (Church Lane Bridge) on Macclesfield Canal,1226,"Bridge 2, Macclesfield Canal"
+5677,Number 5 (Barnsfold Bridge) on Macclesfield Canal,1227,Barnsfold Bridge
+5677,Number 5 (Barnsfold Bridge) on Macclesfield Canal,1228,"Bridge 5, Macclesfield Canal"
+5677,Number 5 (Barnsfold Bridge) on Macclesfield Canal,1229,"Bridge no. 5, Macclesfield Canal"
+5678,Number 8 (Bancroft's Bridge) on Macclesfield Canal,1230,Bancroft's Bridge
+5678,Number 8 (Bancroft's Bridge) on Macclesfield Canal,1231,"Bridge 8, Macclesfield Canal"
+5679,Bridge Number 11 on Macclesfield Canal,1232,"Bridge 11, Macclesfield Canal"
+5680,Number 10 (Marriott's Bridge) on Macclesfield Canal,1233,"Bridge 10, Macclesfield Canal"
+5680,Number 10 (Marriott's Bridge) on Macclesfield Canal,1234,"Bridge Number 10, Macclesfield Canal"
+5680,Number 10 (Marriott's Bridge) on Macclesfield Canal,1235,Marriott's Bridge
+5691,Shropshire Union Canal Cowley Bridge (Number 32) at SJ 827 192,1236,Cowley Bridge
+5691,Shropshire Union Canal Cowley Bridge (Number 32) at SJ 827 192,1237,"Bridge 32, Shropshire Union Canal"
+5266,Shropshire Union Canal Barn Bridge (Number 37) at SJ 809 211,1238,Barn Bridge
+5266,Shropshire Union Canal Barn Bridge (Number 37) at SJ 809 211,1239,"Bridge 27, Shropshire Union Canal"
+5267,Leeds And Liverpool Canal Canal Bridge Number 138,1240,Clogger Bridge
+5270,Trent and Mersey Canal Middle Bridge Number 75 at SJ 9948 2341,1241,"Bridge 75, Trent and Mersey Canal"
+5271,Trent and Mersey Canal Hoomill Bridge number 76 at SJ 9973 2410,1242,"Bridge 76, Trent and Mersey Canal"
+5271,Trent and Mersey Canal Hoomill Bridge number 76 at SJ 9973 2410,1243,Hoo Mill Bridge
+5271,Trent and Mersey Canal Hoomill Bridge number 76 at SJ 9973 2410,1244,Hoomill Bridge
+5281,Brickham Bridge,1245,"Brickham Bridge, at SU 015 621"
+5281,Brickham Bridge,1246,Kennet and Avon Canal Brickham Bridge at SU 015 621
+5307,Nottingham Castle Middle Bridge Adjoining Archway And Porter's Lodge,1247,Middle Bridge Adjoining Archway and Porter's Lodge at Nottingham Castle
+5313,Bacon Lane Canal Bridge Sheffield and Tinsley Canal,1248,Bacon Lane Bridge
+5318,Exe Bridge At Ngr Ss 9299 2445,1249,Exe Bridge
+5433,Bridge Number 64 off Armitage Road at SK 0537 1708,1250,"Bridge 64, Trent and Mersey Canal"
+5440,Bridge Number 56 at SK 0979 1553,1251,"Bridge 56, Trent and Mersey Canal"
+5445,Grand Union Canal Bridge Number 10,1252,Grand Union Canal Bridge Number 10 At Sp 602 656
+5460,Bridge Over Moseley Beck,1253,Butcher Hill Bridge
+5460,Bridge Over Moseley Beck,1254,Oil Mill Bridge
+5469,"Macclesfield Canal, Bridge Number 52 at SJ90746800",1255,"Bridge 52, Macclesfield Canal"
+5469,"Macclesfield Canal, Bridge Number 52 at SJ90746800",1256,Crow Holt Bridge
+5470,Macclesfield Canal bridge number 50 at SJ98206864,1257,"Bridge 50, Macclesfield Canal"
+5470,Macclesfield Canal bridge number 50 at SJ98206864,1258,Mottersheads Bridge
+5055,Salt Bridge (over Trent and Mersey Canal),1259,"Bridge 82, Trent and Mersey Canal"
+5070,Number 9 (Windlehurst Bridge) on Macclesfield Canal,1260,"Bridge 9, Macclesfield Canal"
+5070,Number 9 (Windlehurst Bridge) on Macclesfield Canal,1261,Windlehurst Bridge
+5071,Number 4 (Shepley's Bridge) on Macclesfield Canal,1262,"Bridge 4, Macclesfield Canal"
+5071,Number 4 (Shepley's Bridge) on Macclesfield Canal,1263,Shepley's Bridge
+5073,Bridge Number 1 (Junction Bridge) on Macclesfield Canal,1264,"Bridge 1, Macclesfield Canal"
+5342,Macclesfield Canal Bridge Number 60 at SJ 8927 6506,1265,"Bridge 60, Macclesfield Canal"
+5342,Macclesfield Canal Bridge Number 60 at SJ 8927 6506,1266,Stringers Bridge
+5486,Rochdale Canal Lock Number 92 and Castle Street Bridge,1267,Canal Street Bridge
+5486,Rochdale Canal Lock Number 92 and Castle Street Bridge,1268,Duke's Lock
+5486,Rochdale Canal Lock Number 92 and Castle Street Bridge,1269,"Lock 92, Rochdale Canal"
+5504,Leeds and Liverpool Canal Salterforth Bridge Number 151,1270,Anchor Bridge
+5697,Canal Bridge Number 18,1271,"Bridge 18, Macclesfield Canal"
+5697,Canal Bridge Number 18,1272,Grimshaws Bridge
+5704,West Blackdene Bridge,1273,Blackdene Bridge
+5704,West Blackdene Bridge,1274,Bridge Over River Wear
+5706,"Bridge Number 17 over canal, north of Mitchelfold",1275,"Bridge 17, Macclesfield Canal"
+5706,"Bridge Number 17 over canal, north of Mitchelfold",1276,Mitchells Bridge
+5712,Frosterley Bridge,1277,Frosterley Bridge Over River Wear
+5713,Hag Bridge,1278,Hag Bank Bridge
+5736,"Macclesfield Canal, Bridge Number 38",1279,Black Road Bridge
+5375,Shropshire Union Canal Main Line. Edleston Bridge Number 89,1280,Edleston Bridge
+5377,Hurleston Bridge Number 1,1281,"Bridge 1, Llangollen Canal"
+5380,Candy's Bridge,1282,Bridge Over The Kennet And Avon Canal
+5399,Green Lane Bridge Number 90,1283,David's Bridge
+5400,"Llangollen Branch of the Shropshire Union Canal, Bache House Bridge Number 2",1284,Bache House Bridge
+5403,Canal Bridge No 86,1285,"Bridge 86, Macclesfield Canal"
+5403,Canal Bridge No 86,1286,Rowndes No 2 Bridge
+5404,Canal Bridge No 87,1287,"Bridge 87, Macclesfield Canal"
+5404,Canal Bridge No 87,1288,Kent Green Bridge
+5405,Canal Bridge No 89,1289,"Bridge 89, Macclesfield Canal"
+5406,Bridge No 91,1290,"Bridge 91, Macclesfield Canal"
+5406,Bridge No 91,1291,Tramroad Bridge
+5407,Bridge No 82,1292,"Bridge 82, Macclesfield Canal"
+5407,Bridge No 82,1293,Hockenhall Bridge
+5408,Canal Bridge No 83,1294,"Bridge 83, Macclesfield Canal"
+5408,Canal Bridge No 83,1295,Gravel Pit Bridge
+5409,Canal Bridge No 84,1296,"Bridge 84, Macclesfield Canal"
+5409,Canal Bridge No 84,1297,Deakins Bridge
+5410,Canal Bridge No 85,1298,"Bridge 35, Macclesfield Canal"
+5410,Canal Bridge No 85,1299,Simpson Bridge
+5411,Canal Bridge No 80,1300,"Bridge 80, Macclesfield Canal"
+5411,Canal Bridge No 80,1301,Henshall's Bridge
+5411,Canal Bridge No 80,1302,Henshalls Bridge
+5416,"Canal bridge number 22, 200 metres north west of Clark Green Farmhouse",1303,Barton's Bridge
+5416,"Canal bridge number 22, 200 metres north west of Clark Green Farmhouse",1304,Bartons Bridge
+5416,"Canal bridge number 22, 200 metres north west of Clark Green Farmhouse",1305,"Bridge 22, Macclesfield Canal"
+5417,"Canal bridge number 23, 250 metres west of Winterford Farm",1306,"Bridge 23, Macclesfield Canal"
+5417,"Canal bridge number 23, 250 metres west of Winterford Farm",1307,Wild's Bridge
+5417,"Canal bridge number 23, 250 metres west of Winterford Farm",1308,Wilds Bridge
+5421,Bridge 29 Macclesfield Canal,1309,"Bridge 29, Macclesfield Canal"
+5421,Bridge 29 Macclesfield Canal,1310,Clarke Lane Canal Bridge
+5422,Canal bridge number 28 by Beehive Cottage,1311,"Bridge 28, Macclesfield Canal"
+5423,Canal bridge number 33,1312,"Bridge 33, Macclesfield Canal"
+5423,Canal bridge number 33,1313,Higherfold Bridge
+5423,Canal bridge number 33,1314,Macclesfield Canal Bridge 33
+5209,Trent and Mersey Canal bridge number 211,1315,"Bridge 211, Trent and Mersey Canal"
+5214,The Bridgewater Canal Lloyd Bridge,1316,Lloyd Bridge
+5216,Canal Bridge No 44 on the Macclesfield Canal,1317,"Bridge 44, Macclesfield Canal"
+5216,Canal Bridge No 44 on the Macclesfield Canal,1318,Bullock's Lane Bridge
+5216,Canal Bridge No 44 on the Macclesfield Canal,1319,Bullocks Lane Bridge
+5216,Canal Bridge No 44 on the Macclesfield Canal,1320,Leek Old Road Bridge
+4954,Frank's Bridge,1321,Franks Bridge
+4968,Smardale Bridge,1322,Smardale Bridge over Scandal Beck to south of Smardalegill Viaduct
+4968,Smardale Bridge,1323,Smardale Bridge over Scandal Beck to south of Smardalegill Viaduct (at NGR NY 721 059)
+4975,St Lawrence's Bridge,1324,Appleby Bridge
+6024,Chinese Bridge across north end of Broad Water,1325,"Chinese Bridge, Wrest Park"
+6037,Canal Bridge No 46,1326,"Bridge 46, Macclesfield Canal"
+6037,Canal Bridge No 46,1327,Danes Moss Bridge
+6038,Canal Bridge No 45,1328,"Bridge 45, Macclesfield Canal"
+6038,Canal Bridge No 45,1329,Leek New Road Bridge
+5745,Wharton's Bridge,1330,"Bridge 108, Shropshire Union Canal"
+5746,Bate's  Mill Bridge,1331,"Bridge 109, Shropshire Union Canal"
+5751,Bridge Over Canal In Grounds Of Halton House,1332,Rothschild Bridge
+5760,Canal Bridge No 79,1333,"Bridge 79, Macclesfield Canal"
+5760,Canal Bridge No 79,1334,Peel Lane Bridge
+5761,Bridge No 81,1335,"Bridge 81, Macclesfield Canal"
+5761,Bridge No 81,1336,Oak Farm Bridge
+5776,Huddersfield Narrow Canal No. 85 Division Bridge,1337,Huddersfield Narrow Canal Division Bridge
+7243,Bolton Bridge,1338,Bolton Abbey old bridge
+7246,Bridge at NGR SO452388,1339,Bridge At Ngr So 452388 (That Part In Clehonger Cp)
+7251,Li'le Emilys Bridge,1340,Little Emily's Bridge
+7251,Li'le Emilys Bridge,1341,Miss Emily's Bridge
+5587,Paper House Bridge,1342,Selby Canal Paper House Bridge
+5593,North Bridge,1343,"North Bridge, Ripon"
+7284,Paddock Bridge Number 1,1344,Shropshire Union Canal Paddock Bridge Number 1
+7285,Lockgate Bridge,1345,Shropshire Union Canal Lockgate Bridge
+7289,Platt Mill Bridge,1346,Platt Mill Bridge (That Part In Baschurch Cp)
+7289,Platt Mill Bridge,1347,Platt Mill Bridge (That Part In Ruyton Xi Towns Civil Parish)
+6877,"Talton House, Bridge Approximately 200 Metres North East Of House",1348,Talton House Bridge Approximately 200 Metres North East Of House (That Part In Alderminster Cp)
+5956,Trent and Mersey Canal Bridge over Macclesfield Canal,1349,"Bridge 98, Macclesfield Canal"
+5957,Bridge at National Grid Reference 587 788 about 450 metres south of Stanford Hall,1350,Bridge over River Avon approximately 5 metres north of road bridge
+7397,Drive Bridge over River Gaunless,1351,Trevor's Bridge
+7397,Drive Bridge over River Gaunless,1352,Bishop Trevor's Bridge
+7397,Drive Bridge over River Gaunless,1353,Trevor Bridge
+7401,Trent and Mersey Canal Workhouse Bridge Number 94,1354,"Bridge 94, Trent and Mersey Canal"
+7405,Fordton Bridge,1355,Fordton Bridge (That Part In Crediton Parish)
+4929,Pasha's Bridge,1356,Bridge of the Pasha
+4945,Kosor Bridge,1357,Kosorska Ćuprija
+4945,Kosor Bridge,1358,"Stone bridge on Kosor, the site and remains of a historical building"
+5176,Tra Khuc 1 Bridge,1359,Tra Khuc Bridge
+5177,Isaac Israëlsbrug,1360,Bridge 408
+5177,Isaac Israëlsbrug,1361,Schildersbrug
+5903,"Bridge over the ""broadwater"" in Brocket Park",1362,Paine Bridge
+5935,Remains Of Bridge On River Thames Towpath (South Bank),1363,Staines Bridge
+5805,Trent and Mersey Canal Bridge 42,1364,"Bridge 42, Trent and Mersey Canal"
+5805,Trent and Mersey Canal Bridge 42,1365,Wychnor Bridge
+5809,Trent and Mersey Canal Bridge Number 131,1366,"Bridge 131, Trent and Mersey Canal"
+5820,Stretton Bridge over River Penk,1367,Stretton Bridge Over River Penk (That Part In Brewood Civil Parish)
+5820,Stretton Bridge over River Penk,1368,Stretton Bridge Over River Penk (That Part In Brewood Cp)  Stretton Bridge Over River Penk (That Part In Stretton Cp)
+4894,Oxford Canal Tilting Bridge Approximately 650 Metres South East Of Duke's Cut,1369,Oxford Canal Bridge Number 234
+6308,Trent and Mersey Canal Bridge Number 99 at SJ 8914 3588,1370,"Bridge 99, Trent and Mersey Canal"
+6308,Trent and Mersey Canal Bridge Number 99 at SJ 8914 3588,1371,Siddall's Bridge
+6309,Trent and Mersey Canal Bridge Number 37 off Lichfield Road at SK 2057 1877,1372,Barton Holts Bridge
+6309,Trent and Mersey Canal Bridge Number 37 off Lichfield Road at SK 2057 1877,1373,"Bridge 37, Trent and Mersey Canal"
+6325,Bridge Approximately 125 Metres East South East Of Ladyham,1374,"Bridge Approximately 125 Metres East South East Of Ladyham (Fulbrook Civil Parish),That Part In Burford And Upton And Signet"
+6325,Bridge Approximately 125 Metres East South East Of Ladyham,1375,Bridge Approximately 125 Metres East South East Of Ladyham (That Part In Fulbrook Civil Parish)
+6329,Cosford Bridge,1376,Cosford Bridge (That Part In Albrighton)
+6329,Cosford Bridge,1377,Cosford Bridge (That Part In Shifnal)
+6330,Stableford Bridge,1378,Stableford Bridge (That Portion In Bridgnorth Rural District)
+6338,Pollett's Bridge,1379,Shropshire Union Canal Pollett's Bridge
+6344,Bridge at NGR SJ2484424449,1380,Bridge at NGR SJ24852445
+6344,Bridge at NGR SJ2484424449,1381,Bridge at NGR SJ24852445 (That Part In Llanyblodwel Civil Parish)
+6344,Bridge at NGR SJ2484424449,1382,Bridge at NGR SJ24852445 (That Part In Oswestry Rural Civil Parish)
+6344,Bridge at NGR SJ2484424449,1383,Bridge at NGR SJ 2485 2445 (That Part In Oswestry Rural Civil Parish)
+6344,Bridge at NGR SJ2484424449,1384,Bridge at NGR SJ 2485 2445 (that part in Llanyblodwel CP)
+6085,Broom's Bridge,1385,Broom's Bridge (That Part In Ellesmere Rural Cp)
+6085,Broom's Bridge,1386,Shropshire Union Canal Broom's Bridge (That Part In Whittington Cp)
+6086,Paddock Bridge Number 2,1387,Shropshire Union Canal Paddock Bridge Number 2
+6093,Ilford Bridge (east),1388,Ilford Bridge
+6098,Canal bridge at OS 321300,1389,"Bridge 20, Trent and Mersey Canal"
+6098,Canal bridge at OS 321300,1390,Hicklin's Bridge
+6098,Canal bridge at OS 321300,1391,Hicklins Bridge
+6131,Bridge Over River Welland,1392,Bridge Over River Welland (That Part In Weston By Welland Civil Parish)
+6152,York Bridge,1393,"York Bridge, London"
+6637,"Peak Forest Canal, Wood End Canal Bridge",1394,"Bridge 7, Peak Forest Canal"
+6637,"Peak Forest Canal, Wood End Canal Bridge",1395,Captain Clark's Bridge
+6645,Iron Road Bridge over the New River,1396,"New River, Bridge Carrying Lower Road, Great Amwell at TL 364 131"
+6275,Barrow upon Soar road bridge,1397,Bridge Over The Soar
+6482,Bridge on River Monnow at Trewyn Mill,1398,Bridge over River Monnow Approximately 50 Metres South of Allt Yr Ynys
+6505,Bridge approximately 300 metres north of Downton Castle,1399,Bridge at Main Entrance to Downton Castle
+6531,Rawfold Bridge,1400,Rawfold Bridge (That Part In Dunnerdale With Seathwaite)
+6531,Rawfold Bridge,1401,Rawfold Bridge Approximately 230 Metres To North East Of Duddon Hall
+6531,Rawfold Bridge,1402,Rawfold Bridge Approximately 230 Metres To North East Of Duddon Hall (That Part In Millom Without Civil Parish)
+5185,Fitzgerald Bridge,1403,Mula Mutha Pul
+5185,Fitzgerald Bridge,1404,Old Bund Garden Bridge
+5199,Ishwar Gupta Setu,1405,Kalyani Bridge
+9016,Ponte della Concordia,1406,Ponte Diocleziano
+9025,Puente Navarro,1407,Navarro Bridge
+9033,Van Lang Bridge,1408,Viet Tri - Ba Vi Bridge
+6561,Trent and Mersey Canal Porter's Bridge at SK 452 305,1409,"Bridge 1, Trent and Mersey Canal"
+6561,Trent and Mersey Canal Porter's Bridge at SK 452 305,1410,Porter's Bridge
+6565,Trent and Mersey Canal Scotch Bridge,1411,"Bridge 9, Trent and Mersey Canal"
+6565,Trent and Mersey Canal Scotch Bridge,1412,Fine George Bridge
+6565,Trent and Mersey Canal Scotch Bridge,1413,Scotch Bridge
+6567,Shropshire Union Canal Bridge Number 58,1414,Holling's Bridge
+6567,Shropshire Union Canal Bridge Number 58,1415,Hollings Bridge
+6575,"Macclesfield Canal, bridge number 35 at SJ 929 740",1416,Barrack Road Bridge
+6576,"Macclesfield Canal, Bridge Number 40 at Windmill Lane",1417,"Bridge 40, Macclesfield Canal"
+6576,"Macclesfield Canal, Bridge Number 40 at Windmill Lane",1418,Leadbeater's Bridge
+6576,"Macclesfield Canal, Bridge Number 40 at Windmill Lane",1419,Leadbeaters Bridge
+6584,"Mill bridge, Blaise Castle Estate",1420,"Bridge At Stratford Mill, Blaise Castle Estate"
+6584,"Mill bridge, Blaise Castle Estate",1421,"Hazel Brook Bridge, Blaise Castle Estate"
+6707,Bridge Over River Aire,1422,Calverley Bridge
+7367,Macclesfield Canal Bridge Number 39,1423,Holland's Bridge
+7367,Macclesfield Canal Bridge Number 39,1424,Hollands Bridge
+7367,Macclesfield Canal Bridge Number 39,1425,Macclesfield Canal Bridge Number 39 at SJ 9251 7305
+7389,Hollin Bridge,1426,Leeds And Liverpool Canal Hollin Bridge
+8530,Belchers Lift Bridge,1427,"Belchers Lift Bridge Number 189, At Sp 495 329 Oxford Canal"
+8531,The Bridgewater Canal Grantham's Bridge,1428,Grantham's Bridge
+8538,Macclesfield Bridge,1429,Blow Up Bridge
+8543,Bradley Meadow Bridge (Canal Bridge Number 206),1430,Barley Meadow Bridge
+8543,Bradley Meadow Bridge (Canal Bridge Number 206),1431,Bradley Meadow Bridge
+8543,Bradley Meadow Bridge (Canal Bridge Number 206),1432,"Bridge 206, Trent and Mersey Canal"
+8544,Trent and Mersey Canal Willowgreen Bridge (Canal Bridge Number 208),1433,"Bridge 208, Trent and Mersey Canal"
+8544,Trent and Mersey Canal Willowgreen Bridge (Canal Bridge Number 208),1434,Willowgreen Bridge
+6746,Garnett Bridge,1435,Garnett Bridge over the River Sprint
+6773,Broadbottom Bridge,1436,Besthill Bridge (That Part In Longdendale)
+6775,Peak Forest Canal overbridge on Peak Forest Canal near Buxton Road,1437,Bankend Bridge
+6775,Peak Forest Canal overbridge on Peak Forest Canal near Buxton Road,1438,"Bridge 29, Peak Forest Canal"
+6782,Bourton Bridge,1439,Bridge Carrying A429 Immediately West Of Bourton On The Water
+7502,Poulter's Bridge,1440,Poulters Bridge
+7507,Slade's Bridge,1441,Slades Bridge
+7518,Canal Bridge at OS 279 279,1442,"Bridge 25, Trent and Mersey Canal"
+7518,Canal Bridge at OS 279 279,1443,Coach and Horses Bridge
+7521,Chercombe Bridge,1444,Chercombe Bridge And Attached Railings And Piers (That Part In Newton Abbot Cp)
+7523,Trent and Mersey Canal Deep Dale Bridge Number 17 at SK 3485 2923,1445,"Bridge 17, Trent and Mersey Canal"
+7523,Trent and Mersey Canal Deep Dale Bridge Number 17 at SK 3485 2923,1446,Deep Dale Bridge
+7543,Iford Bridge,1447,Iford Bridge and Causeway
+7543,Iford Bridge,1448,Iford old Bridge
+7572,The Interchange Canal Towpath Bridge Over Private Canal Entrance,1449,Dead dog’s hole
+7573,West Bridge Over The Holy Brook At Coley Park Farm,1450,West Bridge Over The Holy Brook At Coleypark Farm
+7576,"Kennet and Avon Canal Canal Bridge, 100 yards to east of George Inn",1451,"Bridge 183, Kennet and Avon Canal"
+7582,Trent and Mersey Canal bridge number 157 at SJ 7387 5938,1452,"Bridge 157, Trent and Mersey Canal"
+7587,Toll Bridge,1453,"Airmen’s Bridge, Wolvercote"
+7751,Trent Lane Canal Bridge,1454,"Bridge 73, Trent and Mersey Canal"
+7755,"Towpath Bridge, Approximately 300 Metres North West Of Highbridge Road",1455,Blackbrook Junction Bridge
+7756,Bridge Number 12 over High Lane Arm at SJ 9502 8519 on Macclesfield Canal,1456,"Bridge 12, Macclesfield Canal"
+7757,Bridge number 15 at SJ 9528 9011 on Peak Forest Canal,1457,"Bridge 15, Peak Forest Canal"
+7760,Number 9 Bridge on Peak Forest Canal,1458,"Bridge 9, Peak Forest Canal"
+7784,Garret Hostel Bridge Between Clare Bridge And Trinity Bridge On The Cam,1459,Orgasm Bridge
+8161,Bridgewater Canal Church Lane Bridge,1460,"Church Lane Bridge, Grappenhall"
+8165,Trent and Mersey Canal Bridge Number 168,1461,Wardle Canal Bridge
+8167,"Lock, lock gates and swing-bridge, forming Large Lock, Vale Royal",1462,Vale Royal Large Lock
+8172,"Double bridge at Lock No 66, Trent and Mersey Canal",1463,"Bridge 152, Trent and Mersey Canal"
+8867,Trent and Mersey Canal Bridge at Weston  Lock,1464,"Bridge 8, Trent and Mersey Canal"
+8884,Lincolns Inn Bridge,1465,Lincolns Inn Bridge over the River Lune
+8603,British Rail Midland Region London Rugby Line Bridge Number 114 (Parkhill Bridge),1466,Park Hill Bridge
+8603,British Rail Midland Region London Rugby Line Bridge Number 114 (Parkhill Bridge),1467,Parkhill Bridge
+7190,The Toll Bridge,1468,Sandwich Toll Bridge
+7017,"Peak Forest Canal, Manchester Road Canal Bridge",1469,"Bridge 6, Peak Forest Canal"
+7017,"Peak Forest Canal, Manchester Road Canal Bridge",1470,Manchester Road Bridge
+8303,Livesey Hall Bridge,1471,"Livesey Hall Bridge, Number 92"
+7142,Canal Bridge Number 19,1472,Braddock's Bridge
+7142,Canal Bridge Number 19,1473,Braddocks Bridge
+7142,Canal Bridge Number 19,1474,"Bridge 19, Macclesfield Canal"
+7158,Bridge at NGR SJ 2495 3090,1475,Bridge at NGR SJ 2495 3090 (that part in Selattyn and Gobowen CP)
+7896,Bridge approximately 700 metres north east of Heythrop House,1476,Bridge Approximately 700 Metres North East Of National Westminster Bank Staff College
+7900,Culham Cut Bridge,1477,Bridge Over Culham Cut
+7074,Trent and Mersey Canal Bridge Number 60 at SK 079 164,1478,"Bridge 60, Trent and Mersey Canal"
+8030,"Pershore Bridge, South Bridge",1479,Pershore Bridge - South Bridge
+8044,The Royal George Canal Bridge,1480,Royal George Bridge
+7977,Swing Bridge Over River Ouse,1481,Southease Bridge
+7985,Sydney Wharf canal bridge,1482,Sydney Wharf Bridge
+7992,Horseshoe Walk Bridge,1483,Pulteney Gardens Bridge
+7992,Horseshoe Walk Bridge,1484,Canal bridge adjoining Abbey View Lock
+7999,Rolling Bridge Over Ulverston Canal And Associated Accumulator Tower,1485,Ulverston Canal rolling bridge
+8000,"Pulpit Bridge, Watford Park",1486,Armchair Bridge
+8000,"Pulpit Bridge, Watford Park",1487,Bridge No. 69
+8000,"Pulpit Bridge, Watford Park",1488,Lord Henley's Bridge
+8000,"Pulpit Bridge, Watford Park",1489,Pulpit Brige
+8753,Southbury Lane Bridge (MLN1/30 36),1490,Ruscombe Church Bridge
+8764,Tamworth Road Bridge (Spc6 19),1491,Long Eaton station bridge
+8782,Viaducto No. 2,1492,Viaducto 2
+8782,Viaducto No. 2,1493,Viaducto number 2
+8613,Chalk Farm Road Bridge,1494,"Bridge 21, Regent's Canal"
+8613,Chalk Farm Road Bridge,1495,Hampstead Road Bridge
+8615,Rosebery Avenue Viaduct,1496,Rosebery Avenue Bridge Viaduct (That Part In Islington)
+8615,Rosebery Avenue Viaduct,1497,"Rosebery Avenue Viaduct, That Part In The London Borough Of Camden"
+8617,Moat Bridge at Fulham Palace,1498,Moat Bridge And Attached Gate Piers At Entrance To Fulham Palace
+8618,Viaduct Bridge at Hampstead Heath,1499,Viaduct Bridge At Tq 2692 8652
+8626,Sihlbrücke,1500,Sihl Brücke
+8626,Sihlbrücke,1501,Sihlbrucke
+8626,Sihlbrücke,1502,Sihlbruecke
+8627,Militärbrücke,1503,Militaerbruecke
+8627,Militärbrücke,1504,Militär Brücke
+8627,Militärbrücke,1505,Militarbrucke
+8628,Brunaubrücke,1506,Brunau Brücke
+8628,Brunaubrücke,1507,Brunaubrucke
+8628,Brunaubrücke,1508,Brunaubruecke
+8629,Einsteinbrücke,1509,Einstein Brücke
+8629,Einsteinbrücke,1510,Einsteinbrucke
+8629,Einsteinbrücke,1511,Einsteinbruecke
+8630,Utobrücke,1512,Uto Brücke
+8630,Utobrücke,1513,Utobrucke
+8630,Utobrücke,1514,Utobruecke
+8631,Mühlesteg,1515,Muehlesteg
+8631,Mühlesteg,1516,Mühle Steg
+8632,Herterbrücke,1517,Herter Brücke
+8632,Herterbrücke,1518,Herterbrucke
+8632,Herterbrücke,1519,Herterbruecke
+8633,Ampèresteg,1520,Ampère Steg
+8633,Ampèresteg,1521,Amperesteg
+8634,Spulenbrücke,1522,Spulen Brücke
+8634,Spulenbrücke,1523,Spulenbrucke
+8634,Spulenbrücke,1524,Spulenbruecke
+8635,Postbrücke,1525,Post Brücke
+8635,Postbrücke,1526,Postbrucke
+8635,Postbrücke,1527,Postbruecke
+8636,Maneggbrücke,1528,Manegg Brücke
+8636,Maneggbrücke,1529,Maneggbrucke
+8636,Maneggbrücke,1530,Maneggbruecke
+8637,Gessnerbrücke,1531,Gessner Brücke
+8637,Gessnerbrücke,1532,Gessnerbrucke
+8637,Gessnerbrücke,1533,Gessnerbruecke
+8638,Zollbrücke,1534,Zoll Brücke
+8638,Zollbrücke,1535,Zollbrucke
+8638,Zollbrücke,1536,Zollbruecke
+8639,Bärenbrüggli,1537,Baerenbrueggli
+8639,Bärenbrüggli,1538,Bären Brüggli
+8639,Bärenbrüggli,1539,Barenbruggli
+8640,Sihlhölzlibrücke,1540,Sihlhoelzlibruecke
+8640,Sihlhölzlibrücke,1541,Sihlhölzli Brücke
+8640,Sihlhölzlibrücke,1542,Sihlholzlibrucke
+8641,Selnaubrücke,1543,Selnau Brücke
+8641,Selnaubrücke,1544,Selnaubrucke
+8641,Selnaubrücke,1545,Selnaubruecke
+8642,Höcklerbrücke,1546,Höckler Brücke
+8642,Höcklerbrücke,1547,Hocklerbrucke
+8642,Höcklerbrücke,1548,Hoecklerbruecke
+8643,Allmendbrücke,1549,Allmend Brücke
+8643,Allmendbrücke,1550,Allmendbrucke
+8643,Allmendbrücke,1551,Allmendbruecke
+8644,Rudolf-Brun-Brücke (Uraniabrücke),1552,Rudolf Brun Brücke
+8644,Rudolf-Brun-Brücke (Uraniabrücke),1553,Rudolf Brun-Brücke
+8644,Rudolf-Brun-Brücke (Uraniabrücke),1554,Rudolf-Brun-Brucke
+8644,Rudolf-Brun-Brücke (Uraniabrücke),1555,Rudolf-Brun-Bruecke
+8645,Pfingstweidbrücke,1556,Pfingstweid Brücke
+8645,Pfingstweidbrücke,1557,Pfingstweidbrucke
+8645,Pfingstweidbrücke,1558,Pfingstweidbruecke
+8646,Giesshübelbrücke,1559,Giesshübel Brücke
+8646,Giesshübelbrücke,1560,Giesshubelbrucke
+8646,Giesshübelbrücke,1561,Giesshuebelbruecke
+8647,Wipkingerbrücke,1562,Wipkinger Brücke
+8647,Wipkingerbrücke,1563,Wipkingerbrucke
+8647,Wipkingerbrücke,1564,Wipkingerbruecke
+8648,Dreikönigbrücke,1565,Dreikoenigbruecke
+8648,Dreikönigbrücke,1566,Dreikönig Brücke
+8648,Dreikönigbrücke,1567,Dreikonigbrucke
+8649,Walche bridge,1568,Walche Brücke
+8649,Walche bridge,1569,Walchebrucke
+8649,Walche bridge,1570,Walchebrücke
+8649,Walche bridge,1571,Walchebruecke
+8650,Hermetschloobrücke,1572,Hermetschloo Brücke
+8650,Hermetschloobrücke,1573,Hermetschloobrucke
+8650,Hermetschloobrücke,1574,Hermetschloobruecke
+8651,Usteribrücke,1575,Usteri Brücke
+8651,Usteribrücke,1576,Usteribrucke
+8651,Usteribrücke,1577,Usteribruecke
+8652,Regensbergbrücke,1578,Regensberg Brücke
+8652,Regensbergbrücke,1579,Regensbergbrucke
+8652,Regensbergbrücke,1580,Regensbergbruecke
+8653,Duttweilerbrücke,1581,Duttweiler Brücke
+8653,Duttweilerbrücke,1582,Duttweilerbrucke
+8653,Duttweilerbrücke,1583,Duttweilerbruecke
+8654,Rosengartenbrücke,1584,Rosengarten Brücke
+8654,Rosengartenbrücke,1585,Rosengartenbrucke
+8654,Rosengartenbrücke,1586,Rosengartenbruecke
+8655,Dammsteg,1587,Damm Steg
+8655,Dammsteg,1588,Dammsteg (Zürich)
+8656,Gänziloobrücke,1589,Gaenziloobruecke
+8656,Gänziloobrücke,1590,Gänziloo Brücke
+8656,Gänziloobrücke,1591,Ganziloobrucke
+8657,Nordbrücke,1592,Nord Brücke
+8657,Nordbrücke,1593,Nordbrucke
+8657,Nordbrücke,1594,Nordbruecke
+8658,Letten-Viadukt,1595,Letten Viadukt
+8659,Lettensteg,1596,Letten Steg
+8666,Aron Wolff Berlijnbrug,1597,Bridge 431
+8680,Swinburne Bridge,1598,Sylvan Avenue Bridge
+8684,Madison Street Bridge,1599,Madison Street Bridge No. 2
+8688,ponte dei Veneziani,1600,Ponte dei Veneziani
+8689,ponte di San Donato,1601,Ponte di San Donato
+8690,Ponte degli Alidosi,1602,Ponte Alidosi
+9648,Ponte Muto,1603,Ponte delle Voze
+9652,ponte degli Sbirri,1604,Ponte degli Sbirri
+9658,Ancient Roman bridge,1605,Ponte sull'Alferello
+5736,"Macclesfield Canal, Bridge Number 38",1606,"Bridge 38, Macclesfield Canal"
+5737,"Macclesfield Canal, Bridge Number 43 at SJ 924 719",1607,"Bridge 43, Macclesfield Canal"
+5737,"Macclesfield Canal, Bridge Number 43 at SJ 924 719",1608,Foden Bank Bridge
+6356,Shropshire Union Canal Turnover Bridge No 3,1609,Shropshire Union Canal Bridge Number 3 (Turnover Bridge)
+6370,Oxford Canal Towpath Bridge At Duke's Cut Lock,1610,Oxford Canal Bridge 232
+6376,Serpentine Bridge,1611,Palladian Bridge
+6390,Bridge Over River Great Ouse To North Of Thornborough,1612,Leckhampstead Bridge
+6912,"Macclesfield Canal, Bridge Number 41 at Richmond Hill",1613,Verdon Bridge
+6912,"Macclesfield Canal, Bridge Number 41 at Richmond Hill",1614,Verdon's Bridge
+6912,"Macclesfield Canal, Bridge Number 41 at Richmond Hill",1615,Verdons Bridge
+6914,"Macclesfield Canal, Bridge Number 36 at SJ 9269 7372",1616,"Bridge 36, Macclesfield Canal"
+6916,Trent and Mersey Canal Andre Mills Bridge Number 92,1617,Andre Mills Bridge
+6916,Trent and Mersey Canal Andre Mills Bridge Number 92,1618,"Bridge 92, Trent and Mersey Canal"
+7701,Old Mill Bridge,1619,Bridge At Sx 862 519 (That Part In Dartmouth Cp)
+7466,Little Tunnel Bridge,1620,Little Tunnel Bridge (Including Canal Tunnel)
+6948,"Crossfield Bridge, Lymm",1621,Bridge over brook and dell at head of Lymm Dam
+6951,Canal Bridge Number 27,1622,"Bridge 27, Macclesfield Canal"
+6951,Canal Bridge Number 27,1623,Hurst Lane Bridge
+6966,Bridge Over River Calder And Attached Walling,1624,Boy Bridge
+8251,Number 12 Bridge on Peak Forest Canal,1625,"Bridge 12, Peak Forest Canal"
+7805,Hollingshead Bridge,1626,Middlewich Branch Canal: Hollingshead Bridge at SJ 675 613
+7806,Eardswick Bridge,1627,Middlewich Branch Canal: Eardswick Bridge at SJ 670 599
+7807,Eardswick Hall Bridge,1628,Middlewich Branch Canal: Eardswick Hall Bridge at SJ 671 602
+7813,Trent and Mersey Canal bridge number 210,1629,"Bridge 210, Trent and Mersey Canal"
+7813,Trent and Mersey Canal bridge number 210,1630,Ryan's Bridge
+7845,Devil's Backbone Bridge,1631,Horsebrook Bridge
+8350,Old Quay Bridge,1632,Old Quay Swing Bridge
+8350,Old Quay Bridge,1633,Wigg Island Swing Bridge
+8366,Workington Bridge,1634,Calva bridge
+8742,Bridge 74,1635,Brug 74
+8742,Bridge 74,1636,Kerksluis
+8743,Bridge 25,1637,Brug 25
+8744,Bridge 39,1638,Brug 39
+8745,Podklášterský most,1639,Bridge of Podklášteří
+8745,Podklášterský most,1640,Podklášterský bridge
+9690,Diamantbewerkersbrug,1641,Bridge 252
+9691,Kaap de Goede Hoopbrug,1642,Bridge 256
+9693,Henrietta Leavittbrug,1643,Bridge 195
+9694,Titaantjesbrug,1644,Bridge 196
+9828,Tante Saarbrug,1645,Bridge 31
+8195,Dürwaringbrücke,1646,Dürwaring-Brücke
+8922,Liesbeth den Uylbrug,1647,Bridge 834
+8924,Ideal Cement bridge,1648,"Bridge (Stratton, Nebraska)"
+8927,Cecilia van Alphen-Jagtmanbrug,1649,Bridge 912
+8928,Bridge 72,1650,Brug 72
+8929,Bridge 62,1651,Brug 62
+8929,Bridge 62,1652,Grote Brouwerssluis
+8930,Haringpakkersbrug,1653,Bridge 58
+8900,De Arendbrug,1654,Bridge 1973
+8900,De Arendbrug,1655,Gashoudersbrug
+8901,Jacobus Craandijkbrug,1656,Bridge 138
+8901,Jacobus Craandijkbrug,1657,Jacob Craandijkbrug
+8906,Tunca Bridge,1658,Ekmekçizade Ahmed Pasha Bridge
+8906,Tunca Bridge,1659,Tunca Köprüsü
+8907,Haburman Bridge,1660,Haburman Köprüsü
+8912,Bridge 96,1661,Brug 96
+8914,Bridge 75,1662,Brug 75
+8985,Bridge 78,1663,Brug 78
+8985,Bridge 78,1664,Gooyersbrug
+8998,Pesthuysbrug,1665,Bridge 181
+8999,Osdorperbrug,1666,Bridge 178
+9000,Jean Dulieubrug,1667,Bridge 140
+9002,Bridge 145,1668,Brug 145
+9004,Ketelhuisbrug,1669,Bridge 1923
+9431,Stara Ćuprija,1670,Old stone bridge in Konjic
+9431,Stara Ćuprija,1671,"Remains of the Old Stone Bridge in Konjic, the historic structure"
+9438,Sam-pán-kiô,1672,Mihashichō
+9438,Sam-pán-kiô,1673,Sam-pán-kiâu
+9439,Fremantle Railway Bridge,1674,Fremantle railway bridge
+9439,Fremantle Railway Bridge,1675,Freo railway bridge
+9439,Fremantle Railway Bridge,1676,North Fremantle Railway Bridge
+9328,Bridge 23,1677,Brug 23
+9329,Kees Fensbrug,1678,Bridge 49
+9330,Rita Reysbrug,1679,Bridge 1866
+9681,Bessie Smithbrug,1680,Bridge 1867
+9682,Pia Beckbrug,1681,Bridge 1868
+9683,Karl Popperbrug,1682,Bridge 305
+9684,Frans van Goolbrug,1683,Bridge 709
+9685,Conny van Rietschotenbrug,1684,Bridge 607
+9686,Veenderijbrug,1685,Bridge 639
+9687,Henny de Swaanbrug,1686,Bridge 714
+9688,Ina Boudier-Bakkerbrug,1687,Bridge 609
+9689,Na-Druk-Geluksbrug,1688,Bridge 696
+9172,Bridge 569,1689,Brug 569
+9173,Bridge 527,1690,Brug 527
+7718,"Wern Bridge (Number 94) Causeway Lane, Wern",1691,Bridge No. 94
+7718,"Wern Bridge (Number 94) Causeway Lane, Wern",1692,Wern Bridge
+7721,Llangwarren Bridge,1693,Pont Llangwarren (partly in Scleddau Community)
+7724,Rhydycar Canal Bridge,1694,Iron Canal Bridge from Rhydycar
+8376,Caersws Bridge,1695,Caersŵs Bridge
+8392,Pont Llangorwen,1696,Llangorwen Bridge
+8397,Bridge next to Telford Inn,1697,"Bridge 29, Llangollen Canal"
+8403,Aberhoyw Bridge,1698,Canal Bridge No 126
+8404,Old House Bridge,1699,Canal Bridge No 127
+8405,Panteague Upper Bridge,1700,Canal Bridge No 129
+8406,Lower Lock Bridge,1701,Canal Bridge No 132
+8407,Coombes Lock Bridge,1702,Canal Bridge No 134
+8408,Tofs Lock Bridge,1703,Canal Bridge No 135
+8445,Dyfnant Bridge,1704,Canal Bridge No 125
+8446,Dark Bridge,1705,Canal Bridge No 109
+8447,Lower Yard Bridge,1706,Canal Bridge No 114
+8450,Canal Bridge over Monmouthshire and Brecon Canal at Darren Road,1707,Canal Bridge over Monmouthshire and Brecon Canal at Darran Road (partly in Crosskeys Community)
+8461,Ty-ffynnon Bridge over the Monmouthshire and Brecon Canal & attached revetments and Lock,1708,Ty-ffynnon Bridge over the Monmouthshire and Brecon Canal and Lock (partly in Malpas community)
+8467,Pont-y-cim,1709,Pont y Cim
+8472,Ynys Bridge,1710,Ynys Bridge (partly in Pentyrch community)
+8814,Pont Dologau,1711,Pont Dologau (partly in Ysbyty Ystwyth community)
+8827,Bridge 191,1712,Brug 191
+8829,Schellen bridge,1713,Schellenbrücke
+8830,Cronwork Bridge,1714,Kronverksky bridge
+8997,Hennetjesbrug,1715,Bridge 179
+8729,Joes Kloppenburgbrug,1716,Bridge 5
+8730,Jules Schelvisbrug,1717,Artisbrug
+8730,Jules Schelvisbrug,1718,Bridge 264
+8733,Gustav Leonhardt bridge,1719,Bridge 449
+8740,Puente Calicanto,1720,Puente calicanto
+9420,Buiksloter Kerkepadbrug,1721,Bridge 364
+9421,Bridge 372,1722,Brug 372
+9422,Bridge 373,1723,Brug 373
+9423,Bakkersbrug,1724,Bridge 375
+9520,Postje van Gerrit Vreeling,1725,Bridge 351
+9521,Schellingwouder Kerkepadbrug,1726,Bridge 377
+9523,Wisukam Narueman Bridge,1727,Saphan Vissukham Narueman
+9523,Wisukam Narueman Bridge,1728,Saphan Wisukam Narueman
+9523,Wisukam Narueman Bridge,1729,Vissukham Narueman Bridge
+9526,Chaturaphak Rangsarit Bridge,1730,Saphan Khao
+9527,Naris Damrat bridge,1731,Saphan Naris Damrat
+9530,Bridge 386,1732,Brug 386 (in Amsterdam)
+9531,Bridge 387,1733,Brug 387
+9532,Wezenbrug,1734,Bridge 339
+9533,Chaloem Wan Chat bridge,1735,Saphan Chaloem Wan Chat
+9533,Chaloem Wan Chat bridge,1736,Saphan Wan Chat
+9533,Chaloem Wan Chat bridge,1737,Wan Chat bridge
+9535,Phitthaya Sathian Bridge,1738,Phitthayasathian Bridge
+9535,Phitthaya Sathian Bridge,1739,Saphan Phitthayasathian
+9594,Wil de Graaffbrug,1740,Bridge 393
+9595,Bierstekerspost,1741,Bierstekersbrug
+9595,Bierstekerspost,1742,Bridge 343
+9596,Bridge 332,1743,Brug 332
+9598,Bridge 414,1744,Brug 414
+9830,Fré Cohenbrug,1745,Bridge 341
+9831,Bridge 47,1746,Brug 47
+9536,Wim Sonneveldbrug,1747,Bridge 175
+9537,Almeda Road Bridge over Brays Bayou,1748,B-026001-001
+9539,Pieter Goemansbrug,1749,Bestedelingenbrug
+9539,Pieter Goemansbrug,1750,Bridge 93
+9556,Judith Leysterbrug,1751,Bridge 176
+9559,Sheikh Jaber al-Ahmad al-Sabah Causeway,1752,Jaber Causeway
+9429,Bloeddonorbrug,1753,Bridge 701
+9331,Old Lodhi Bridge,1754,Athpula
+9331,Old Lodhi Bridge,1755,Khairpur ka Pul
+9631,De Duifbrug,1756,Bridge 71
+9631,De Duifbrug,1757,Duifbrug
+9631,De Duifbrug,1758,Duyfjesbrug
+9631,De Duifbrug,1759,Duyfjessluis
+9632,Bridge 88,1760,Brug 88
+9635,Pa Sembrug,1761,Bridge 1145
+9636,Bridge 37,1762,Brug 37
+8986,Hendrick de Keijserbrug,1763,Bridge 77
+8986,Hendrick de Keijserbrug,1764,Henrick de Keijser Bridge
+8986,Hendrick de Keijserbrug,1765,Henrick de Keijserbrug
+8990,Bridge 67,1766,Brug 67
+8991,Bridge 705,1767,Brug 705
+8992,Bridge 85,1768,Brug 85
+8993,Bridge 89,1769,Brug 89
+8995,Caetsbaanbrug,1770,Bridge 112
+8787,Arzobispo's bridge,1771,El Puente del Arzobispo
+8787,Arzobispo's bridge,1772,"Arzobispo's bridge, El Puente del Arzobispo"
+8790,Ponte sobre o Rio Ponsul,1773,Roman bridge over Ponsul river
+8792,Sloterdijkerbrug,1774,Bridge 321
+9169,Mirakelbrug,1775,Bridge 152
+9170,Melkfabriekbrug,1776,Bridge 1900
+9171,Staatsliedenbrug,1777,Bridge 139
+9408,Ritsaert ten Catebrug,1778,Bridge 135
+9410,Viaducte de Tosa,1779,Pont de Tosa
+9411,Bridge 102,1780,Brug 102
+9413,Bridge 115,1781,Brug 115
+9417,Bridge 117,1782,Brug 117
+9418,Bridge 126,1783,Brug 126
+9637,Bridge 38,1784,Brug 38
+9638,Latjesbrug,1785,Bridge 50
+9639,Bridge 51,1786,Brug 51
+8976,Bridge 52,1787,Brug 52
+8977,Bridge 53,1788,Brug 53
+8978,Noordsche Compagniebrug,1789,Bridge 54
+8979,Pastoorsbrug,1790,Bridge 55
+8980,Bridge 56,1791,Brug 56
+8981,Bridge 66,1792,Brug 66
+8982,Bridge 81,1793,Brug 81
+9406,Bridge 95,1794,Brug 95
+9407,Bridge 97,1795,Brug 97
+9083,Bridge 1884,1796,Brug 1884
+9084,Looierssluis,1797,Bridge 103
+9085,Bridge 110,1798,Brug 110
+9086,Oesjesduiker,1799,Bridge 114
+9087,Atlas Maiorbrug,1800,Atlasbrug
+9087,Atlas Maiorbrug,1801,Bridge 120
+9088,Bridge 830,1802,Brug 830
+9155,Bridge 159,1803,Brug 159
+9157,Birsbrücke (1823) und Brunnen (1840),1804,Nepomukbrücke (Dornach)
+9158,Biasca oratory of Saint Petronilla and bridge,1805,Oratorio di Santa Petronilla e ponte
+9159,Merla Bridge,1806,Ponte della Merla
+9161,Gesher Hahdot,1807,Gesher Ha'ARI
+9163,The three Bridges,1808,Les trois ponts
+9164,Merjen Bridge,1809,Merjenbrücke
+9050,Bridge 148,1810,Brug 148
+9050,Bridge 148,1811,Dommersbrug
+9051,Groentemarktbrug,1812,Bridge 156
+9248,Smederij Meisterbrug,1813,Bridge 164
+9249,Bridge 168,1814,Brug 168
+9251,Belle van Zuylenbrug,1815,Bridge 184
+9253,Bridge 2003,1816,Brug 2003
+9174,Piet Bakkerbrug,1817,Bridge 715
+9175,Jan Brouwerbrug,1818,Bridge 765
+9176,Bridge 436,1819,Brug 436
+9177,Bridge 508,1820,Brug 508
+9177,Bridge 508,1821,Drogebrug
+9178,Bridge 543,1822,Brug 543
+9179,Bridge 441,1823,Brug 441
+9443,Bridge 606,1824,Brug 606
+9444,Bridge 608,1825,Brug 608
+9599,Ina Boekbinderbrug,1826,Bridge 416
+9600,Bridge 418,1827,Brug 418
+9180,Bridge 438,1828,Brug 438
+9185,Bridge 446,1829,Brug 446
+9186,Bridge 445,1830,Brug 445
+9388,Bridge 447,1831,Brug 447
+9389,Bridge 448,1832,Brug 448
+9391,James Wattbrug,1833,Bridge 460
+9393,Kramatwegbrug,1834,Bridge 459
+9394,Bridge 627,1835,Brug 627
+9679,Han van Zomerenbrug,1836,Bridge 402
+9680,Ernst Cahn en Alfred Kohnbrug,1837,Bridge 401
+9053,Desideriusbrug,1838,Bridge 396
+9054,Lof der zotheidbrug,1839,Bridge 394
+9056,Geert Geertsenbrug,1840,Bridge 395
+9057,Los postje,1841,Bridge 374
+9057,Los postje,1842,Los postbruggetje
+9060,Leeuwenputbrug,1843,Bridge 371
+9061,Bridge 421,1844,Brug 421
+9445,Bridge 435,1845,Brug 435
+9446,Geurt Brinkgrevebrug,1846,Boomsluis
+9446,Geurt Brinkgrevebrug,1847,Bridge 296
+9451,Jincheon Nongdari Bridge,1848,Jincheon Nonggyo
+9615,Bridge 432,1849,Brug 432
+9615,Bridge 432,1850,Nollewoudsbrug
+9616,Heibrug,1851,Bridge 4
+9617,Bridge 434,1852,Barometerbrug
+9617,Bridge 434,1853,Brug 434
+9618,Kenjeran Bridge,1854,"Kenjeran Bridge, Surabaya"
+9618,Kenjeran Bridge,1855,Suroboyo Bridge
+10124,Hein Donnerbrug,1856,Bridge 1922
+10125,Horst Blankenburgbrug,1857,Bridge 2293
+10126,Jacob Heinenbrug,1858,Bridge 503
+10127,Jan Wilsbrug,1859,Bridge 2247
+10128,Johan Cruijffbrug,1860,Bridge 2238
+10129,Johan Neeskensbrug,1861,Bridge 2237
+10130,Johnny Repbrug,1862,Bridge 2184
+10131,Lex van Deldenbrug,1863,Bridge 808
+10132,Louis J. Welterbrug,1864,Bridge 794
+10133,M. Justbrug,1865,Bridge 803
+10583,Moeder Alacoquebrug,1866,Bridge 789
+10584,Piet Keizerbrug,1867,Bridge 2234
+10585,Piet Peelenbrug,1868,Bridge 786
+10586,Ruud Krolbrug,1869,Bridge 2232
+10587,Sjaak Swartbrug,1870,Bridge 2233
+10588,Titus Brandsmabrug,1871,Bridge 792
+9667,Lo Passador bridge,1872,Lo Passador
+9668,Bridge 472,1873,Brug 472
+9669,Bridge 473,1874,Brug 473
+10712,Bridge 474,1875,Brug 474
+10713,Bridge 475,1876,Brug 475
+10716,Ponte da Conceição,1877,Da Conceição Bridge
+10717,Ponte Eunápio Queiroz,1878,Ponte Eunápio Pelthier de Queiroz
+10723,Saskia van Uijlenburgbrug,1879,brug 171P
+10735,Ferdinand Bordewijkbrug,1880,Bridge 616
+10736,Pernaubrug,1881,Brug 2425
+10737,Bridge 695,1882,Brug 695
+10121,Arie Haanbrug,1883,Bridge 2240
+10122,Gerrie Mührenbrug,1884,Bridge 2235
+10123,Gwijde van Henegouwenbrug,1885,Bridge 805
+10589,Truus Wijsmullerbrug,1886,Bridge 793
+10590,Velibor Vasovicbrug,1887,Bridge 1906
+10591,W.A. Meelhuysenbrug,1888,Bridge 795
+10591,W.A. Meelhuysenbrug,1889,W.A.Meelhuysenbrug
+10592,Wim Suurbierbrug,1890,Bridge 2239
+10700,Bridge 677,1891,Brug 677
+10702,Brug van Broerse,1892,Bridge 553
+10704,Bridge 658,1893,Brug 658
+10705,Bridge 688,1894,Brug 688
+10706,Bridge 692,1895,Brug 692
+9254,Arend Westermanbrug,1896,Bridge 186
+9258,Bridge 643,1897,Brug 643
+9263,Sleutelbrug,1898,Bridge 201
+9264,Westergasbrug,1899,Bridge 193
+9265,Bridge 2010,1900,Brug 2010
+9266,Bridge 194,1901,Brug 194
+9274,Stoofbrug,1902,Bridge 214
+9274,Stoofbrug,1903,Stoofsteegbrug
+10708,Bridge 1818,1904,Brug 1818
+10709,Piet Mondriaanbrug,1905,brug 147P
+10710,Postjeswegbrug,1906,brug 148P
+10711,Brug 2121,1907,Voet- en fietsbrug Erasmusgracht
+11145,Bridge 659,1908,Brug 659
+11146,Bridge 673,1909,Brug 673
+11148,Bridge 682,1910,Brug 682
+11149,Bridge 660,1911,Brug 660
+11155,Bridge 661,1912,Brug 661
+11156,Bridge 683,1913,Brug 683
+11157,Duizendste brug,1914,Bridge  684
+9803,Bridge 667,1915,Brug 667
+9620,Prins Frisobridge,1916,Bridge 430
+9621,Zorgvliedbrug,1917,Bridge 424
+9670,Bridge 427,1918,Brug 427
+9671,Bridge 422,1919,Brug 422
+9672,Bridge 411,1920,Brug 411
+9674,Bridge 409,1921,Brug 409
+9674,Bridge 409,1922,Muziekbrug
+9677,Boerenweteringbrug,1923,Bridge 406
+9985,Bridge 69,1924,Antiquairsbrug
+9985,Bridge 69,1925,Brug 69
+9986,Bridge 87,1926,Brug 87
+9986,Bridge 87,1927,Spiegelbrug
+9987,Blauwezandbrug,1928,Bridge 92
+8983,Johnny & Jonesbrug,1929,Bridge 433
+8984,Tineke Guilonardbrug,1930,Bridge 611
+9398,Ad Grimmonbrug,1931,Bridge 1915
+9399,Watersnoodbrug,1932,Bridge 943
+9400,Lirabrug,1933,Bridge 1883
+9401,Muiderberg Bridge,1934,Bridge 989
+9404,Ben Ali Libibrug,1935,Bridge 838
+9405,Bridge 94,1936,Brug 94
+9062,Wim Ibobrug,1937,Bridge 1774
+9067,Bet van Beerenbrug,1938,Bridge 210
+9068,Vredenburgerbrug,1939,Bridge 209
+9082,Gerben Wagenaarbrug,1940,Bridge 357
+9082,Gerben Wagenaarbrug,1941,Kraaienpleinbrug
+10334,Oosterbeerbrug,1942,Bridge 354
+9804,Bridge 669,1943,Brug 669
+9816,Bridge 476,1944,Brug 476
+9820,Benkei Bridge,1945,Benkei Bashi
+10388,Bridge 679,1946,Brug 679
+10388,Bridge 679,1947,Brug Oeverpad
+10401,Ballytiglea Bridge,1948,Ballyteigelea Bridge
+10411,Butler's Bridge,1949,Butlers Bridge
+10353,"Blackwater Bridge, Fermoy",1950,Fermoy Bridge
+9275,Bridge 213,1951,Brug 213
+9102,Bridge 212,1952,Brug 212
+9107,Oost-Indische Huisbrug,1953,Bridge 223
+9333,Bridge 218,1954,Brug 218
+9334,Bridge 216,1955,Brug 216
+9336,Норкский мост,1956,Гетарсккий мост
+9622,Bridge 226,1957,Brug 226
+9624,Maria Woesthovenbrug,1958,Bridge 620
+9624,Maria Woesthovenbrug,1959,Maria Woestenburgbrug
+10117,Bridge 7,1960,Brug 7
+10226,Lijnbaansbrug,1961,Bridge 10
+10227,Bridge 11,1962,Brug 11
+10228,Corsgenbrug,1963,Bridge 12
+10230,Bridge 15,1964,Brug 15
+10231,Melkmeisjesbrug,1965,Bridge 16
+10232,West-Indische huisbrug,1966,Bridge 17
+9089,Pansemertbrug,1967,Bridge 124
+9090,Bridge 131,1968,Brug 131
+9091,Bridge 829,1969,Brug 829
+9092,Anna Paulownabrug,1970,Bridge 136
+9092,Anna Paulownabrug,1971,Oranje Nassaubrug
+9092,Anna Paulownabrug,1972,Willemsparkbrug
+9093,Korrelbrug,1973,Bridge 143
+9094,Bridge 144,1974,Brug 144
+9095,Jean-Paul Sartrebrug,1975,Bridge 1264
+9395,Hugo de Vriesbrug,1976,Bridge 457
+9397,Bridge 461,1977,Brug 461
+9659,Bridge 463,1978,Brug 463
+9659,Bridge 463,1979,Van Slingelandtbrug
+9660,Bridge 466,1980,Brug 466
+9663,Witte Boogbrug,1981,Bridge 469
+9664,Bridge 470,1982,Brug 470
+9665,Slachthuisbrug,1983,Bridge 262
+9666,Sommot Amon Mak Bridge,1984,Saphan Sommot Amon Mak
+9666,Sommot Amon Mak Bridge,1985,Sommot Amon Mak bridge
+9988,Bridge 130,1986,Brug 130
+9988,Bridge 130,1987,Trapjesbrug
+9989,Berensluis,1988,Bridge 65
+9560,Ponte Medioevale sul torrente Gottero,1989,Ponte Boera
+9566,Bridge 118,1990,Brug 118
+9464,Saphan Mon,1991,Mon Bridge
+9576,Chongar bridges,1992,Chonhar bridge
+9576,Chongar bridges,1993,Chonhar Railway bridge
+9577,Ponte Flaiano,1994,Ponte Ennio Flaiano
+9579,Calzola Bridge,1995,bridge of Calzola
+9587,Le Van Sy Bridge,1996,Truong Minh Giang Bridge
+10626,Tsurumigawa Bridge,1997,Tsurumigawabashi
+10110,Payra Bridge,1998,Lebukhali Bridge
+10115,Bridge 6,1999,Brug 6
+10115,Bridge 6,2000,Gasthuismolenbrug
+12842,Bridge 500,2001,Brug 500
+12843,Bridge 549,2002,Brug 549
+12844,Bridge 801,2003,Brug 801
+12943,Bridge 802,2004,Brug 802
+12944,Bridge 835,2005,Brug 835
+12945,Bridge 815,2006,Brug 815
+12950,Bridge No. 149 at SJ 7685 5888,2007,"Bridge 149, Trent and Mersey Canal"
+12950,Bridge No. 149 at SJ 7685 5888,2008,Canal bridge number 149
+12951,Mission Boulevard Bridge,2009,Mission Blvd. Bridge
+12951,Mission Boulevard Bridge,2010,Mission Street Bridge
+12951,Mission Boulevard Bridge,2011,Rubidoux Bridge
+12951,Mission Boulevard Bridge,2012,Santa Ana Bridge
+12951,Mission Boulevard Bridge,2013,Santa Ana River Bridge
+12952,Bridge No 146,2014,"Bridge 146, Trent and Mersey Canal"
+12952,Bridge No 146,2015,Canal bridge number 146
+12953,Bridge No 148,2016,"Bridge 148, Trent and Mersey Canal"
+12953,Bridge No 148,2017,Canal bridge number 148
+12954,Bridge number 137 (Hall's Bridge) at SJ 8159 5622,2018,Hall's Bridge
+12966,Road Bridge opposite east end of Reservoir Dam,2019,Bridge near Reservoir Dam
+12255,Bridge Number 54,2020,"Bridge 54, Macclesfield Canal"
+12255,Bridge Number 54,2021,Canal bridge number 54
+12255,Bridge Number 54,2022,Daintrys Road Bridge
+12256,Bridge Number 55,2023,"Bridge 55, Macclesfield Canal"
+12256,Bridge Number 55,2024,Peckerspool Wood Bridge
+12257,Bridge Number 56,2025,"Bridge 56, Macclesfield Canal"
+12257,Bridge Number 56,2026,Canal bridge number 56
+12257,Bridge Number 56,2027,Swindalls Bridge
+12262,Carroll Avenue Bridge,2028,Carroll Ave Bridge
+9931,Parnell Bridge,2029,Sally's Bridge
+9934,Clarinbridge Bridge,2030,Clarin Bridge
+10654,Bunnahown (Gowlamore) Bridge,2031,Gowlamore Bridge
+10657,Claregalway Bridge,2032,The Nine Arches
+10669,Chambers Bridge and Lock,2033,Chamber's Bridge and Lock
+10687,Landenstown Bridge and Lock,2034,Lock 17
+10687,Landenstown Bridge and Lock,2035,17th Lock
+9513,Templemore Railway Station Bridge,2036,Greenwood Bridge
+9763,Wexford Bridge,2037,Wexford bridge
+9787,Arklow Bridge,2038,19 Arches Bridge
+9787,Arklow Bridge,2039,Nineteen Arches Bridge
+10752,Bridge 854,2040,Brug 854
+10756,Jan Marsisbrug,2041,Bridge 309
+10758,Conscience,2042,Brug 1984
+10759,Idee,2043,Idea
+10759,Idee,2044,Brug 1985
+9833,Light,2045,Bridge 1988
+9834,Kunst,2046,Art
+9834,Kunst,2047,Bridge 1987
+9835,Society,2048,Bridge 1991
+9836,Wetenschap,2049,Science
+9836,Wetenschap,2050,Bridge 1995
+11058,Laghy Bridge,2051,Laghey Bridge
+11070,Killorglin Bridge,2052,Laune Bridge
+10498,Shannon Road Bridge,2053,Athlone Town Bridge
+10517,Muine Bheag Lifting Bridge,2054,Bagenalstown Lifting Bridge
+10530,Curravogy Bridge,2055,Corravogy Bridge
+10450,Finnea Bridge,2056,Finea Bridge
+10450,Finnea Bridge,2057,The Bridge of Finnea
+9137,New Dinin Bridge,2058,Gragara Bridge
+9146,Mount Garrett Bridge,2059,Ferrymountgarrett Bridge
+9146,Mount Garrett Bridge,2060,Mountgarrett Bridge
+9208,Cloughansoun Bridge,2061,Cloghansoun Bridge
+9241,Carrigglass Bridge,2062,Carrigglas Bridge
+9982,Sheefry Bridge,2063,Sheeffry Bridge
+10071,Vicar Bridge,2064,Vicar's Bridge
+10076,Tobermannan Bridge,2065,Tobermanan Bridge
+10082,33rd Lock,2066,Lock 33
+10095,Campbell Bridge,2067,Campbell's Bridge
+10032,Sir Thomas' Bridge,2068,Sir Thomas's Bridge
+10032,Sir Thomas' Bridge,2069,Two Mile Bridge
+10211,Poulsack Bridge,2070,Brissal Bridge
+10212,Clonegal Bridge,2071,Clonegall Bridge
+10648,Karađoz-beg bridge in Blagaj,2072,"Karađoz beg bridge in Blagaj, the historic building"
+10650,Bridge 271,2073,Brug 271
+10651,Bridge 253,2074,Brug 253
+10863,Auke Bijlsmabrug,2075,Bridge 249
+10864,Bridge 231,2076,Postjesbrug
+10865,Theo Boschbrug,2077,Bridge 230
+10865,Theo Boschbrug,2078,Moddermolenbrug
+10866,Michel Foucaultbrug,2079,Bridge 699
+10867,Mary Wollstonecraftbrug,2080,Bridge 630
+9628,Hannah Arendtbrug,2081,Bridge 622
+9629,Bridge 228,2082,Brug 228
+9794,Dirk van Nimwegenbrug,2083,Bridge 241
+10641,Walter Süskindbrug,2084,Bridge 237
+10642,Damiaanbrug,2085,Father Damien bridge
+10642,Damiaanbrug,2086,Pater Damianbrug
+10643,Zennegat bridge,2087,Zennegatbrug
+10644,Sue Ryder Bridge,2088,Most Sue Ryder
+10645,Charley Toorop's bridge,2089,Bridge 656
+9096,Westertoegangsbrug,2090,Westertoegang
+9096,Westertoegangsbrug,2091,Bridge 147
+9099,Van der Pekbrug,2092,Bridge 995
+9100,Elsje Christiaensbrug,2093,Brug 2474
+9042,Bridge 166,2094,Brug 166
+9044,Wasknijper,2095,Bridge 177
+9046,Bridge 180,2096,Brug 180
+9047,Bridge 182,2097,Brug 182
+9049,Sal Santenbrug,2098,Bridge 492
+10233,Van Mierlobrug,2099,Bridge 18
+10233,Van Mierlobrug,2100,Hans van Mierlobrug
+10234,Bridge 19,2101,Brug 19
+10255,Anton Jolingbrug,2102,Bridge 20
+10256,Bridge 365,2103,Brug 365
+10257,Bridge 24,2104,Brug 24
+10258,Bridge 26,2105,Brug 26
+10273,Doi Jyut Bridge,2106,Dai Yue Qiao
+10273,Doi Jyut Bridge,2107,Doi Jyut Kiu
+10807,Maa Cung Bridge,2108,Ma Cung Bridge
+10807,Maa Cung Bridge,2109,Maa Cung Kiu
+11133,Tooleybuc Bridge,2110,RTA Bridge No. 3244
+11133,Tooleybuc Bridge,2111,Tooleybuc Bridge over Murray River
+10868,Jan Vinckbrug,2112,Bridge 250
+10869,Halverstadbrug,2113,Bridge 260
+10870,Karel van het Revebrug,2114,Bridge 676
+11208,Dirk de Waterduikerbrug,2115,Bridge 617
+11209,Kattenburgerbrug,2116,Bridge 274
+11211,John Hextall Bridge,2117,Shouldice Bridge
+11212,Keizersbrug,2118,Bridge 286
+11213,Parijse brug,2119,Parijsebrug
+10335,Bridge 295,2120,Brug 295
+10336,Bridge 297,2121,Brug 297
+10337,Bridge 292,2122,Brug 292
+10337,Bridge 292,2123,Schottenburgbrug
+10338,Bridge 290,2124,Brug 290
+10339,Bridge 288,2125,Brug 288
+10339,Bridge 288,2126,Lastagebrug
+10340,Boy Ecurybrug,2127,Bridge 788
+10341,Pelikaanbrug,2128,Bridge 277
+10342,Snoekjesbrug,2129,Bridge 289
+11670,Bridge 21,2130,Brug 21
+11671,NSM-brug,2131,Bridge 356
+11672,Gansoordbrug,2132,Watersteegbrug
+11673,Hendrick Jacobsz. Staetsbrug,2133,Bridge 35
+11674,Kaasmarktsluis,2134,Bridge 32
+11675,Vier Heemskinderenbrug,2135,Bridge 28
+11192,Bridge 42,2136,Brug 42
+11193,Steenhouwerijbrug,2137,Bridge 45
+11193,Steenhouwerijbrug,2138,Steenhouwerijsluis
+13381,Wooden bridge at Jadavpur University,2139,Wooden bridge at Jadabpur University
+13389,"Ponte da Portagem, Torre da Portagem e área envolvente",2140,Ponte Romana da Portagem
+13398,Lübeckbrug,2141,Brug 2429
+13400,Swanbourne railway bridge,2142,"Bridge 0902, Claremont Crescent, Swanbourne"
+13701,Bridge 823,2143,Brug 823
+13702,Bridge 822,2144,Brug 822
+13705,Bridge 814,2145,Brug 814
+13708,Bridge 818,2146,Brug 818
+13716,Bridge 787,2147,Brug 787
+12273,Bridge No 75 at SJ 659 415,2148,Coxbank Bridge
+12277,Sawley Aqueduct,2149,Sawley pipe bridge
+12280,Old Sylvan Avenue Bridge,2150,Old Swinburne Bridge
+12287,Bridge 856,2151,Brug 856
+11916,Shiozuru Bridge,2152,Shiotsuru Bridge
+11918,Bridge 501,2153,Brug 501
+11881,Oued N'fis old bridge,2154,Oued Nfis old bridge
+11884,Bridge 949,2155,Brug 949
+11885,Bridge 980,2156,Brug 980
+11890,Ummigsbachbrücke,2157,Ummigstalbrücke
+11894,San Jacinto Street Bridge over Buffalo Bayou,2158,B570-17-001
+11819,Dhubri-Phulbari bridge,2159,Pratima Baruwa Pande Bridge
+11823,Lalazar Bridge,2160,Laləzar
+12317,Bridge 981,2161,Brug 981
+11198,Jewish Bridge,2162,Židovský most
+11206,Batavus Droogstoppelbrug,2163,Bridge 111
+11207,Van Gendtbrug,2164,Bridge 247
+11207,Van Gendtbrug,2165,Outshoornbrug
+11221,Weteringpoort,2166,Bridge 90
+11225,Paerlduiker,2167,Bridge 91
+11230,Hortustunnel,2168,Bridge 464
+11731,Gruttobrug,2169,Bridge 471
+10235,Steenvoetsluis,2170,Bridge 291
+10237,Veebrug,2171,Bridge 261
+10240,Rügen Causeway,2172,Rugia Causeway
+10472,Pont de Borito,2173,Borito Bridge
+10483,Pont medieval de Sords,2174,Pont de Sords
+10487,Pont del Molí del Sors,2175,Pont del Molí dels Sords
+10019,Westerdoksluis,2176,Bridge 314
+10951,Galgenbrug,2177,Bridge 315
+10952,Zandhoeksbrug,2178,Bridge 316
+11240,Johanna Kuiperbrug,2179,Bridge 614
+11241,Bridge 618,2180,Brug 618
+11242,Bridge 619,2181,Brug 619
+11243,Bridge 623,2182,Brug 623
+11244,Bridge 626,2183,Brug 626
+11245,Bridge 635,2184,Brug 635
+11246,Bridge 636,2185,Brug 636
+11247,Bridge 685,2186,Brug 685
+11713,Bridge 690,2187,Brug 690
+11714,Bridge 702,2188,Brug 702
+9839,Galliate bridge,2189,Turbigo bridge
+9845,Bridge of Nor Hachn,2190,Nor Hachn Bridge
+9845,Bridge of Nor Hachn,2191,Նոր-Հաճնի կամուրջ
+9846,Carrathool Bridge over Murrumbidgee River,2192,Carrathool Bridge
+9848,Gobbagombalin Bridge,2193,Gobba Bridge
+10840,Bridge 631,2194,Brug 631
+10842,Bridge 1563,2195,Brug 1563
+10846,State Highway 19 Bridge at Trinity River,2196,CSS 0109-08-023
+10288,Stara Ćuprija Glavatičevo,2197,Glavatičevo Old Bridge
+10288,Stara Ćuprija Glavatičevo,2198,Old Bridge Glavatičevo
+11008,Brücke östlich der Schleuse 22,2199,"cultural heritage monument D-1-76-114-74 (1) in Beilngries, Bavaria"
+11009,Bridge of 72 hours,2200,72-Hour Bridge
+11010,Paju Gyeongui Line Jangdan Station Bridge of Death,2201,Bridge of Death
+11018,Fingerspan,2202,Fingerspan bridge
+11291,Wegbrücke bei Buchberg,2203,Brücke Ludwig-Donau-Main-Kanal in Sengenthal
+11292,Colemans Bridge,2204,Leycester Creek Bridge
+11298,Trent and Mersey Canal Bridge at SJ 7950 5794,2205,Canal bridge number 142
+11298,Trent and Mersey Canal Bridge at SJ 7950 5794,2206,Chells Bridge
+11300,Old Junction Bridge,2207,MRWA 4036 old
+11308,Ponte Taglione,2208,Ponte della Valle di Durazzano
+11308,Ponte Taglione,2209,Ponte Tagliola
+11309,Ponte Nuovo (Vanvitelli),2210,Caroline Aqueduct
+11309,Ponte Nuovo (Vanvitelli),2211,Ponte Amalia
+11309,Ponte Nuovo (Vanvitelli),2212,Ponte Carlo III
+11309,Ponte Nuovo (Vanvitelli),2213,Ponte di Carlo III
+11315,Bridge 1950,2214,Brug 1950
+11317,Bridge 494,2215,Brug 494
+12093,bridge at Aloros,2216,Bridge of Alexander the Great
+12099,Bridge 1714,2217,Brug 1714
+11425,Bridge 821,2218,Brug 821
+11433,Pier de Boerbrug,2219,Bridge 2359
+11434,Bridge 530,2220,Brug 530
+11435,Bridge 532,2221,Brug 532
+11436,Bridge 482,2222,Brug 482
+11437,Bridge 865,2223,Brug 865
+11438,Bridge 840,2224,Brug 840
+11733,Kortjewantsbrug,2225,Bridge 487
+13011,Most Sokolovských hrdinů (Darkov),2226,Karviná-Darkov bridge
+10740,Bridge 753,2227,Brug 753
+10741,Bridge 760,2228,Brug 760
+10742,Bridge 761,2229,Brug 761
+10743,Bridge 769,2230,Brug 769
+10744,Bridge 772,2231,Brug 772
+10745,Bridge 773,2232,Brug 773
+11100,Corry Tendeloobrug,2233,Bridge 713
+11103,Meerbrug,2234,Bridge 308
+11111,Kanasugi Bridge,2235,Kanasugibashi
+11115,New bridges over the River Dnieper,2236,New Zaporizhzhia Dniper Bridge
+11715,Bridge 703,2237,Brug 703
+11716,Bridge 704,2238,Brug 704
+11717,Bridge 708,2239,Brug 708
+11718,Bridge 712,2240,Brug 712
+11719,Bridge 716,2241,Brug 716
+11720,Bridge 719,2242,Brug 719
+11721,Bridge 720,2243,Brug 720
+10738,Bridge 721,2244,Brug 721
+10739,Bridge 722,2245,Brug 722
+10739,Bridge 722,2246,Wielerbaanbrug
+10953,Zoutkeetsbrug,2247,Bridge 318
+10956,Drieharingenbrug,2248,Bridge 320
+10960,Shigure Bridge,2249,Shigure-bashi
+10961,Armand Sunierbridge,2250,Bridge 327
+10962,Puente del VIII Centenario,2251,Puente de la Universidad
+10599,Bridge 328,2252,Brug 328
+10602,Varennes-Montsoreau Bridge,2253,Montsoreau Bridge
+10603,Cor Thesingbrug,2254,Bridge 349
+10603,Cor Thesingbrug,2255,Noordpoolbrug
+10604,Bridge 347,2256,Brug 347
+10604,Bridge 347,2257,Een Honderd Roedebrug
+10606,Almonte River Railway Viaduct,2258,Almonte River Viaduct
+10612,Kipdorpbrug,2259,Kipdorp bridge
+13590,Kinenbashi,2260,Kinen Bridge
+13590,Kinenbashi,2261,Kinen-bashi Bridge
+13590,Kinenbashi,2262,Kinenbashi Bridge
+13592,Bridge 811,2263,Brug 811
+13593,Naturbrücke am Schwarzwasserbach,2264,Schwarzwasserbach-Naturbrücke
+13605,"Bridge, Burn of Birse",2265,Burn of Birse Bridge
+13622,Sandbed Street Bridge,2266,"Bridge, Kilmarnock Water, Sandbed Street, Kilmarnock"
+11176,Bridge 1901,2267,Brug 1901
+11178,Bridge 681,2268,Brug 681
+11179,Bridge 842,2269,Brug 842
+11180,Bridge 813,2270,Brug 813
+11446,Coudenbornbrug,2271,Caudenbormbrug
+11447,Bridge 751,2272,Brug 751
+11455,Bridge 1829,2273,Brug 1829
+11461,Bridge 1828,2274,Brug 1828
+12049,Pontet d'en Riba,2275,Pont de la Creu d'en Riba
+12054,Ponte all'amore,2276,Ponte dell'amore
+11534,Kwakelbrug,2277,Kwakelbrug (Woerden)
+11535,Redlane Bridge,2278,Red Lane Bridge
+11537,Bridge 509,2279,Brug 509
+11541,Bridge 510,2280,Brug 510
+11543,Bridge over north end of fishpond at Bolesworth Castle,2281,"Bridge over lake, Bolesworth Castle"
+11544,Bridge 504,2282,Brug 504
+11545,Bridge 511,2283,Brug 511
+11546,Bridge 577,2284,Brug 577
+11547,Bridge 556,2285,Brug 556
+12911,Bridge 545,2286,Brug 545
+12912,Bridge 1545,2287,Brug 1545
+12913,Bridge 1552,2288,Brug 1552
+12915,Gevlebrug,2289,Brug 2430
+12922,Bridge 589,2290,Brug 589
+12923,Bridge 1541,2291,Brug 1541
+11616,Uttigen Railway Bridge,2292,Rail Bridge Uttigen
+11616,Uttigen Railway Bridge,2293,Railway Bridge Uttigen
+11616,Uttigen Railway Bridge,2294,Train Bridge Uttigen
+11618,Bridge 392,2295,Brug 392
+11623,Bridge 593,2296,Brug 593
+11624,Bridge 516,2297,Brug 516
+11631,Iron Bridge in Cullera,2298,Bridge over the Júcar river in Cullera
+11635,Freeth Bridge,2299,Towerhill Bridge
+12610,Bridge 770,2300,Brug 770
+12611,Bridge 590,2301,Brug 590
+12615,Bridge 507,2302,Brug 507
+12616,Bridge 591,2303,Brug 591
+12617,Bridge 592,2304,Brug 592
+12618,Bridge 506,2305,Brug 506
+11638,Bridge 548,2306,Brug 548
+11648,Connor Bridge,2307,"Connor Bridge, Toodyay"
+11650,Manaris bridge,2308,Manaris railway bridge
+11659,Padang Panjang Railway Bridge,2309,Tinggi Bridge
+11660,Pont del Mil·lenari de Catalunya,2310,Pont del Mil·lenari
+11868,Bridge 330,2311,Brug 330
+11869,Bridge 390,2312,Brug 390
+12556,Flatt Bridge,2313,Old Flatt Bridge
+12559,Dava Bridge,2314,"Dava Bridge, Allt Na Ceardaich Burn"
+12561,Loch Ospisdale Bridge,2315,"Loch Ospisdale Bridge, Skibo Castle"
+12568,Holmsford Bridge,2316,"Holmsford Bridge, River Irvine, Dundonald Road, Dreghorn"
+12569,Cunninghamhead Bridge,2317,"Cunninghamhead Bridge, Annick Water, Cunninghamhead"
+12571,Kirkland Bridge,2318,"Kirkland Bridge, White Cart Water, Eaglesham Road, Eaglesham"
+12572,Gregg Bridge,2319,"Gregg Bridge, Water Of Gregg, Barr"
+12573,Sillyhole Bridge,2320,"Sillyhole Bridge, Dalmellington"
+12574,Garnock Bridge,2321,"Garnock Bridge, River Garnock, Bridgend, Dalry"
+12397,Blair Bridge,2322,"Blair Bridge, Bombo Burn, Blair Park, Dalry"
+12408,Aultmore Bridge,2323,"Aultmore Bridge over Allt Mor, Nethybridge"
+12418,Allt an Dèabhtaich Bridge,2324,"Allt an Deabhtaich Bridge, Glen Ogle"
+12427,Barcaldine Bridge,2325,Gleann Dubh Bridge
+12430,"Mid Bridge, Eaglesham",2326,"Mid Bridge, Eaglesham Burn, The Common, Eaglesham"
+12431,"Old Bridge, Stobhall Castle",2327,"Stobhall Castle, Old Bridge"
+12439,bridge across Banvie Burn,2328,Banvie Burn
+12451,Conglass Bridge,2329,"Conglass Bridge, Tomintoul"
+12455,Kirtle New Bridge,2330,"Kirtle New Bridge, Kirtlebridge"
+11383,Waukford Bridge,2331,"Waukford Bridge, Mill Drive, Kirk Yetholm"
+11402,White Dyke Bridge,2332,White Dike Bridge
+11405,Bridge of Turret,2333,"Bridge of Turret, Crieff"
+11407,Dunblane Bridge,2334,"Dunblane Bridge, Allan Water, Stirling Road, Dunblane"
+11408,Balleny Bridge,2335,"Balleny Bridge, Harlaw Road, Edinburgh"
+11412,"Old Bridge, Innerleithen",2336,Cuddy Bridge
+10614,Bridge 352,2337,Brug 352
+10614,Bridge 352,2338,Jaap Hannesbrug
+11735,Phanuphan bridge,2339,Saphan Phanuphan
+11744,Ponte do Cabeço do Vouga,2340,Ponte Velha do Marnel
+11753,Chang Rong Si bridge,2341,Saphan Chang Rong Si
+11754,Ky Cung Bridge,2342,Ky Lua Bridge
+11159,Evert van der Wallbrug,2343,Bridge 355
+11160,Ubonrat bridge,2344,Saphan Ubonrat
+11167,Friedrich August bridge,2345,Friedrich-August-Brücke
+11484,Bridge 1010,2346,Brug 1010
+11416,Bridge 244,2347,Brug 244
+11417,Bridge 637,2348,Brug 637
+11418,Bridge 651,2349,Brug 651
+11602,Bridge 837,2350,Brug 837
+11608,"Reisgill, old bridge",2351,"Reisgill,old bridge"
+11612,Bridge 544,2352,Brug 544
+11613,Bridge 632,2353,Brug 632
+11614,Bridge 633,2354,Brug 633
+11928,Putney Bridge,2355,Fulham Bridge
+11931,Defeche Bridge,2356,Defecha Bridge
+11932,Genfokuch Bridge,2357,"Gobatit Bridge, Seytan Metaya Bridge"
+11775,Pont de la Gleva,2358,El Pont de la Gleva
+11778,Bridge 1902,2359,Brug 1902
+11779,Bridge 857,2360,Brug 857
+11486,Bridge 858,2361,Brug 858
+11487,Bridge 859,2362,Brug 859
+11496,Pont del Molí del Verdeguer,2363,Pont del molí del Verdaguer
+11497,Pont del Molí de l'Illa,2364,Pont del molí de l'Illa
+11997,Fifth Street Bridge,2365,5th Street Bridge
+12007,Jisnshe Bridge,2366,Gongye Bridge
+11551,Marischal Street Bridge,2367,"Marischal Street Bridge, Aberdeen"
+11572,Pont de l'antic cremallera,2368,Antic pont del Cremallera
+11576,Tala Bridge,2369,Hemanta Setu
+11576,Tala Bridge,2370,Tala Setu
+11508,Joy Baluch AM Bridge,2371,Joy Baluch Bridge
+11513,Klaartje de Zwarte-Walvischbrug,2372,Bridge 1925
+11517,Pont Fernand Demany - Fernand Demanybrug,2373,Fernand Demanybrug
+11517,Pont Fernand Demany - Fernand Demanybrug,2374,Pont Fernand Demany
+12527,Ponte della Civera,2375,Bridge of Civera
+12529,Caroline Augusta Bridge,2376,Most Karolíny Augusty
+12534,Skydance Pedestrian Bridge,2377,Skydance Bridge
+12539,Bridge 841,2378,Brug 841
+12133,Champlain Bridge,2379,Champlain bridge
+12133,Champlain Bridge,2380,New Champlain bridge
+12137,Bridge 870,2381,Brug 870
+12144,Chen Guang Bridge,2382,Chenguang Bridge
+12153,Cushendun bridge,2383,Bridge (Road)
+12154,Fenglin Bridge,2384,Malinghe Bridge Fenglin
+12155,"St Peter's Bridge, Burton upon Trent",2385,Saint Peter's Bridge
+12155,"St Peter's Bridge, Burton upon Trent",2386,"St. Peter's Bridge, Burton upon Trent"
+12158,Malvan bridge,2387,Viaduc du Malvan
+12158,Malvan bridge,2388,Malvan viaduct
+12067,Ponte Queimada,2389,Burned Bridge
+12074,Sant Joan de les Abadesses Old Bridge,2390,Pont Vell de Sant Joan de les Abadesses
+12075,Pont de Calatrava,2391,La Devesa Footbridge
+12075,Pont de Calatrava,2392,Pont d'en Calatrava
+12076,Pont de Parella,2393,Pont de Perella
+12084,Pont de la Baronia,2394,Pont Penjat
+12185,Pont del camí de les Cocones,2395,Pont del camí de la Cocona
+11712,Bridge 754,2396,Brug 754
+12756,Aqüeducte de Cal Pla,2397,aqüeducte Cal Pla
+12759,Old Yamuna Bridge,2398,bridge no 249
+12760,New Nizamuddin Bridge,2399,Indo-Japanese Friendship Bridge
+12773,Bridge 1913,2400,Brug 1913
+12774,Al-Fourssan bridge,2401,Knights bridge
+12708,Bridge 488,2402,Brug 488
+12709,Bridge 499,2403,Brug 499
+12710,Bridge 440,2404,Brug 440
+12711,Bridge 864,2405,Brug 864
+12712,Bridge 892,2406,Brug 892
+13427,Charoen Rat 32 bridge,2407,Saphan Charoenrat 32
+13501,Nepomucenusbrug,2408,Nepomucenusbrug (Brugge)
+13502,Bridge 1344,2409,Brug 1344
+13503,Bridge 1447,2410,Brug 1447
+13504,Bridge 1445,2411,Brug 1445
+13505,Bridge 1446,2412,Brug 1446
+13506,Bridge 1888,2413,Brug 1888
+13507,Bridge 612,2414,Brug 612
+13508,Bridge 615,2415,Brug 615
+13510,Havankbrug,2416,Bridge 1265
+13692,Bridge 1110,2417,Brug 1110
+13693,Bridge 1048,2418,Brug 1048
+13694,Kromwijkdreefbrug,2419,Bridge 1078
+13695,Pollaphuca Bridge,2420,Poulaphouca Bridge
+13696,Bridge 1141,2421,Brug 1141
+13697,Bridge 1142,2422,Brug 1142
+13698,Maria Aletta Hulshoffbrug,2423,Bridge 1119
+13699,Bridge 1121,2424,Brug 1121
+13700,Bridge 1609,2425,Brug 1609
+13402,Kabelwegmetrobrug,2426,Bridge 1663
+13403,Kabelwegspoorbrug,2427,Bridge 784
+13404,Bridge 634,2428,Brug 634
+13405,Bridge 1870,2429,Brug 1870
+13406,Bridge 1871,2430,Brug 1871
+13409,Bridge 1880,2431,Brug 1880
+13410,Bridge 1879,2432,Brug 1879
+13411,Bridge 1881,2433,Brug 1881
+13757,Bridge 1882,2434,Brug 1882
+13759,Bridge 1938,2435,Brug 1938
+13762,Bridge 767,2436,Brug 767
+13763,Bridge 775,2437,Brug 775
+12193,Pont de Berga a Cercs,2438,Pont de Cal Parraquer
+12194,Pont del Saldes,2439,Pont damunt la riera de Saldes
+12196,Gyeongju Chunyang Bridge and Woljeong Bridge,2440,Gyeongju Chunyanggyoji and Woljeonggyoji
+12196,Gyeongju Chunyang Bridge and Woljeong Bridge,2441,Woljeong Bridge
+12196,Gyeongju Chunyang Bridge and Woljeong Bridge,2442,Woljeonggyo
+11781,Turkish bridge overKishon stream,2443,Jalame bridge
+11782,Tensho Bridge,2444,Takamatsu Bridge
+12199,Asegawa Bridge,2445,Asegawa-bashi
+12199,Asegawa Bridge,2446,Asegawabashi
+12201,Bridge of Democracy,2447,Most na demokratijata
+12203,Kanjippadam - Vaisyambhagom Bridge,2448,Kanjipadam - Vaisyambhagom Bridge
+12203,Kanjippadam - Vaisyambhagom Bridge,2449,Kanjippadam Bridge
+12203,Kanjippadam - Vaisyambhagom Bridge,2450,Vaisyambhagom Bridge
+12213,Bridge 1457,2451,Brug 1457
+12214,Bridge 1458,2452,Brug 1458
+12215,Bridge 1459,2453,Brug 1459
+13087,Bridge 901,2454,Brug 901
+13088,Bridge 820,2455,Brug 820
+13089,Bridge 517,2456,Brug 517
+13090,Bridge 518,2457,Brug 518
+11485,Haardsteebrug,2458,Bridge 1063
+12381,Bijleveldschesluis,2459,Bridge 495
+12384,Burgemeester Stramanbrug,2460,Bridge 1260
+12385,Frissensteinbrug,2461,Bridge 1207
+12462,Bridge 1444,2462,Brug 1444
+12463,Daalwijkbrug,2463,Bridge 1076
+12464,Atharnulla,2464,Mahratta bridge
+12464,Atharnulla,2465,Tentulimal bridge
+12465,Bridge 1269,2466,Brug 1269
+12471,Nihon-bashi,2467,Nihonbashi
+12471,Nihon-bashi,2468,Nihon Bridge
+12816,Majerhat Setu,2469,Joy Hind Setu
+12816,Majerhat Setu,2470,Majherhat Bridge
+12817,Gufta Bridge,2471,Gupta Bridge
+12836,Bridge 1859,2472,Brug 1859
+11953,Bridge 1896,2473,Brug 1896
+13534,New Lumley Bridge,2474,Lumley New Bridge
+13734,Pont de la Manda,2475,la Manda bridge
+13734,Pont de la Manda,2476,Manda bridge
+13737,ponte del Maglione,2477,ponte del Malione
+13741,Bijlmerdreefmetrobrug,2478,Bridge 1613
+13444,Chenggong Bridge,2479,Chenggong Bridge (Taipei)
+13414,Hexham Bridge,2480,"Hexham Bridge, New South Wales"
+13419,Valja Prerast,2481,Prerast (Majdanpek)
+13421,bridge over Ushu River in Matiltan,2482,Matiltan bridge
+13421,bridge over Ushu River in Matiltan,2483,Ushu bridge Matiltan
+13422,Begijnhofbrug,2484,Wijngaardbrug
+13423,Sikatiya Bridge,2485,Siktiya Bridge
+13425,Hoogoordbrug,2486,Bridge 1039
+13426,Hakfortbrug,2487,Bridge 1065
+13427,Charoen Rat 32 bridge,2488,Charoenrat 32 bridge
+11961,Bridge 1863,2489,Brug 1863
+11962,Bridge 1897,2490,Brug 1897
+12019,Bridge 1898,2491,Brug 1898
+12020,Bridge1899,2492,Brug 1899
+12164,Puente de La Barca sobre el Río Guadalete,2493,La Barca iron bridge
+12165,Carraca Iron Bridge,2494,Puente de Hierro de la Carraca
+12223,Puente de San Rafael,2495,Puente de San Rafael over Odiel River
+12713,Bridge 891,2496,Brug 891
+12837,Bridge 890,2497,Brug 890
+12838,Bridge 889,2498,Brug 889
+12839,Bridge 399,2499,Brug 399
+12840,Bridge 906,2500,Brug 906
+12841,Bridge 755,2501,Brug 755
+11964,Bridge 791,2502,Brug 791
+11965,Bridge 1869,2503,Brug 1869
+11966,Bridge 816,2504,Brug 816
+11967,Bridge 817,2505,Brug 817
+11972,Viergelindenbrücke,2506,Raumklammer
+11973,Luitpoldbrücke,2507,Isarbrücke
+11977,Cazombo Bridge,2508,bridge on the Zambezi
+12592,Cavriga Bridge,2509,Ponte Cavriga
+12249,Ponte da Cadeia,2510,Ponte Pedonal Ribeira Santa Luzia
+12250,Bridge 666,2511,Brug 666
+12253,Bridge 706,2512,Brug 706
+12996,Bridge 1373,2513,Brug 1373
+13000,Vreeswijkmetrobrug,2514,Bridge 1626
+13001,Vreeswijkbrug,2515,Bridge 1375
+13002,Wisseloordmetrobrug,2516,Bridge 1627
+13007,David van Mollembrug,2517,David van Mollem bridge
+13008,Bridge 1384,2518,Brug 1384
+13009,Bridge 1479,2519,Brug 1479
+11504,Old Iron Bridge,2520,Merthyr Bridge
+11504,Old Iron Bridge,2521,"Old Iron Bridge, Merthyr Tydfil"
+12649,Macau Bridge,2522,Macao Bridge
+12649,Macau Bridge,2523,fourth Macau–Taipa bridge
+12664,Kamçitona bridge,2524,Eskiarmutluk Large Bridge
+13159,Co Luy Bridge,2525,Cua Dai Bridge
+13171,Manoel Cavalcanti de Albuquerque Iron Bridge,2526,Pontilhão Férreo
+13171,Manoel Cavalcanti de Albuquerque Iron Bridge,2527,Pontilhão de Ferro
+13171,Manoel Cavalcanti de Albuquerque Iron Bridge,2528,Pontilhão de Ferro Manoel Cavalcanti de Albuquerque
+12292,Barry Hulshoffbrug,2529,Barry Hulshoff bridge
+12296,Dick van Dijkbrug,2530,Dick van Dijk bridge
+12797,Untere Steinerne Brücke,2531,Lower stone Bridge
+12809,Mario Foianini Bridge,2532,Foianini Bridge
+12809,Mario Foianini Bridge,2533,Puente Foianini
+13359,Bridge 876,2534,Brug 876
+13367,Rochdale Bridge,2535,"Rochdale Bridge, at the junction of The Esplanade, Yorkshire Street, The Butts, South Parade, Rochdale"
+12932,The Coal Bridge,2536,Kulbroen
+12936,Charoenrat 31 bridge,2537,Charoenrat 31 Bridge
+12936,Charoenrat 31 bridge,2538,Saphan Charoenrat 31
+12937,Reigersbosmetrobrug,2539,Bridge 1623
+12938,Bridge 1346,2540,Brug 1346
+12939,Bridge 1347,2541,Brug 1347
+12940,Bridge 1348,2542,Brug 1348
+12941,Bridge 1349,2543,Brug 1349
+12942,Bridge 1345,2544,Brug 1345
+13270,Hamilton Street Bridge,2545,Kerr Street Bridge
+12925,Bridge 554,2546,Brug 554
+12901,Koyama Himon,2547,Koyama Himon Sluice
+13354,Enseignement,2548,Bridge 1994
+12254,Bridge 717,2549,Brug 717
+11837,Bridge 718,2550,Brug 718
+11842,Hemsterhuismetrobrug,2551,Bridge 1655
+11847,Cavalcavia Don Lorenzo Milani,2552,Cavalcavia Don Milani
+11849,Cavalcavia Pietro Giordani,2553,Cavalcavia Giordani
+11851,Puente de Fraga,2554,Puente pequeño
+11852,Guido Crepax Bridge,2555,Crepax Bridge
+11852,Guido Crepax Bridge,2556,Milizie Bridge
+11854,Aschach Danube Bridge,2557,Danube Bridge Aschach
+11857,Anton de Kombrug,2558,Bridge 1040
+11346,Albert Helmanbrug,2559,Bridge 1231
+11348,Flierbosdreefbrug,2560,Bridge 1038
+11349,Hogevechtbrug,2561,Bridge 1037
+11350,George Madurobrug,2562,Bridge 1036
+11359,Madibabrug,2563,Bridge 1035
+12716,Bridge 1159,2564,Brug 1159
+12717,Bridge 1230,2565,Brug 1230
+12718,Bridge 1099,2566,Brug 1099
+12720,Bridge 1152,2567,Brug 1152
+12721,Gulden Kruispadbrug,2568,Bridge 1045
+12727,Bijlmerdreefbrug,2569,Bridge 1046
+13369,Bridge 1385,2570,Brug 1385
+12794,Bridge 962,2571,Brug 962
+14059,Pesquera Bridge,2572,mistakenly called puente de Quintos
+14068,Bridge 987,2573,Brug 987
+13029,Old Fremantle Bridge,2574,Fremantle Hump Bridge
+13029,Old Fremantle Bridge,2575,High Level Hump Bridge
+13029,Old Fremantle Bridge,2576,Old Fremantle Traffic Bridge
+13037,Metaalbewerkersbrug,2577,Bridge 909
+12389,J.H. Hisgenbrug,2578,Bridge 933
+12390,Bridge  958,2579,Brug 958
+12396,Bridge 965,2580,Brug 965
+13683,Union Forge Bridge,2581,TISCO Bridge
+13686,Bridge 192,2582,Brug 192
+14079,Zwethbrug,2583,Oude Zwethbrug
+14082,Bridge 483,2584,Brug 483
+14085,Bridge 1727,2585,Brug 1727
+14030,Bridge 1723,2586,Brug 1723
+14135,Bridge 984,2587,Brug 984
+14162,Bridge 1734,2588,Brug 1734
+14170,De Arend en de Zeemeeuwbrug,2589,Hoendiepbrug
+12793,Dickson Court Bridge,2590,Arroyo Bridge
+12849,Bridge 1263,2591,Brug 1263
+12850,Bridge 1163,2592,Brug 1163
+13219,Viaducto de Baúl,2593,Puente de Baúl
+13219,Viaducto de Baúl,2594,Puente de Hierro de Baúl
+13219,Viaducto de Baúl,2595,Puente hierro de El Baúl
+13219,Viaducto de Baúl,2596,Puente de El Baúl
+13220,Puente Povedano,2597,Puente de las Navas
+13063,Tokamachi Bridge,2598,Tokamachibashi
+13063,Tokamachi Bridge,2599,Tokamachibashi Bridge
+13070,Himekawa Bridge,2600,Himekawabashi
+13077,Pont des Artisanes,2601,Pont de l'Arve
+13084,Keswick Bridge,2602,The Keswick Bridge
+13086,Boy Edgarbrug,2603,Bridge 1064
+12114,Putterbrug,2604,Bridge 1014
+12118,Bridge 1979,2605,Brug 1979
+12120,Bridge 1975,2606,Brug 1975
+12121,Holterbergbrug,2607,Bridge 1977
+12483,Bridge 1976,2608,Brug 1976
+12484,Bridge 1261,2609,Brug 1261
+12485,Bridge 1601,2610,Brug 1601
+12488,Lazarevsky Bridge,2611,Lazarevskiy Bridge
+12499,Cyclopean Bridge of Agios Ioannis,2612,Mycenae Mycenaean bridge
+13229,Lambertbrug,2613,D 17
+13230,Oudorpbrug,2614,D 21
+13231,Crooswijksesingelbrug,2615,B 71
+13232,Van Raephorstbrug,2616,D 32
+13233,Hoyledesingelbrug,2617,M 06
+13234,Van Aerssenbrug,2618,D 28
+13235,Van Beuningenbrug,2619,D 29
+13236,Statenbrug,2620,D 24
+13237,Vroesenbrug,2621,D 62
+13240,Zomerhofbrug,2622,B 49
+13241,Admiraal de Ruyterbrug,2623,D 43
+13242,Bergwegbrug,2624,D 01
+13243,Vriendenbrug,2625,F 62
+13247,Meentbrug,2626,B 02
+13248,Delftseveerbrug,2627,Noordmolenwerfbrug
+13251,Viaduct Rozenlaan,2628,Rozenlaanviaduct
+13251,Viaduct Rozenlaan,2629,"Viaduct Rozenlaan, Rotterdam"
+13252,Nottebohmbrug,2630,B 20
+13253,Sociëteitsbrug,2631,B 33
+13254,Zocherbrug,2632,B 48
+13255,Françoisbrug,2633,B 12
+13256,Buizengatbrug,2634,N 58
+12332,2e Buizengatbrug,2635,F 83
+12334,Wilgenleibrug,2636,D 91
+12335,Lindenbrug,2637,D 60
+12336,Rottebrug,2638,D 49
+12337,Koraalstraatbrug,2639,M 20
+12338,Gordelbrug,2640,G 39
+12338,Gordelbrug,2641,G 40
+12342,Zuiddiepjebrug,2642,A 09
+12343,Dorpsstraatbrug,2643,K 02
+12344,Berglustbrug,2644,K 01
+13478,Harris Bridge,2645,Sant Dnyaneshwar Maharaj Bridge
+13480,Sambhaji Bridge,2646,Chhatrapati Sambhaji Bridge
+13480,Sambhaji Bridge,2647,Lakdi Pul
+13482,Shivaji Bridge,2648,Llyods Bridge
+13482,Shivaji Bridge,2649,Nava Pul
+13489,Pont Rodó,2650,Pont Vall dels Molins
+13490,Puente de Atapasco,2651,Atapasco Bridge
+13490,Puente de Atapasco,2652,Bridge of Atapasco
+13494,Lucky Knot Bridge,2653,Dragon King Bridge
+13496,"Melkwegbrug, Purmerend",2654,Milky Way Bridge
+12809,Mario Foianini Bridge,2655,Puente Mario Foianini
+13259,Mien Ruysbrug,2656,Bridge 1944
+13260,Basiswegviaduct,2657,Westrandweg Viaduct
+12696,Bridge 848,2658,Brug 848
+12697,Bridge 849,2659,Brug 849
+12699,Bridge 819,2660,Brug 819
+12703,Bridge 804,2661,Brug 804
+13177,Johan Rädecker bridge,2662,Bridge 1916
+13181,Bridge 1966,2663,Brug 1966
+12620,Oost-Blijdorpbrug,2664,D 52
+12621,West-Blijdorpbrug,2665,D 51
+12625,Prinsenmolenbrug,2666,D 56
+12628,1e Park Zestienhovenbrug,2667,Bridge V1
+12629,V.O.C. Kleiwegbrug,2668,D 13
+12630,Van Leeuwenhoekhofbrug,2669,Bridge H5
+12631,Bridge B5,2670,B5
+12639,1e Tinbergenlaanbrug,2671,Bridge S9
+12640,3e Buys Ballotlaanbrug,2672,S6
+12645,Westerdijkparkbrug,2673,Bridge S7
+12742,Edward Jennerhofbrug,2674,M5
+12743,Löwenbrücke,2675,Löwenbrücke Bamberg
+12744,Celsiusstraatbrug,2676,M7
+12746,Puente de Almanzor,2677,Puente de Acceso Norte
+12752,Bridge 1877,2678,Brug 1877
+12753,Bridge 1875,2679,Brug 1875
+12981,Bridge 988,2680,Brug 988
+13134,Amstelveenseboogmetroviaduct,2681,Bridge 1643
+15845,Bridge 486,2682,Brug 486
+14808,Yaa Adu-Ampomabrug,2683,Reigersbospadbrug
+13184,Hederabrug,2684,Bridge 998
+13185,Bridge 141,2685,Brug 141
+13187,Panama bridge,2686,Bridge 1965
+13188,Bridge 812,2687,Brug 812
+13209,Loenermarkbrug,2688,Bridge 935
+15615,Vluchthavenbrug,2689,"Brug 1927, Vluchthavenbrug"
+14875,Viaducte del Bac de Diví,2690,Viaducte de Bac de Diví
+16734,Pont de Querol,2691,Pont del Querol
+17119,el Pas dels Aures,2692,Pont del Pas dels Aures
+14292,Pas deth Lop,2693,Pònt deth Saut deth Lop
+13962,Gerdesiabrug,2694,D 95
+13963,Oude Paradijsbrug,2695,B 08
+13964,Paradijsbrug,2696,D 07
+13964,Paradijsbrug,2697,Nieuwe Paradijsbrug
+13965,Vredenoordbrug,2698,B 43
+13966,1e Wilgenpleinbrug,2699,K 07
+13967,2e Wilgenpleinbrug,2700,K 08
+13971,Hoekerbrug,2701,D 55
+13972,Zestienhovensebrug,2702,B 36
+13973,Soetendaalse fietsbrug,2703,B 121
+13974,Parallelstraat-Oostzijdebrug,2704,G 34
+13975,Sidelingepadbrug,2705,P 29
+13797,Bridge 478,2706,Brug 478
+13799,Bridge 366,2707,Brug 366
+13800,Bridge 367,2708,Brug 367
+13626,Pont des Armateurs - Redersbrug,2709,Pont des Armateurs
+13626,Pont des Armateurs - Redersbrug,2710,Redersbrug
+13630,Pont du Petit Château - Brug van het Klein Kasteeltje,2711,Brug van het Klein Kasteeltje
+13630,Pont du Petit Château - Brug van het Klein Kasteeltje,2712,Pont du Petit Château
+13631,Sainctelette Bridge,2713,Pont Sainctelette
+13631,Sainctelette Bridge,2714,Sainctelettebrug
+13633,Looslaanbrug,2715,C.N.A. Looslaanbrug
+13638,Prinses Beatrixbrug,2716,D 57
+13643,1e Dirk van Prooijesingelbrug,2717,B104
+13644,2e Dirk van Prooijesingelbrug,2718,B109
+13645,Marie Baronstraatbrug,2719,B 106
+13646,Willy Lagermanstraatbrug,2720,B 105
+13647,1e Marie Overeijnderwegbrug,2721,M 106
+13648,2e Marie Overeijnderwegbrug,2722,M 107
+13649,Zus Braunstraatbrug,2723,B 107
+13650,Willy den Oudenstraatbrug,2724,B 108
+13651,Hertshooistraatbrug,2725,B 115
+13652,Walstropleinbrug,2726,B 116
+13653,Gueuroz Bridge,2727,Pont Neuf de Gueuroz
+13654,Marskramerbrug,2728,Bridge 898
+13558,Bovenkruierbrug,2729,Bridge 897
+13559,Bergmolenbrug,2730,Bridge 899
+13560,Bridge 480,2731,Brug 480
+13561,Rosmolenbrug,2732,Bridge 895
+13562,Grondzeilerbrug,2733,Bridge 896
+13572,Ponte Cesare Battisti,2734,Ponte del Giubileo
+13576,Stroveerbrug,2735,F 63
+13577,Pompenburgbrug,2736,F 61
+14728,Raumotu Bridge,2737,Tutaekuri Bridge
+14729,Prins Clausbrug,2738,Prince Claus Bridge
+14730,College Avenue Bridge,2739,Cascadilla Bridge
+14730,College Avenue Bridge,2740,Sage Bridge
+15550,Bridge of Martyr Kanaan Altamimi,2741,Bridge of Kanaan Altamimi the Martyr
+15848,Oont Kadal,2742,Camel back bridge
+15848,Oont Kadal,2743,Camel Bridge
+15857,Puente de San Ignacio,2744,Puente antiguo de Aguascalientes- Valor Patrimonial- Valor Historico.
+15857,Puente de San Ignacio,2745,"Puente de San Ignacio, Aguascalientes."
+15860,Friedrich-Zawrel-Brücke,2746,Fabriksbrücke
+15861,Burnett's Creek Arch,2747,Carroll County Bridge 181
+15861,Burnett's Creek Arch,2748,Towpath Road Bridge
+15861,Burnett's Creek Arch,2749,Wabash and Erie Canal Culvert #100
+15862,Riola Bridge,2750,"Riola Bridge, Sueca"
+15863,Camí de la Malva Bridge,2751,"Bridge 2, Sueca"
+15864,"Riuet Bridge, Sueca",2752,"Bridge 1, Sueca"
+15864,"Riuet Bridge, Sueca",2753,"Bridge over El Riuet, Sueca"
+15803,Ottoman Bridge of Agios Andreas,2754,Vrysyatis stone bridge
+15805,Heinrich-Schneider-Brücke,2755,Börstel-Brücke
+15818,Annet-sur-Marne Bridge,2756,Pont d'Annet-sur-Marne
+15994,Thevally Bridge,2757,Kottayathukadavu Bridge
+15996,Beneluxbrug,2758,Benelux Bridge
+15999,Puente de Altopaso,2759,Puente de los Cubillos
+15999,Puente de Altopaso,2760,Puente de los Regueruelos
+13833,Inglis Bridge,2761,"Inglis Bridge, Monmouth"
+13836,Stoney Trail Bow River Bridge,2762,Bow River Bridge
+13836,Stoney Trail Bow River Bridge,2763,Stoney Trail Bridge
+13836,Stoney Trail Bow River Bridge,2764,Stoney Trail NW Bridge
+13837,Riou-de-Bar bridge,2765,Bar sur Loup bridge
+13837,Riou-de-Bar bridge,2766,Bar-sur-Loup bridge
+13837,Riou-de-Bar bridge,2767,Riou de Bar bridge
+13839,Riou-de-Gourdon bridge,2768,Riou de Gourdon brige
+13839,Riou-de-Gourdon bridge,2769,Riou-de-Gourdon viaduct
+13840,Saint-Antoine bridge,2770,Saint Antoine bridge
+13840,Saint-Antoine bridge,2771,viaduc Saint Antoine
+13840,Saint-Antoine bridge,2772,viaduc Saint-Antoine
+13841,Cassan bridge,2773,Cassan Viaduct
+13841,Cassan bridge,2774,viaduc de Cassan
+13899,Papaz Bridge,2775,Halkalı Bridge
+13899,Papaz Bridge,2776,Kanadilli Bridge
+14251,5th Avenue Flyover,2777,5 Avenue Flyover
+14251,5th Avenue Flyover,2778,Fifth Avenue Flyover
+14252,4th Avenue Flyover,2779,4 Avenue Flyover
+14252,4th Avenue Flyover,2780,Fourth Avenue Flyover
+14176,Mojeon Bridge,2781,Mojeongyo
+14179,Vehmersalmi Bridge,2782,Vehmersalmen silta
+14190,Félix Martin bridge,2783,Pont du Riou de Magagnosc
+14190,Félix Martin bridge,2784,Pont du Riou-de-Magagnosc
+14190,Félix Martin bridge,2785,Pont Félix Martin
+14190,Félix Martin bridge,2786,Riou-de-Magagnosc bridge
+14190,Félix Martin bridge,2787,Viaduc du Riou de Magagnosc
+14190,Félix Martin bridge,2788,Viaduc du Riou-de-Magagnosc
+14193,12 Street SE Bridge,2789,St. Georges Bridge
+14193,12 Street SE Bridge,2790,Zoo Bridge
+14196,Téolière bridge,2791,viaduc de la Téolière
+14456,9 Avenue SE Bridge,2792,9th Avenue Bridge
+14456,9 Avenue SE Bridge,2793,Inglewood Bridge
+14457,Lubiane viaduct,2794,Lubiane bridge
+14459,Cagne viaduct,2795,Cagne bridge
+14459,Cagne viaduct,2796,viaduc de la Cagne
+13324,Veilingbrug,2797,D 16
+13325,Bridge M 116,2798,M 116
+13326,Bridge M 25,2799,M 25
+13333,Katoenbrug,2800,Kinderhuissingelbrug
+13335,Lagebrug,2801,B 10
+13336,Grote Werfbrug,2802,K 04
+13338,Kleinpolderkadebrug until c. 2020,2803,P 09
+13343,Kralingseveerbrug,2804,M 19
+13344,Molentochtbrug,2805,D 68
+13942,Slotbrug,2806,K 09
+13946,Enoshima Bridge,2807,Enoshima Benten Bridge
+13946,Enoshima Bridge,2808,Enoshima Ōhashi
+13947,Tempelbrug Oost,2809,G 36
+13948,Bridge Schieveensedijk,2810,G 35
+13952,Tempelbrug West,2811,G 37
+13955,1e Lindesingelbrug,2812,K 14
+13956,2e Lindesingelbrug,2813,K 15
+13959,Jaffabrug,2814,D 63
+13960,Crooswijksebrug,2815,D 50
+15446,Pont Interprovincial,2816,Alexandria Bridge
+16480,Pont du Ruisseau-à-Pierre,2817,Pont du Ruisseau-a-Pierre
+14462,Enghièri viaduct,2818,Enghieri bridge
+14462,Enghièri viaduct,2819,Enghièri bridge
+14462,Enghièri viaduct,2820,Enghieri viaduct
+14463,Viaducto No. 1,2821,Viaducto 1
+14463,Viaducto No. 1,2822,Viaducto number 1
+14464,Viaducto No. 3,2823,Viaducto 3
+14464,Viaducto No. 3,2824,Viaducto number 3
+14465,Hóc Môn Bridge,2825,Bridge An Ha 2
+14465,Hóc Môn Bridge,2826,Hoc Mon Bridge
+14472,Railswaybridge Lieselotte-Herrmann-Straße,2827,EÜ Lieselotte-Herrmann-Straße
+14852,Bunton Branch Bridge,2828,Bridge No. 44
+14853,Hill Street Bridge over Buffalo Bayou,2829,Jensen Drive Bridge over Buffalo Bayou; B347-12-149
+14854,Sabine Street Bridge over Buffalo Bayou,2830,B564-01-669
+14855,Telephone Road Bridge over Brays Bayou,2831,B636-97-552
+14856,Cow Bayou Swing Bridge,2832,SH 73/87 Bridge at Cow Bayou
+14857,Yale Street Bridge over White Oak Bayou,2833,B714-57-079
+14858,Bedstead Truss Bridge,2834,Mulberry Creek Bridge (listed as such in 1975); West Navidad Bridge
+14859,Leon Street Bridge at the Leon River,2835,Leon Street Bridge
+14860,Lower Elgin Road Bridge at Wilbarger Creek,2836,Lower Elgin Road Bridge
+14863,Nelson Bridge,2837,Big Orange Bridge
+14617,Hellbrunner Brücke,2838,Hellbrunner Brücke (Salzburg)
+14618,Lehener Brücke,2839,Lehener Brücke (Salzburg)
+14619,Schwabenwirtbrücke,2840,Schwabenwirtsbrücke
+14621,Eichstraßenbrücke,2841,Eichstraßenbrücke (Salzburg)
+14621,Eichstraßenbrücke,2842,"Eichstraßenbrücke, Salzburg"
+14622,Glanbrücke,2843,Glanbrücke (Salzburg)
+14623,Second Jiangnan Bridge,2844,New Jiangnan Bridge
+14625,Joseph W. Summers Memorial Bridge,2845,Joseph W Summers Memorial Bridge
+15043,Pont Émilien-Tancrède,2846,Pont de Preissac
+16008,Bạch Long bridge,2847,Bạch Long glass bridge
+16008,Bạch Long bridge,2848,White Dragon bridge
+16829,Alden Memorial Bridge,2849,Walker Bridge
+16845,Elliott Bridge,2850,Boro Pool
+16845,Elliott Bridge,2851,Eliot Bridge
+17374,De Hollandse Iepbrug,2852,Brug 2470
+14549,Old Ness Bridge,2853,Inverness Old Stone Bridge
+14666,Henarbrug,2854,Henar bridge
+14676,Maréchal-de-Lattre-de-Tassigny bridge (Bougival),2855,Cầu Trần Thị Lý
+14676,Maréchal-de-Lattre-de-Tassigny bridge (Bougival),2856,Cầu Trịnh Minh Thế
+15160,Noelmina Bridge,2857,Jembatan Noelmina
+16692,Halton narrow toll bridge,2858,Denny Beck Bridge
+15407,Pont Nitschkie-Morin,2859,Pont de Val-des-Bois
+17071,Bridges in Tirunelveli,2860,Bridges in Palayamkottai
+17087,Dunardry Bridge,2861,"Crinan Canal, Dunardry Locks, Dunardry Bridge"
+17089,"Loch Chon Aqueduct No 3 (Former Glasgow Corporation Water Works), Dow of Chon",2862,"Glasgow Corporation Waterworks , 1855 Aqueduct, Loch Chon, Aqueduct Bridge No. 3"
+17089,"Loch Chon Aqueduct No 3 (Former Glasgow Corporation Water Works), Dow of Chon",2863,"Loch Chon Aqueduct No 3 (Former Glasgow Corporation Water Works), Dow Of Chon"
+17091,Bellanoch Bridge,2864,"Crinan Canal, Bellanoch Swing-Bridge"
+17099,Breakachy Bridge,2865,Drochaid Breakachy
+17102,"Allt na Fearna, Bridge",2866,Allt na Fearna Burn Bridge
+17102,"Allt na Fearna, Bridge",2867,"Allt na Fearna Burn, Bridge"
+17242,Shaodu Bridge,2868,Shaojiadu Bridge
+17243,Osma bridge,2869,Roman bridge of Burgo de Osma
+17244,Krammerbrug,2870,Bridge Philipsdam
+16017,passarel·la de l'Estació de les Fonts,2871,passarel·la de l'Estació
+16022,Pont del Selva,2872,Pont dels Horts del Selva
+16045,Worcester Brücke,2873,Worcester-Brücke
+16055,Pont de les Pells o de la Barca,2874,Pont de les Pells
+16389,Saphan Woraset,2875,Woraset Bridge
+16397,"Bridge Mocho, Alberche",2876,Puente de las Juntas
+16397,"Bridge Mocho, Alberche",2877,Puente Mocha
+16410,Fish Lake Road overpass over I-40,2878,I-40 Overpass
+16656,Pont de l'Aguilera,2879,Pont sobre el torrent de l'Aguilera
+16614,Pont de Cal Porcater,2880,Pont de pedra d'en Toriga
+18894,Chester Road Swing Bridge,2881,Chester Road Bridge
+18894,Chester Road Swing Bridge,2882,Walton Swing Bridge
+18895,Knutsford Road Swing Bridge,2883,Knutsford Road Bridge
+18895,Knutsford Road Swing Bridge,2884,Latchford Swing Bridge
+18896,Latchford High Level Bridge,2885,Cantilever Bridge
+18897,Latchford Viaduct,2886,Latchford Railway Bridge
+18897,Latchford Viaduct,2887,Latchford Railway Viaduct
+18898,Irlam Viaduct,2888,Irlam Railway Bridge
+18898,Irlam Viaduct,2889,Irlam Railway Viaduct
+18903,Wilderspool Bridge,2890,Wilderspool Causeway Bridge
+18904,Rixton and Warburton Bridge,2891,Warburton Bridge
+18904,Rixton and Warburton Bridge,2892,Warburton Toll Bridge
+18905,Warburton High Level Bridge,2893,Warburton Cantilever Bridge
+18906,Magong-Siyu Great Bridge,2894,Makung-Siyu Great Bridge
+18906,Magong-Siyu Great Bridge,2895,Penghu Magong-Siyu Great Bridge
+18908,Harada Bashi,2896,Harada Bridge
+18945,Masusaki Bridge,2897,Masusaki Bashi
+18945,Masusaki Bridge,2898,Masusaki Ōhashi
+18945,Masusaki Bridge,2899,Masusaki-bashi Bridge
+18945,Masusaki Bridge,2900,Masusaki-ōhashi Bridge
+18947,Neoclassical Bridge,2901,Ponte Neoclassico
+19338,Queen Amina flyover,2902,Kawo Flyover
+19341,Thaikattussery Bridge,2903,Thuravoor - Thaikattussery Bridge
+19341,Thaikattussery Bridge,2904,Thycattussery Bridge
+19342,Makkekadavu–Nerekadavu Bridge,2905,Nerekadavu–Makkekadavu Bridge
+19481,Old Danube Bridge,2906,Agnes Bernauer Bridge
+19487,Mizuguruma Bridge,2907,Mizuguruma Bashi
+19487,Mizuguruma Bridge,2908,Mizuguruma Hashi
+19490,Hakata Bridge,2909,Hakata Bashi
+19490,Hakata Bridge,2910,Hakata Hashi
+19491,Kami-kawabatamachi 331st Street,2911,Muzuguruma Bridge
+19495,Schäfstall Bridge,2912,dirt road bridge
+19506,Ponte di San Giacomo,2913,Ponte Sisto IV
+19910,Ponte Júlio Muller,2914,Ponte Velha (Cuiabá)
+19916,Gasthuisbrug,2915,Gasthuisbrug Esch
+19924,A Ponte Maceira,2916,A Ponte Vella
+19927,Te Ara Pekapeka Bridge,2917,Peacocke Bridge
+19934,Roslyn Heights I-495 LIRR Bridge,2918,Bridge No. 7049050
+19934,Roslyn Heights I-495 LIRR Bridge,2919,I-495 LIRR Bridge
+19934,Roslyn Heights I-495 LIRR Bridge,2920,Oyster Bay Branch I-495 LIRR Bridge
+19934,Roslyn Heights I-495 LIRR Bridge,2921,Powerhouse Road LIRR Bridge
+17248,Ponte di Pian di Maggio,2922,Ponte Novi luci
+17249,MacDonald Avenue Bridge,2923,12 Avenue Bridge
+17249,MacDonald Avenue Bridge,2924,12 Avenue Elbow River Bridge
+17276,Ponte della Madonna degli Angeli,2925,Ponte della Goretta
+17276,Ponte della Madonna degli Angeli,2926,Ponte di Badalucco
+17125,Ponte di San Martino,2927,Ponte Clavi
+17125,Ponte di San Martino,2928,Ponte di Clavi
+17125,Ponte di San Martino,2929,Ponte di San Martino in Clavi
+17128,Ponte medioevale sul torrente Orba,2930,Ponte romanico di Badia
+17134,Ponte tra Nascio e Cassagna,2931,Ponte di Nascio
+17305,Bridge of Congosto,2932,"Bridge of Congosto, Lozoya"
+17309,Bridge of Retamar,2933,"Bridge of Retamar, Las Rozas and Galapagar"
+17321,La Puentecilla,2934,"La Puentecilla, Tornavacas"
+17322,Puente Cimero,2935,"Cimero brigde, Tornavacas"
+17329,Fuente Chiquita bridge,2936,bridge in Hervás
+17336,Ringamåla 7:1,2937,Härnäs bro
+17452,Villar bridge,2938,bridge in the Cañada Real de Extremadura
+17220,Third Tongling Yangtze River Bridge,2939,G3 Tongling Yangtze River Road-railway Bridge
+17231,Eisenbahnbrücke über den Kocher bei Bad Friedrichshall,2940,Kocherbrücke Bad Friedrichshall-Hagenbach
+18298,Bridge M 112,2941,Plaszoombrug
+18454,Former Railway Overbridge,2942,Douglas's Bridge
+19600,Old Anapo bridge,2943,Ponte Grande
+19602,Puente Nuevo,2944,puente Nuevo de Montoro
+19607,Nakasu Shinbashi,2945,Nakasu-shinbashi
+19615,Mytchett Place Bridge,2946,Mytchett Place Canal Bridge
+17517,Burggrabenbrücke,2947,Brücke Burgstraße
+17985,jokanak Bridge,2948,jokanak
+17989,Huitong Bridge,2949,Huitong Bridge of Burma Road
+17995,Skybridge,2950,Perth Airport Skybridge
+18001,Dardanelle Pontoon Bridge,2951,Arkansas River Pontoon Bridge
+18006,bridge over the Mlýnská stoka,2952,bridge over the Mlýnská stoka via the House of culture parking lot
+18007,Puente de los Libertadores,2953,Bridge of the Liberators
+18676,Pont des Sources,2954,Pont de Saint-Yorre
+18688,Escobilla bridge,2955,pasarela de Barbabuho
+19063,Hanging Bridge,2956,Rangamati Parjatan Complex Hanging Bridge
+19065,Ponte da Banana,2957,Ponte das Bananas
+17411,Boğazkesen Bridge,2958,Kaleköy Bridge
+17412,South Dakota Department of Transportation Bridge No. 14-060-032,2959,Spring Creek Bridge
+19937,Al-Quriaat Bridge,2960,Walking Bridge of Al-Quriaat
+19874,Bin el-Moudoun bridge,2961,Bein el Moudoun Bridge
+19874,Bin el-Moudoun bridge,2962,Qantrat Bin el-Moudoun
+19877,Midori Bridge,2963,Midori Bashi
+19877,Midori Bridge,2964,Midori Hashi
+19882,Buna Bridge,2965,Buna bridge in Buna
+17605,Holma bridge,2966,Bidingsholm bridge
+17606,Ponte romano e medievale,2967,Ponte di Sant'Anna
+17607,3e brug schieveense polder,2968,3e Schieveense polderbrug
+17608,4e brug schieveense polder,2969,4e Schieveense polderbrug
+17612,Maggie Osborne Bridge,2970,Witches Bridge
+17616,Émile-Duhamel bridge,2971,pont de Wattrelos
+17618,Saimon Bridge,2972,Saimon Bashi
+17618,Saimon Bridge,2973,Saimon Hashi
+17624,Mikasa Shinbashi Bridge,2974,Mikasa Shinbashi
+17626,Mikasa Bridge,2975,Mikasa Bashi
+17545,Ishidō Bridge,2976,Ishidō Bashi
+17546,Higashi Ōhashi Bridge,2977,Higashi Ōhashi
+17553,"Medieval bridge of the wineries, Sandoval de la Reina",2978,It is on the Roman road that went from Amaia to Deobrigula and Segisamone.
+17821,Seonyu Bridge,2979,Seonyudo Bridge
+17821,Seonyu Bridge,2980,Seonyugyo
+17828,Holebeck Mill Bridge,2981,"New Bridge, Holebeck Mill"
+17829,Broadwood Bridge,2982,Broadwood Road Bridge
+17831,Gas Works Bridge,2983,Shittlehope Bridge
+17839,Liangshui Broken Bridge,2984,Onsong Bridge
+17731,Shaheed Sheikh Russel Bridge,2985,Mohipur Sheikh Russel Bridge
+18011,San Antonio Bridge,2986,Puente San Antonio
+18012,Imatra Bridge,2987,Rapids Bridge
+18015,Aqüeducte de Can Xicota,2988,aqüeducte de Can Xicota (o de Can Comes)
+18017,Dux-Brücke,2989,Duxbrücke
+18539,Zonnewendebrug,2990,Brug 2106
+18541,Horikiri-bashi,2991,Horikiri bridge
+18544,Valiyazheekkal Bridge,2992,Valiazheekkal Bridge
+17420,Huramua Bridge,2993,Hauruma Bridge
+17422,BNSF Swinomish Channel Bridge,2994,Swinomish Channel Bridge
+17422,BNSF Swinomish Channel Bridge,2995,Swinomish Slough Bridge
+17425,Opanuku Bridge,2996,Great North Road Bridge
+17576,Nichupté Vehicular Bridge,2997,Nichupté Lagoon Bridge
+17576,Nichupté Vehicular Bridge,2998,Nichupté Bridge
+17583,Puente de El Rótulo,2999,El Rótulo Bridge
+17584,2e brug schieveense polder,3000,2e Schieveense polderbrug
+18023,Józef Piłsudski Bridge,3001,Józef Piłsudski Bridge (Konin)
+18023,Józef Piłsudski Bridge,3002,Józef Piłsudski Bridge in Konin
+18023,Józef Piłsudski Bridge,3003,"Józef Piłsudski Bridge, Konin"
+18027,Estate Bridge approximately 150m north-west of the Vineyard,3004,Estate Bridge 150m NW of The Vineyard
+18029,Rhandirmwyn Bridge,3005,Rhandirmwyn Bridge (partly in Llanfair-ar-y-Bryn community)
+18045,"Stroganov bridge, Odesa",3006,Greek bridge
+17281,Plank Road,3007,Maspeth Avenue Toll Bridge
+17284,Bridge Jasonweg,3008,Jasonwegbrug
+17286,Vlonder Nestorpad,3009,Nestorpadvlonder
+17347,1e brug schieveense polder,3010,1e Schieveense polderbrug
+17362,Drip Bridge,3011,New Drip Bridge
+17684,Robert Emmet Bridge,3012,Clanbrassil Bridge
+17684,Robert Emmet Bridge,3013,Emmet Bridge
+17684,Robert Emmet Bridge,3014,Harold's Cross Bridge
+17688,Banegas Bridge,3015,Puente Banegas
+17698,Blazerpadbrug,3016,Brug 1725
+19672,Alpullu Bridge,3017,Mehmed Pasha Bridge
+19672,Alpullu Bridge,3018,Sinanlı Bridge
+19672,Alpullu Bridge,3019,Alpullu Köprüsü
+19682,Goorsebrug,3020,Goorse Brug
+19684,Oudvensebrug,3021,Oudvense Brug
+19685,Broeksebrug,3022,Broekse Brug
+19686,bridge near Gulbergen,3023,Gulbergse Brug
+20017,Sinmae Bridge,3024,Shinmae Bridge
+20017,Sinmae Bridge,3025,Sinmaedaegyo
+20020,Norwegian Bridge,3026,Oakwood Avenue Bridge
+20022,Cotterell's Bridge,3027,Coterelesbrigge
+20022,Cotterell's Bridge,3028,Cotterel's Bridge
+20022,Cotterell's Bridge,3029,Cotterels Bridge
+20027,Chester Rail Bridge,3030,Roodee Viaduct
+20030,Nofim-Moreshet bridge,3031,"Bridge 200, The second bridge of Anava stream"
+20031,Great Central Canal Bridge,3032,"Great Central Canal Bridge, Nottingham"
+20037,Visletto bridge,3033,Ponte di Visletto
+18161,Koppenburgbrug,3034,Brug 1029
+18162,Kloekhorstbrug,3035,Brug 1397
+18163,Jolicoeurbrug,3036,Brug 1030
+18178,Laskov Road,3037,Haim Laskov Bridge
+18178,Laskov Road,3038,Haim Laskov Road
+18178,Laskov Road,3039,Haim Laskov Street
+18178,Laskov Road,3040,Haim Laskov Way
+18178,Laskov Road,3041,Laskov Bridge
+18178,Laskov Road,3042,Laskov Street
+18178,Laskov Road,3043,Laskov Way
+18596,Double Bridge,3044,Chalky Lane Bridge
+18596,Double Bridge,3045,Dogmersfield Bridge
+18606,Lodge Bridge,3046,Lodge Copse Bridge
+18606,Lodge Bridge,3047,Lodge Farm Bridge
+18606,Lodge Bridge,3048,Lodge Swing Bridge
+18608,North Warnborough Bridge,3049,Drawbridge
+18608,North Warnborough Bridge,3050,Lift Bridge
+18608,North Warnborough Bridge,3051,North Warnborough Lift Bridge
+18608,North Warnborough Bridge,3052,North Warnborough Swing Bridge
+18608,North Warnborough Bridge,3053,Warnborough Lift Bridge
+18608,North Warnborough Bridge,3054,Warnborough Swing Bridge
+18610,Frog Lane Swing Bridge,3055,Frog Lane Bridge
+18613,Inglis Pipe Bridge,3056,Inglis Portable Military Bridge
+18613,Inglis Pipe Bridge,3057,Inglis Pyramid Bridge
+18613,Inglis Pipe Bridge,3058,Mk1 Inglis Portable Military Bridge (Light Type) over the Basingstoke Canal
+18613,Inglis Pipe Bridge,3059,"Inglis Bridge, Aldershot"
+18623,Hansen Bridge,3060,"Hansen Bridge (Downieville, CA)"
+18623,Hansen Bridge,3061,Peral Street Bridge
+18920,Shahi Bridge,3062,Kalateh-ye Shadi Bridge
+18920,Shahi Bridge,3063,Shahi Bridge (Khalilabad County)
+18920,Shahi Bridge,3064,Tarabad Bridge
+18922,Bridge 1135,3065,Brug 1135 (in Amsterdam)
+18929,Qaem Bridge,3066,Abqolqolu Bridge
+18932,Guy Lafleur Bridge,3067,new Jacques-Bizard bridge
+18643,Mimar Sinan Bridge,3068,Silivri Mimar Sinan Köprüsü
+18644,Bostancı Bridge,3069,Bostancı Köprüsü
+18652,Hoşap Bridge,3070,Hoşap Köprüsü
+18700,Goboş Bridge,3071,Ortanköy bridge
+18704,Güroluk Kale Bridge,3072,Hala Bridge
+18705,Güroluk Bridge 1,3073,Güroluk bridge
+18706,Boğaziçi Village Bridge,3074,Pogina Bridge
+18713,Derinsu Village Bridge,3075,Derinsu bridge
+18122,Mareijia Bridge,3076,Malaysia Bridge
+18125,Maximilian Bridge,3077,Maximiliansbrücke
+18126,Danube Forest Bridge,3078,Donau-Wald-Brücke
+18127,Donaubrücke Pfatter,3079,Straßenbrücke Pfatter
+18129,Gries foot and bicycle bridge,3080,Grieser Steg
+18143,Neustadt road bridge,3081,Straßenbrücke Neustadt an der Donau
+18253,Brewster Bridge,3082,Columbia River Bridge at Brewster
+18257,Feliksa Kozubowskiego Bridge,3083,Majora Feliksa Kozubowskiego Bridge
+18882,Umi-gawa Bridge,3084,Umi-gawa Ōhashi
+18734,Vancel Bridge,3085,Güneyce Köprübaşı Bridge
+18973,Behramkale Bridge,3086,Behramkale Köprüsü
+19393,Kızılin Bridge,3087,Göksu Bridge
+19257,Emir Bayındır Bridge,3088,Emir Bayındır Köprüsü
+19271,Yarımca Bridge,3089,"Yarımca Bridge, Yavuzeli"
+19845,Kamberli Bridge,3090,Kanberli Bridge
+19737,Hoşan Stone Bridge,3091,Kömürtaş Bridge
+19741,Yalnızgöz Bridge,3092,Yalnız Göz Bridge
+20399,Sandals Bridge,3093,Sandalls Bridge
+20401,Weteringbrug,3094,Weteringbrug (Nieuwersluis)
+20614,Waione Street Bridge,3095,Hutt River Estuary Bridge
+20614,Waione Street Bridge,3096,Waione Bridge
+20614,Waione Street Bridge,3097,Estuary Bridge
+20617,Solmanja Bridge,3098,shuaiwanzi bridge
+20619,Gewelfde Stenenbrug,3099,"Gewelfde Stenenbrug, Alkmaar"
+20625,Steingewölbebrücke,3100,Gurk bridge Althofen - Mölbling
+20627,Higashi-nakashima Bridge,3101,Higashi-nakashima-bashi
+20631,Pont Ar Twrch,3102,Pont Twrch
+20631,Pont Ar Twrch,3103,Twrch Bridge
+20637,Saphan Tukkata,3104,Doll Bridge
+19208,Taş Köprü (Gümüşhane),3105,Özcan Neighborhood Bridge
+18868,Değirmendere Bridge (Ortahisar),3106,Değirmendere Bridge
+19014,Karaköprü (Yenişehir),3107,Karasu Bridge
+20770,Delgany Street Railroad Bridge,3108,Cherry Creek Trail Bridge
+20771,"Bridge over the Rudava River, Malé Leváre",3109,"Most cez Rudavu, Malé Leváre"
+20772,Chuck Yeager Bridge,3110,Chuck Yeager Bridges
+20772,Chuck Yeager Bridge,3111,Chuck Yeager Memorial Bridge
+20772,Chuck Yeager Bridge,3112,Charles Chuck Yeager Bridge
+20775,Bastejkalns Bridge,3113,Agthe Bridge
+20798,Max-Joseph-Brücke (1876–1899),3114,Bogenhausener Brücke
+20808,Bieneman Farm Bridge,3115,Bieneman Farm Bridge Historic Site
+20716,Edmondson Street Bridge,3116,Best Street Bridge
+19285,Second Canalsbridge,3117,2e Kanaalsbrug
+19287,Bennetsbridge old bridge,3118,St Benedict's Bridge
+19287,Bennetsbridge old bridge,3119,St Bennet's Bridge
+19291,Greens Brige (site of),3120,Green's Bridge (site of)
+19301,Tapuwae o Kahumatamomoe,3121,Moir Hill Bridge
+19327,Tintagel Bridge,3122,Tintagel Castle Bridge
+19328,Wester- of Adje Lammertspijp,3123,Adje Lammertspijp
+19328,Wester- of Adje Lammertspijp,3124,Westerpijp
+19546,Stone Bridge of Chryso,3125,Roman Bridge of Topoliani
+19546,Stone Bridge of Chryso,3126,Stone Bridge of Topoliani
+19546,Stone Bridge of Chryso,3127,Roman Bridge of Chryso
+19548,Queens Park Bridge,3128,Queen's Park Bridge
+19548,Queens Park Bridge,3129,"Queens Park Bridge, Chester"
+19548,Queens Park Bridge,3130,Queens Park Suspension Bridge
+19550,Leigh Street Viaduct,3131,"Martin Luther King, Jr. Memorial Bridge"
+18199,Aek Tano Ponggol Bridge,3132,Aek Tano Ponggol Dalihan Natolu Bridge
+18199,Aek Tano Ponggol Bridge,3133,Dalihan Natolu Bridge
+18199,Aek Tano Ponggol Bridge,3134,Tano Ponggol Bridge
+18200,Alvin C. York Bridge,3135,Alvin C. York bridge
+18206,Koocanusa Bridge,3136,Lake Koocanusa Bridge
+18078,Plattenbruecke,3137,plate bridge
+18082,Foppingadreefbrug,3138,Brug 1008
+18056,Goldswil viaduct,3139,Goldswil-Viadukt
+17473,Mangaohoi Bridge,3140,Frasertown Bridge
+17473,Mangaohoi Bridge,3141,Mangahoi Bridge
+17476,Wreck Lead Bridge,3142,Long Beach LIRR Bridge
+17476,Wreck Lead Bridge,3143,Reynolds Channel LIRR Bridge
+17476,Wreck Lead Bridge,3144,Wreck Lead Bascule Bridge
+17484,Te Iranga o Whare Bridge,3145,Te Iranga o Wharo Bridge
+17484,Te Iranga o Whare Bridge,3146,Te Iringaowhare Bridge
+17636,Stalden bridge and road (1829/1832),3147,Staldenbrücke und -strasse (1835)
+17771,Lawrencetown Bridge,3148,The Point Bridge
+20125,Carpet Market Bridge,3149,Halıpazarı Bridge
+20006,Servetiye Stone Bridge,3150,Yuvacık Stone Bridge
+20010,Hayratiye Bridge,3151,Hayratiye Köprüsü
+20222,Bayrampaşa Stream Bridge,3152,Bayrampaşa Deresi Köprüsü
+20227,Mercan Bridge B,3153,Mercanköy B Bridge
+20243,1st Rostokinsky Bridge,3154,"1st Rostokinsky Bridge, Moscow"
+20250,Puente de Mayorga,3155,Mayorga bridge medieval Valladolid Spain
+20343,Puente Roto,3156,"Puente Roto, Cuenca, Ecuador"
+20823,Weybosset Bridge,3157,College Street Bridge
+20850,North Spring Street Bridge,3158,"North Spring Street Bridge, No. 53C0859"
+20850,North Spring Street Bridge,3159,North Spring Street Viaduct
+20854,Phra Ratchathewi Bridge,3160,Ratchathewi Bridge
+20854,Phra Ratchathewi Bridge,3161,Raja Devi Bridge
+20150,Tanzanite Bridge,3162,New Selander Bridge
+20290,Buena Vista Bridge,3163,Mount Rubidoux Drive Bridge
+20292,Redclyffe Bridge,3164,Waiohiki Bridge
+20292,Redclyffe Bridge,3165,Redclyffe/Waiohiki Bridge
+20292,Redclyffe Bridge,3166,Waiohiki (Redclyffe) Bridge
+20295,Duddeston viaduct,3167,Bordesley Branch
+20296,Puente Blanco,3168,Blanco Bridge
+20297,Puente Elvira,3169,Elvira Bridge
+20298,Puente del Río Grande de Arecibo,3170,Río Grande de Arecibo Bridge
+20298,Puente del Río Grande de Arecibo,3171,Arecibo River Bridge
+20299,Puente del Caño Perdomo,3172,Caño Perdomo Bridge
+20300,Puente del Caño San Francisco,3173,Caño San Francisco Bridge
+20301,Puente del Caño Carate,3174,Caño Carate Bridge
+20304,Kommagbrua,3175,Komagbrua
+20307,Pontilhão Ferroviário sobre o Rio Matipó,3176,Iron bridge of entrance
+20352,Resuo Bridge,3177,Miteri Bridge
+20352,Resuo Bridge,3178,Risur Bridge
+20360,Patangata Bridge,3179,Elsthorpe Road Bridge
+20361,Tamumu Bridge,3180,Pourerere Road Bridge
+20362,State Highway 2 Bridge,3181,SH2 Bridge
+20362,State Highway 2 Bridge,3182,Waipukurau Bridge
+20362,State Highway 2 Bridge,3183,Tukituki River Bridge
+20364,Tuki-Tuki River Bridge,3184,SH50 Bridge 79
+20364,Tuki-Tuki River Bridge,3185,SH50 Bridge 790
+19795,Visokiy bridge,3186,"Visokiy bridge, Kaliningrad"
+19804,French Bridge,3187,Purchil Bridge
+19805,Biscuit Tunnel,3188,"Biscuit Tunnel, Reading"
+19809,Bridge of Shulaha Mosque,3189,Shulaha Bridge
+19816,The Sheikh Anang Sya'rani Arif and Sheikh Salim Ma'ruf Bridge,3190,The - Sheikh Salim Ma'ruf - Sheikh Anang Sya'rani Arif Bridge
+19817,Pasayangan - Pasar Papan Bridge,3191,Pasayangan Bridge
+19817,Pasayangan - Pasar Papan Bridge,3192,Pekauman Bridge
+19948,Great Howard Street bridge,3193,grand arch
+19957,Okruzhnaya railway overpass,3194,"Okruzhnaya railway overpass, Moscow"
+20275,"Pano Gefyri, Leonidio",3195,Upper bridge of Leonidio
+20276,"Kato Gefyri, Leonidio",3196,Lower bridge of Leonidio
+20203,Lewandowski Hackensack River Bridge,3197,Lewandowski Bridge
+20364,Tuki-Tuki River Bridge,3198,SH50 Tuki-Tuki River Bridge
+20364,Tuki-Tuki River Bridge,3199,SH50 Tukituki River Bridge
+20366,IJzerwegbrug,3200,fietsbrug IJzerweg
+20366,IJzerwegbrug,3201,IJzerwegbrug (Avelgem)
+20366,IJzerwegbrug,3202,Pont du chemin de fer
+20371,Moss Rainbow Arch,3203,Coachman Road Bridge
+20375,Pont Charli,3204,Charlie's Bridge
+20380,Bobrenevsky bridge,3205,"Bobrenevsky bridge, Kolomna"
+20453,Kapelsbrug,3206,Kapelbrug
+20454,Waipawa River Bridge (State Highway 2),3207,Waipawa Bridge
+20459,Brookfields Bridge,3208,Bridge 805 (Brookfield)
+20460,Tutaekuri River Bridge (State Highway 2 No. 6559),3209,Old Tutaekuri River Bridge
+20460,Tutaekuri River Bridge (State Highway 2 No. 6559),3210,Tutaekuri River Bridge (East)
+20461,Tutaekuri River Bridge (State Highway 2),3211,New Tutaekuri River Bridge
+20461,Tutaekuri River Bridge (State Highway 2),3212,Tutaekuri River Bridge (West)
+20462,Moteo-Puketapu Bridge,3213,Bridge 245 (Puketapu)
+20462,Moteo-Puketapu Bridge,3214,Puketapu Bridge
+20464,Chesterhope Bridge No. 2,3215,Bridge 804 (Chesterhope No. 2)
+20465,Ngaruroro River Bridge (State Highway 2),3216,State Highway 2 Bridge  No. 6613
+20466,Ngaruroro River Bridge (State Highway 50),3217,State Highway 50 Bridge No. 170
+20467,Kuripapango Bridge,3218,Taihape Road Bridge
+20467,Kuripapango Bridge,3219,Taihape-Napier Road Bridge
+20467,Kuripapango Bridge,3220,Ngaruroro River Bridge (Taihape Road)
+20469,Ahuriri Estuary Bridge (State Highway 2),3221,State Highway 2 Bridge No. 6478
+20470,Westshore Bridge,3222,Pandora Road Bridge
+20472,Mohaka River Bridge (State Highway 2),3223,State Highway 2 Bridge No. 5714
+20474,Mōhaka River Bridge (Tarawera),3224,100 Acre Road Bridge
+20474,Mōhaka River Bridge (Tarawera),3225,Pohokura Road Bridge
+20475,Mohaka River Bridge (State Highway 5),3226,State Highway 5 Bridge No. 2200
+20476,McVicar Road Bridge,3227,Mōhaka River Bridge
+20483,Wachtelbrug (Gouda),3228,Wachterbrug
+20484,Kaminohashi,3229,Kamigano-hashi
+20485,Fisherton Bridge,3230,Fisherton Street Bridge
+20587,Tshopo Bridge,3231,Tshopo II Bridge (tshopo dam)
+20595,Dharma Bridge,3232,Dharma Bridge of Barabai
+20641,Nambigirwa Bridge,3233,Entebbe expressway swamp bridge
+19550,Leigh Street Viaduct,3234,Shockoe Valley Bridge
+19776,Bridge Szmaragdowe Lake,3235,Most Jezioro Szmaragdowe
+19779,Te Awa o Mokotūāraro Bridge,3236,Clive River Bridge
+19783,De Wielerbaan,3237,De Wielerbaan (bicycle bridge)
+19785,Haiyi Bridge,3238,Haiyi Qiao
+20156,"One Tree Bridge, Glenoran",3239,One Tree Bridge
+20158,Beartracks Bridge,3240,Bear Tracks Bridge
+20158,Beartracks Bridge,3241,Higgins Avenue Bridge
+20164,2e Brug Tinbergenlaan,3242,"2e Brug Tinbergenlaan, Rotterdam"
+20531,Grant Marsh Bridge,3243,Interstate 94 Bridge
+20539,Bridge 234,3244,Overbridge 234
+20423,"Bridge over Černá Opava in Opavská cesta, Horní Údolí",3245,Most pře Černou Opavu na Opavské cestě
+20425,Kirne Devitar bridge,3246,Devitar bridge
+20428,Kabanaran Bridge,3247,Srandakan III bridge
+20432,Old Bridge Of Tweed,3248,Brigend
+20433,Khe Cáy Bridge,3249,Cầu Khe Cáy
+20434,Bến Quan Bridge,3250,Cầu Bến Quan
+20437,stal̕əw̓asəm Bridge,3251,Riverview Bridge
+20437,stal̕əw̓asəm Bridge,3252,Patullo Bridge replacement
+20444,Esztergom–Štúrovo freight bridge,3253,Štúrovo–Esztergom freight bridge
+20503,Basin Bridge,3254,"Bridge 188a, Trent and Mersey Canal"
+20515,Sinsu Road Bridge,3255,Sinsu Bridge
+20518,Shuangbao Grand Bridge,3256,Shuangbao bridge
+20529,Port Washington Narrows Bridge,3257,Bridge № 303/12
+20529,Port Washington Narrows Bridge,3258,Warren Avenue Bridge
+20549,Nieuwlandbrug,3259,"Nieuwlandbrug, Alkmaar"
+20550,Anzolero Bridge,3260,Anzobero Bridge
+20551,Mundakkal Bridge,3261,Kainakary Bridge
+20563,Dewanhat overpass,3262,Dewanhat bridge
+20563,Dewanhat overpass,3263,Dewanhat overbridge
+20675,Francis II Rákóczi Bridge at Vásárosnamény,3264,Francis II Rákóczi Bridge of Vásárosnamény
+20675,Francis II Rákóczi Bridge at Vásárosnamény,3265,Francis II Rákóczi Bridge in Vásárosnamény
+20680,Güzelce Bridge,3266,Sığırcı Creek Bridge
+20720,Brnjak Bridge,3267,Ura e Bërnjakut
+20731,Federal Twist Road stone arch bridge over Shirt Run Creek,3268,Hunterdon County Bridge #D478
+20754,Mohammadabad Bridge,3269,Mohammadabad Bridge (Khalilabad County)
+20758,Jackson Street Bridge (Atlanta),3270,"Jackson Street Bridge, Jackson Street overpass (Atlanta)"
+20760,Blue Bridge (Prizren),3271,Nalet Bridge
+20761,Cheongna Haneul Bridge,3272,Third Incheon Bridge
+20762,Avraham bridge,3273,Abraham bridge
+20762,Avraham bridge,3274,Gesher Avraham
+20763,Sultan Nazrin Shah Bridge,3275,Malaysia Federal Route 312
+20695,Woody's Bridge,3276,Smith's Bridge
+20703,Pont Rivière-Beattie,3277,Pont Riviere-Beattie
+20711,Bridge over the Sapucaí-Mirim River,3278,Sapucaí-Mirim River bridge

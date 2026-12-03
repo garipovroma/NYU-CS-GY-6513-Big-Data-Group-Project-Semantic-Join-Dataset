@@ -1,0 +1,5597 @@
+id,title
+0,medbo Regensburg
+1,Sanatorium Westend
+2,Klinikum rechts der Isar
+3,MHH
+4,Medizinische Hochschule Hannover
+5,Santa Maria Nuova
+6,Santa Maria Nuova (Florence)
+7,UTMB
+8,The University of Texas Medical Branch at Galveston
+9,"The University of Texas Medical Branch, Galveston"
+10,University of Texas Medical Branch at Galveston
+11,Affenstein (Frankfurt)
+12,Pitie-Salpetriere Hospital
+13,Tenth People's Hospital of Tongji University
+14,Rutherford Place
+15,Bergmannsheil University Hospitals
+16,couvent des Recollets
+17,Central Scientific Research Institute of Traumatology and Orthopedics
+18,FGBU CITO
+19,ZITO
+20,Kaedi Regional Hospital
+21,Esquirol hospital
+22,Central Institute of Mental Health
+23,CIMH
+24,WCH
+25,Helsingfors universitets centralsjukhus
+26,Helsingin seudun yliopistollinen keskussairaala
+27,Berlin Jewish Hospital
+28,Jewish Hospital of Berlin
+29,Sykehuset Telemark
+30,Deutsches Krebsforschungszentrum
+31,Deutsches Krebsforschungszentrum Heidelberg
+32,DKFZ
+33,DKFZ German Cancer Research Center
+34,German Cancer Consortium
+35,German Cancer Research Centre
+36,USZ
+37,Oslo University Hospital
+38,Hospital Burgmannrost Halle
+39,Klinikum Bergmannstrost Halle
+40,Irrenanstalt Langenhorn
+41,Allgemeines Krankenhaus St. Georg
+42,Skånes universitetssjukhus
+43,BM Központi Kórház és Intézményei
+44,Bajcsy-Zsilinszky Hospital and Clinic
+45,Neurologische Klinik Elzach
+46,BG Hospital Murnau
+47,Santariškių Klinikos
+48,Central Hospital Reinkenheide
+49,Hospital Dritter Orden
+50,Ernst von Bergmann hospital
+51,Klinikum Harlaching
+52,Clinic Klagenfurt am Woerthersee
+53,Klinikum Lippe
+54,Eigenbetrieb Municipal Hospital Magdeburg
+55,chapelle de la Vieille Charité du Panier
+56,La Vieille Charite
+57,René Robin Hospital
+58,AHEPA Hospital
+59,Museo dello Spedale del Ceppo
+60,Lariboisiere Hospital
+61,Hopital Cochin
+62,Hôpital Tarnier-Cochin
+63,Edinburgh Hydropathic
+64,"Edinburgh, 219 Colinton Road, Napier University, Craiglockhart Campus"
+65,Dana-Farber Cancer Institute
+66,München Klinik Schwabing
+67,München Klinikum Schwabing
+68,Hôtel-Dieu (Château-Thierry)
+69,Hotel-Dieu de Chateau-Thierry
+70,Heviz Spa
+71,NYP
+72,Columbia Presbyterian hospital
+73,New York-Presbyterian Hospital
+74,Otto-Wagner-Spital und Sozialmedizinisches Zentrum Baumgartner Höhe Pflegezentrum
+75,Cairns Hospital
+76,Bezirkskrankenhaus Cottbus
+77,Carl-Thiem-Klinikum gGmbH
+78,Vereinigte Städtische und Thiemsche Heilanstalt
+79,Centro Medico La Paz de Bata
+80,Centro Médico La Paz de Bata
+81,Curie Institut
+82,Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy
+83,"University Hospital, Basel, Switzerland"
+84,INCMNSZ
+85,Instituto Nacional de Ciencias Médicas y Nutrición
+86,National Institute of Medical Sciences and Nutrition Salvador Zubirán
+87,Salvador Zubirán National Institute of Health Sciences and Nutrition
+88,JTC
+89,Kaiserwerther Diakonie
+90,Triemlispital
+91,Medizinische Klinik 2
+92,University Heart Center Freiburg
+93,Hopital Saint-Louis
+94,Saint-Louis University Hospital
+95,Haus Zemannstraße 29
+96,Spitäler Hochrhein
+97,Klinik Hamburg Eilbek
+98,Klinikum Eilbek
+99,Helios Hospital Schwerin
+100,HELIOS Klinikum Berlin-Buch
+101,Helios Universitätsklinikum Wuppertal
+102,Hopetoun Auxiliary Hospital
+103,HAN
+104,Carlos Marx Hospital
+105,German-Nicaraguan Hospital
+106,Hospital Alemán Nicaragüense
+107,Hospital Curry Cabral
+108,Hospital Geral de Santo Antonio
+109,Hospital Geral de Santo António
+110,Hospital Real de Santo António
+111,Hôtel-Dieu de Beaune
+112,UNAFHIR
+113,Hotel-Dieu de Paris
+114,Effingerhort Hospital
+115,Szent Lélek Hospital
+116,HIA Val-de-Grace
+117,HIA Val-de-Grâce
+118,Val-de-Grace
+119,"Mt. Sinai Hospital, Manhattan"
+120,"Mt. Sinai Hospital, New York City"
+121,Klinik Ottakring
+122,Grieskirchen Hospital
+123,Schloss Reinleiten
+124,Gemeinnütziges Gemeinschaftskrankenhaus Herdecke
+125,GKH
+126,Krankenhaus Herdecke
+127,Sös
+128,RPTC
+129,AMEOS Clinic Dr. Heines
+130,AMEOS Klinik Dr. Heines
+131,Hospital of St. John of God
+132,Anderson Cancer Center
+133,M.D. Anderson
+134,M.D. Anderson Cancer Center
+135,MD Anderson Cancer Center
+136,MD Anderson Hospital
+137,MD Anderson Hospital and Tumor Institute
+138,MDACC
+139,UTMDACC
+140,KAR
+141,Krankenanstalt Rudolfstiftung
+142,ospedale Galliera
+143,University Hospital Tübingen
+144,Ieo
+145,IEO
+146,Istituto Europeo di Oncologia
+147,Evangelisches Krankenhaus Bielefeld gGmbH
+148,EvKB
+149,Ev. Klinikum Bethel
+150,USO
+151,Universitetssjukhuset Örebro
+152,Felix Platter Hospital
+153,Felix Platter-Spital
+154,Universitäre Altersmedizin Felix Platter
+155,Guólì Táiwān Dàxué Yīxuéyuàn Fùshè Yīyuàn
+156,NTU Hospital
+157,NTUH
+158,Krankenhaus Scheibbs
+159,Maison Dubois (Paris)
+160,Hopital Rothschild
+161,General Hospital of Paris
+162,Hopital general de Paris
+163,hotel-Dieu
+164,Kaunas Red Cross Hospital
+165,Bezirkskrankenhaus Haar
+166,Isar-Amper-Klinikum München-Ost
+167,Caritas Baby Hospital (Bethleem)
+168,Klinikum St. Salvator Halberstadt
+169,Städtische Krankenhaus Am Friedrichshain
+170,Vivantes Klinikum im Friedrichshain
+171,Kaiser-Jubiläums-Spital
+172,Krankenhaus Lainz
+173,Gesundheits- und Sozialzentrum Moabit
+174,Moabit hospital
+175,Kreiskrankenhaus Rendsburg
+176,Graz University Hospital
+177,Niedernhart
+178,Krankenhaus St. Pölten
+179,Appleton Medical Center
+180,Treant Refaja Ziekenhuis
+181,Georgia Baptist Hospital
+182,Auburn Players Theater
+183,Austin Hospital
+184,AMC
+185,BSH
+186,BIRDEM
+187,BIRDEM General Hospital
+188,Protestant Hospital
+189,Second Worcestershire County Lunatic Asylum
+190,Deutsches Herzzentrum München
+191,German Heart Center
+192,German Heart Center Munich
+193,DIAKO
+194,Home for Relief of the Suffering
+195,"Péterfy Sándor Street, 8-20"
+196,Peterfy Sandor Utcai Hospital-Clinic and Trauma Centre
+197,Dr.-Horst-Schmidt-Kliniken
+198,Bassetlaw District General Hospital
+199,Baton Rouge General - Mid City
+200,"Beacon, Jersey City"
+201,Bergen New Bridge Medical Center
+202,Bergen Pines Hospital
+203,بیت عنیاہ سپتال
+204,Birmingham Accident Hospital and Rehabilitation Centre
+205,Blockley Almshouse
+206,Philadelphia Almshouse
+207,Philadelphia Hospital
+208,Bloomingdale Asylum
+209,Bon Secours Hospital
+210,Salvation Army Booth Memorial Hospital Cleveland
+211,Vermont Asylum for the Insane
+212,Bridgepoint Active Healthcare
+213,Brooke Veterinary Hospital
+214,Bundaberg Hospital
+215,Daejin Medical Center
+216,Elizabeth Garrett Anderson Hospital
+217,New Hospital for Women
+218,St Mary's Dispensary
+219,Sina Hospital (Mashhad)
+220,Burghölzli
+221,Hopital Paul-Brousse
+222,Klinikum der Universitat Munchen Standort Grosshadern
+223,Sport Sanatorium Hohenlychen
+224,Poriya Government Hospital
+225,Poriya Medical Center
+226,Allgemeines Krankenhaus Altona
+227,Krankenhaus Altona
+228,NTUH Healthcare System
+229,Musée Jean-Lurçat et de la Tapisserie contemporaine
+230,Rudolfinerhaus
+231,Städtisches Klinikum Görlitz gGmbH
+232,Leibniz Center for Medicine and Biosciences enter an alias
+233,Pulmonary Hospital
+234,Supranational Reference Laboratory of the WHO
+235,Tuberculosis Research Institute
+236,Francis Hospital
+237,Franziskus Hospital Bielefeld
+238,Women's Clinic Maistraße
+239,S.C.
+240,SC
+241,Hôpital de Danan
+242,Dangriga Hospital
+243,Danville Regional Medical Center
+244,Sovah Health
+245,Dar Al Fouad Hospital
+246,"Department of Hospital Management,Deccan school of management"
+247,DMC
+248,Scartho Road hospital
+249,D.C. General
+250,D.C. General Hospital
+251,DC General
+252,DC General Hospital
+253,Department of the Insane in the Western Pennsylvania Hospital of Pittsburgh
+254,Dr. Bhubaneswar Borooah Cancer Institute
+255,HOH
+256,Durham County General Hospital
+257,Eisenhower Army Medical Center
+258,Landeskrankenhaus Bludenz
+259,Landeskrankenhaus Feldkirch
+260,Red Cross Hospital Munich
+261,Memorial Sloan Kettering Hospital
+262,MSKCC
+263,Sloan Kettering
+264,Sloan Kettering Hospital
+265,sloan.org
+266,Hospital Ayres de Menezes
+267,GHZ
+268,Hotel-Dieu of Tonnerre
+269,James Whitcomb Riley Hospital for Children
+270,Riley Children's Hospital
+271,Riley Hospital for Children
+272,Ludwig-Noll-Krankenhaus
+273,Lukaskrankenhaus
+274,Lukaskrankenhaus (Neuss)
+275,Lucerne Cantonal Hospital
+276,Civil Hospital Amdavad
+277,Marienhospital (Gelsenkirchen)
+278,MHO
+279,Carraway Infirmary
+280,Center for Anatomy of the Charite
+281,Central Hospital of Yaounde
+282,Central Islip State Hospital
+283,Centro Nacional de Rehabilitacion
+284,Johannesburg General Hospital
+285,Charlotte Regional Medical Center
+286,Dunning
+287,Charles F. Read Zone Center
+288,Chicago State Hospital
+289,County Insane Asylum and Infirmary
+290,Niels-Stensen-Kliniken Marienhospital Osnabrück
+291,Martin-Luther-Krankenhaus (Wattenscheid)
+292,Haaglanden MC Locatie St Antoniushove
+293,Maternispital
+294,Treant Scheper Emmen
+295,Frauenklinik
+296,De Tjongerschans
+297,IRCCS AOU San Martino
+298,St. Elizabeth's Hospital
+299,Saint Elizabeths Hospital
+300,St. Elizabeth's Asylum
+301,St. Elizabeths Asylum
+302,BovenIJ Hospital
+303,Spaarne Gasthuis
+304,"Spaarne Gasthuis, Hoofddorp"
+305,Spaarne Ziekenhuis
+306,Spaarneziekenhuis
+307,ERHK
+308,Koforidua Regional Hospital
+309,Elgin State Hospital
+310,Northern Hospital for the Insane
+311,Northern Illinois Hospital and Asylum for the Insane
+312,"Cottage Hospital, Shipston-on-Stour"
+313,Ellen Badge Memorial Hospital
+314,Ellen Badger Memorial Cottage Hospital
+315,Shipston-on-Stour Cottage Hospital
+316,Etelä-Pohjanmaan keskussairaala
+317,Seinäjoen keskussairaala
+318,Southern Ostrobothnia Central Hospital
+319,Essex County Asylum
+320,Overbrook Insane Asylum
+321,Hospital Mexico
+322,Fachkrankenhaus
+323,Neucoswiger Str. 21
+324,Bury Union Workhouse
+325,Jericho Institution
+326,Bwindi Hospital
+327,Lewisham Hospital
+328,Calvary Hospital Wagga Wagga
+329,Rutgers Cancer Institute of New Jersey
+330,Cancer Therapy & Research Center
+331,UT Health San Antonio Cancer Center
+332,UT Health San Antonio MD Anderson Cancer Center
+333,Canonsburg General Hospital
+334,Burdette Tomlin Memorial Hospital
+335,Cappagh Hospital
+336,Darnall Army Community Hospital
+337,Children's National Research Institute
+338,Children’s National Health System
+339,Childrens National
+340,DC Children’s Hospital
+341,"Children's University Hospital, Temple Street"
+342,"Childrens University Hospital, Temple Street"
+343,Temple Street Children's Hospital
+344,Temple Street Children's University Hospital
+345,Temple Street Childrens Hospital
+346,Temple Street Childrens University Hospital
+347,Chilton Hospital
+348,Christus Santa Rosa Hospital
+349,City of Hope
+350,Maximum Security Hospital
+351,KBD
+352,Klinička Bolnica Dubrava
+353,Clinique Ambroise Pare
+354,CHLB
+355,Community Hospital Long Beach
+356,Long Beach Community Hospital
+357,Long Beach Community Hospital Medical Center
+358,Connecticut General Hospital for the Insane
+359,Coombe Lying-In Hospital
+360,Las Piedras Rest Home
+361,Bupa Cromwell Hospital
+362,Ospedale di Bolzano
+363,RKK
+364,The Reagan
+365,UCLA Medical Center
+366,Royal Victoria Teaching Hospital
+367,Charité – Campus Virchow-Klinikum
+368,Charité Universitätsmedizin Berlin - Campus Virchow-Klinikum
+369,Charité Universitätsmedizin Berlin Campus Virchow-Klinikum
+370,CVK
+371,Virchow Klinikum
+372,InterContinental Marseille Hotel Dieu
+373,Hotel-Dieu de Marseille
+374,Rijnland Ziekenhuis
+375,Rijnland ziekenhuis Leiderdorp
+376,SRH Zentralklinikum Suhl
+377,Mayo Clinic Hospital - Rochester
+378,"Mayo Clinic Hospital, Saint Marys Campus"
+379,Saint Marys Hospital
+380,"St. Mary's Hospital, Rochester"
+381,"St. Marys Hospital, Rochester"
+382,Maasziekenhuis Pantein Beugen
+383,CWZ
+384,Novant Health Forsyth Medical Center
+385,Fort Belvoir Community Hospital
+386,Agrupació Europea de Cooperació Territorial Hospital de la Cerdanya
+387,Hospital de la Cerdanya
+388,Frances Perry House
+389,Adventist Health Howard Memorial
+390,Hospital General De Agudos Jose Maria Ramos Mejia
+391,Epworth Freemasons Hospital
+392,Freemasons Hospital
+393,"Freemasons' Hospital, Melbourne"
+394,The French Hospital
+395,FMIC
+396,French Medical Institute for Mothers and Children
+397,Frölunda Specialistsjukhus
+398,Fundacion Favaloro
+399,Fundación Favaloro para la Investigación y la Docencia Médica
+400,SIM Galmi Hospital
+401,Ganta United Methodist Hospital
+402,GMC
+403,GMCH
+404,Gauhati Medical College
+405,Guwahati Medical College
+406,Guwahati Medical College and Hospital
+407,University Hospital Geelong
+408,UMCG
+409,Groningen University Hospital
+410,Asaf ha-rofe Medical Center
+411,Assaf HaRofeh Hospital
+412,Yitzhak Shamir Medical Center
+413,Lowell General - Saints Campus
+414,Merkaz Refu'i Sha'arei Tzedek
+415,Ikazia Ziekenhuis Rotterdam
+416,MCRZ
+417,Badische Heil- und Pflegeanstalt bei Wiesloch
+418,Heilanstalt Wiesloch
+419,Republican Vilnius Psychiatric Hospital
+420,Diakonessenhuis Utrecht
+421,Black nuns
+422,Çapa Faculty of Medicine
+423,Istanbul School of Medicine
+424,Istanbul University Faculty of Medicine
+425,Istanbul University Faculty of Medicine and Hospital
+426,Gülhane Military Medical Academy
+427,Gülhane Seririyat Hastanesi
+428,JFK Medical Center
+429,Sanatorio Duran
+430,JPMC
+431,Jervis Street Hospital
+432,The Jewish Hospital
+433,"John H. Stroger, Jr. Hospital of Cook County"
+434,New Cook County Hospital
+435,Stroger Hospital
+436,John H Stroger Jr Hospital of Cook County
+437,BID-Plymouth
+438,Kamuli Government Hospital
+439,Kamuli National Hospital
+440,Maxima Medical Centre
+441,Maxima Medisch Centrum
+442,CPMC
+443,Columbia-Presbyterian Medical Center
+444,CUIMC
+445,NewYork-Presbyterian/Columbia University Irving Medical Center
+446,NYP/CUIMC
+447,KMUH
+448,Gāoxióng Yīxué Dàxué Fùshè Zhōng Hé Jìniàn Yīyuàn
+449,Kaohsiung Medical University Chung-Ho Memorial Hospital
+450,Kaohsiung Medical University Hospital
+451,UMC Utrecht
+452,UMCU
+453,umcutrecht.nl
+454,University Medical Centre Utrecht
+455,OLVG East
+456,"OLVG, East location"
+457,"OLVG, locatie Oost"
+458,UKB
+459,Unfallkrankenhaus Berlin-Marzahn
+460,Hospital Balgrist
+461,Greifswald University Medicine
+462,Dr. Bernard Verbeeten Instituut
+463,AVL
+464,Netherlands Cancer Institute
+465,Antoni van Leeuwenhoek Ziekenhuis
+466,NKI-AVL
+467,Malteser Waldkrankenhaus St. Marien
+468,ETZ Elisabeth
+469,WZA
+470,Wilhelmina Hospital
+471,Ichilov Hospital
+472,Mount Sinai Beth Israel hospital
+473,Erasmus MC Sophia
+474,Erasmus Medisch Centrum Sophia kinderziekenhuis
+475,Sophia Kinderziekenhuis
+476,Radboud UMC
+477,Radboud University Medical Center
+478,Ziekenhuis Bernhoven
+479,Good Samaritan Community Hospital
+480,Government Vellore Medical College Hospital
+481,UNC Health Blue Ridge
+482,UNC Health Blue Ridge–Morganton
+483,Penn Medicine at Rittenhouse
+484,Philadelphia Polyclinic
+485,Maternité Grande-Duchesse Charlotte
+486,Grant Hospital
+487,J.J. Hospital
+488,Greenville General Hospital
+489,Greenville Hospital System
+490,Grey Bruce Health Services
+491,GGS Medical College
+492,Hotel Henry
+493,Buffalo State Asylum for the Insane
+494,Buffalo State Hospital
+495,Richardson Hotel
+496,Richardson Olmsted Complex
+497,Richardson Olmsted Campus
+498,UMass Memorial Medical Center Hahnemann Campus
+499,Central South University Xiangya School of Medicine Affiliated Haikou Hospital
+500,Harrisburg Hospital
+501,PinnacleHealth Harrisburg Hospital
+502,KEMH
+503,KFMC
+504,Běijīng Cháoyáng Yīyuàn
+505,Kočani Public Hospital
+506,PHI General Hospital Kočani
+507,Krishna Hospital
+508,British Hospital
+509,Hospital of Universal Benevolence
+510,Kwang-Chi Hospital
+511,SAHZU
+512,Second Affiliated Hospital of Zhejiang University
+513,"Second Affiliated Hospital, School of Medicine, Zhejiang University"
+514,Zhejiang University School of Medicine Second Affiliated Hospital
+515,Dr. W. H. Groves Latter-day Saints' Hospital
+516,L.D.S. Hospital
+517,Latter Day Saints Hospital
+518,Latter-day Saints' Hospital
+519,Intermountain LDS Hospital
+520,Gernali Huspatal
+521,Loye Huspatal
+522,Ljubljana UMC
+523,UKC Ljubljana
+524,University Medical Center Ljubljana
+525,University Medical Centre Ljubljana
+526,Univerzitetni klinični center Ljubljana
+527,Home Hospital
+528,VPS Lakeshore
+529,Hôpital National Amirou Boubacar Diallo
+530,mirou Boubacar Diallo National Hospital
+531,University Hospital Centre
+532,GUMC
+533,Spitali Gjerman
+534,IVO
+535,"203-217 Renfrew Street, Glasgow Dental Hospital And School"
+536,Glasgow Lying-in Hospital and Dispensary
+537,Samuel R. Smith Infirmary
+538,Staten Island Hospital
+539,H F Verwoerd Hospital
+540,Pretoria Academic Hospital
+541,Pretoria General Hospital
+542,Straub Medical Center
+543,Dr. Rangarajan Memorial Hospital
+544,Old Men's Home
+545,Sunset Home
+546,New York Asylum for Idiots
+547,State Idiot Asylum
+548,Syracuse Developmental Center
+549,Syracuse State Institution for Feeble-Minded Children
+550,Syracuse State School for Mental Defectives
+551,SFG
+552,Sint Franciscus Gasthuis
+553,Allgemeines Krankenhaus der Stadt Linz
+554,Zaans Medical Center
+555,ZMC
+556,Hague Deaconesses
+557,MCH-Bronovo
+558,RKZ
+559,Rode Kruis Ziekenhuis
+560,Diaconessenhuis Leiden
+561,Neve Malkishua
+562,Meir Medical Center
+563,Merkaz Refu'i Me'ir
+564,Ashkelon Hospital
+565,Merkaz ha-refuʼi Barzilai Ashḳelon
+566,Emek Medical Center
+567,"HaEmek Medical Center, Israel"
+568,Merkaz refu'i ha-Emek
+569,CHwapi
+570,Cancéropôle de Toulouse
+571,ManilaMed
+572,Atrium Health Navicent
+573,Navicent Health
+574,"The Medical Center, Navicent Health"
+575,Hermann Health System
+576,Memorial Hermann
+577,Memorial Hermann Health System
+578,Mercy Gilbert Medical Center
+579,SJOG Mount Lawley
+580,St Anne's Nursing Home
+581,St John of God Mt Lawley Hospital
+582,Mersey Hospital
+583,"Metropolitan Free Hospital, London"
+584,Mid-valley Hospital Ems heliport
+585,MOMMC
+586,London County Council Public Health Department Mile End Hospital
+587,Pakistan Military Hospital Rawalpindi
+588,Voennomedicinska akademija
+589,Mǐnshèng Zònghé Yīyuàn
+590,MoBap
+591,Missouri Baptist Hospital
+592,Saxenburgh
+593,JKZ
+594,Juliana Kinderziekenhuis
+595,Sankt-Antonius-Hospital Eschweiler
+596,Krankenhaus St. Joseph-Stift Bremen
+597,St Anna Children's Hospital
+598,Alexianer Landkreis Diepholz
+599,National MS Center Melsbroek
+600,Hopital-General de Douai
+601,Charles LeMoyne Hospital
+602,Hopital Charles-LeMoyne
+603,Sächsisches Krankenhaus Rodewisch
+604,MMC
+605,NYU Medical Center
+606,University Hospital of New York
+607,NYU Langone
+608,New York University. Langone Medical Center
+609,NYULMC
+610,The Nairobi Hospital
+611,NGH
+612,"Clinical School of Medical College, Nanjing University"
+613,Eastern Theater Command General Hospital
+614,Jinling Hospital
+615,Nanjing General Hospital of People's Liberation Army
+616,PLAETCGH
+617,ETCGH
+618,Jinling Hospital of the Medical School of Nanjing University
+619,Barony Hospital
+620,Nantwich Institution
+621,Nantwich PAI
+622,Nantwich Public Assistance Institution
+623,Nantwich Union House
+624,Nantwich Union Workhouse
+625,NHCS
+626,Hopital National de Niamey
+627,Hôpital National de Niamey
+628,National Institute of Cancer Research and Hospital
+629,London Temperance Hospital
+630,Banning General Hospital
+631,Philadelphia Naval Hospital
+632,Balboa Hospital
+633,Bob Wilson Naval Hospital
+634,NMCSD
+635,The Dimock Center
+636,NYCH
+637,New York Hospital
+638,New York Hospital-Cornell Medical Center
+639,NewYork-Presbyterian/Weill Cornell Medical Center
+640,Old New York Hospital
+641,Kathmandu Medical College Public Limited
+642,Landspitali
+643,National University Hospital of Iceland
+644,Langley Porter Clinic
+645,Langley Porter Neuropsychiatric Institute
+646,Langley Porter Psychiatric Institute
+647,Al Wasl Hospital
+648,Atherleigh Hospital
+649,Leigh workhouse
+650,Letterman General Hospital
+651,Jeevan Rekha Express
+652,Reut Medical Center
+653,Reuth Medical & Rehabilitation Center
+654,Lincoln Medical and Mental Health Center
+655,New York City Health and Hospitals - Lincoln
+656,Santa Fe Coast Lines Hospital
+657,Universitetssjukhuset i Linköping
+658,VMA
+659,Vojnomedicinska akademija
+660,Baby Hospital
+661,Northern Indiana Hospital for the Insane
+662,Lokmanya Tilak Medical College and Hospital
+663,Lokmanya Tilak Municipal Medical College & Lokmanya Tilak Municipal General Hospital
+664,LTMG Hospital
+665,Sion Hospital
+666,LICH
+667,University Hospital of Brooklyn at Long Island College Hospital
+668,LIJMC
+669,Hospital Clinico San Carlos
+670,Our Lady of Lourdes Memorial Hospital
+671,Imam Khomeini Hospital (Abadan)
+672,Homer G. Phillips Hospital and School of Nursing
+673,Homer G. Phillips School of Nursing
+674,Firuzkuh Old Hospital
+675,Old Firuzkuh Hospital
+676,Saint Anne's Hospital
+677,Gomez Ulla Military Hospital
+678,Hospital de San Miguel de Belén
+679,el comarcal
+680,Hospital Santiago Oriente
+681,Eva Perón
+682,Dr. Pedro Fiorito Hospital
+683,Hospital Dr. Pedro Fiorito
+684,Hospital San Jorge
+685,HGUCR
+686,Hospital de Ciudad Real
+687,HMC
+688,HMC Peshawar
+689,Benchimol Hospital in Tangier
+690,Nooriyeh Hospital
+691,Nouriyeh Hospital
+692,Almirante Nef Naval Hospital
+693,Valparaiso Naval Hospital
+694,Farabi Hospital (Bastak)
+695,Shariati Hospital (Bandar Abbas)
+696,Abolfazl Hospital (Minab)
+697,Beheshti Hospital (Minab)
+698,Shahid Beheshti Hospital (Minab)
+699,Om-e-Leila Hospital
+700,Umm Leila Hospital
+701,Firoozabadi Hospital
+702,Firoozabadi Medical Education Center
+703,Firouzabadi Educational and Medical Complex
+704,Firouzabadi Hospital
+705,Vidant Edgecombe Hospital
+706,Hi-Tech hospital
+707,Hi-Tech Medical college and Hospital
+708,Hickman County Hospital
+709,Saint Thomas Hickman Hospital
+710,Southern Tennessee Regional Health System Pulaski
+711,CAA
+712,Clínica Anglo Americana
+713,EKZ
+714,ABC Medical Center
+715,Centro Medico ABC
+716,Centro Médico ABC
+717,Instituto del Corazón
+718,Palo Seco Hospital
+719,Hospital Rosales
+720,Pablo Tobon Uribe Hospital
+721,Hospital Posadas
+722,Hospital de Nuestra Señora de Gracia
+723,Hospital Real y General de Nuestra Señora de Gracia
+724,Hospital Rafael Mendez de Lorca
+725,Hospital General Universitario Reina Sofia
+726,Hospital de Agudos Bernardino Rivadavia
+727,Hospital Santiago Apostol
+728,La Paz University Hospital
+729,Hospital Universitario Principe de Asturias
+730,Hospital Ramon y Cajal
+731,Ramon y Cajal University Hospital
+732,Hospital Universitario Rio Hortega
+733,El clínico
+734,"Hospital Clínico, Granada"
+735,Hospital Clinico Universitario Virgen de la Arrixaca
+736,Asil-Hospital San Juan de Dios
+737,Princess University Hospital
+738,Monongalia General Hospital
+739,Montefiore Hospital
+740,Morgan Stanley Children's Hospital of New York-Presbyterian
+741,"Qendra Spitalore Universitare ""Nënë Tereza"""
+742,QSUT
+743,Spitali Universitar Nënë Tereza
+744,"University Medical Center ""Mother Teresa"""
+745,Motion Picture & Television Home
+746,Motion Picture and Television Home
+747,Motion Picture and Television Retirement Home
+748,Motion Picture Country Hospital
+749,Motion Picture Country House
+750,HackensackUMC Mountainside
+751,Hackensack UMC Mountainside Hospital
+752,University Hospital
+753,New York University Hospital
+754,New York University Medical Center
+755,San Sebastian Hospital
+756,Hospital de Torrejon
+757,Hospital del Henares
+758,Najm Abadi Hospital
+759,Najmabadi Hospital
+760,Buenos Aires British Hospital
+761,Hospital Britanico de Buenos Aires
+762,HCAM
+763,Hospital Carlos Andrade Marin
+764,Hospital Clinica Santa Rita
+765,Hospital San Lucas
+766,Hospital Escuela Eva Peron
+767,Hospital de Infecciosas Francisco Javier Muñiz
+768,Infectious Diseases Hospital Francisco Javier Muñiz
+769,Hospital Oncológico
+770,Hospital Oncologico Andres Grillasca
+771,Hospital General De Agudos Dr. Ignacio Pirovano
+772,Hospital De Gastroenterologia  Dr. Carlos Bonorino Udaondo
+773,University Hospital of the Nuestra Señora de Candelaria
+774,Hospital Vilardebo
+775,Clinical Hospital of the University of São Paulo Medical School
+776,Hospital das Clínicas da FMUSP
+777,University of São Paulo Faculty of Medicine Clinics Hospital
+778,University of Sao Paulo General Hospital
+779,Hospital de Jesús
+780,Hôpital Ambroise Paré (Boulogne-Billancourt)
+781,Hôpital Albert Schweitzer
+782,Andre-Bouron hospital
+783,Hôpital Armand Trousseau
+784,hopital Broussais
+785,hôpital Broussais
+786,hospital Mariners
+787,SMDC Health System
+788,UCSF St. Mary's Hospital
+789,SMMC
+790,Saint Mary Medical Center
+791,St. Patrick's Hospital
+792,St. Patrick's Mental Health Services
+793,St. Pauls Hospital
+794,Ospidéal Ollscoile Naomh Uinseann
+795,St George’s Hospital
+796,St George Hospital and Community Health Service
+797,The St George Hospital
+798,Saint James Hospital Sliema
+799,Saint John Eye Hospital Group
+800,St John of God Bendigo Hospital
+801,St John of God Warrnambool Hospital
+802,SJOG Murdoch
+803,"St. Mary's Hospital, Manchester"
+804,"St. Marys Hospital, Manchester"
+805,St. Mary Abbott's Infirmary
+806,"Saint Vincent's Hospital, Sydney"
+807,Hôpital Dupuytren
+808,HMR
+809,Hopital Maisonneuve-Rosemont
+810,Centre Hospitalo-Universitair Mustapha Pacha
+811,Hopital Notre-Dame
+812,Notre-Dame Hospital
+813,Raymond Poincare University Hospital
+814,Hopital Saint-Antoine
+815,Hospital Saint Jean
+816,Texas Scottish Rite Hospital for Children
+817,Zhejiang Eye Hospital
+818,Institute of Living
+819,"The Northern Hospital, Epping"
+820,TSH
+821,Scarborough and Rouge Valley Hospital
+822,Sheppard Asylum
+823,Sheppard Pratt
+824,Stone Clinic
+825,The Texas Heart Institute
+826,Chicago Charitable Eye and Ear Infirmary
+827,Illinois Charitable Eye and Ear Infirmary
+828,Illinois Eye & Ear Infirmary
+829,Washington Hospital
+830,Theda Clark Medical Center
+831,Novant Health Thomasville Medical Center
+832,Tokuda Hospital
+833,Touro LCMC Health
+834,New Jersey State Hospital at Trenton
+835,New Jersey State Lunatic Asylum
+836,Tri-City
+837,South Peel Hospital
+838,Trillium Health Centre Mississauga
+839,University Hospital Summerville
+840,TMC Hospital Hill
+841,Truman Medical Center–Hospital Hill
+842,Santa Monica Medical Center (UCLA)
+843,"University of California, Los Angeles Medical Center, Santa Monica"
+844,Post Hospital
+845,Block House
+846,Building 9
+847,Kaplan
+848,Kaplan hospital
+849,BCM
+850,Baylor University School of Medicine
+851,Ezrat Nashim Hospital
+852,HaMerkaz HaRefu'i LaGalil
+853,Hospital for Western Galilee
+854,LaGalilee Medical Center
+855,Nahariya Hospital
+856,San Vicente de Paul University Hospital
+857,San Vicente de Paúl University Hospital
+858,HUG
+859,"University Hospital, Geneva"
+860,University Hospitals of Geneva
+861,Hôtel-Dieu de Dole
+862,Hotel-Dieu de Montreal
+863,Hotel-Dieu de Quebec
+864,IRGLM
+865,Montsouris
+866,Hospital de Jesus Nazareno
+867,Clemente Álvarez Emergency Hospital
+868,Hospital de Emergencias Clemente Alvarez
+869,Hospital do Servidor Publico Estadual
+870,Hospital do Servidor Público Estadual
+871,IAMSPE
+872,Hospital del Torax
+873,Saint Raphael Hospital
+874,Hospital of St. Raphael
+875,Hospital Of St John Without The Barrs And Chapel
+876,Instituto Nacional de Cancerologia
+877,Instituto Nacional de Cancerología (Mexico)
+878,Instituto Nacional de Cancerologia de Mexico
+879,Instituto Nacional de Cancerología de México
+880,National Cancer Institute of Mexico
+881,Instituto Nacional de Cardiologia
+882,Instituto Nacional de Cardiología Ignacio Chávez and the Sociedad Mexicana de Cardiología
+883,National Institute of Cardiology
+884,INER
+885,Instituto Nacional de Enfermedades Respiratorias Ismael Cosío Villegas
+886,INNN
+887,Instituto Nacional de Neurologia y Neurocirugia
+888,National Institute of Neurology and Neurosurgery
+889,Instituto Nacional de Pediatría
+890,INPER
+891,INPRFM
+892,National Institute of Psychiatry Ramón de la Fuente Muñiz
+893,HCMC
+894,Ibn Sina Hospital (Mashhad)
+895,Taleghani Educational Hospital
+896,Taleghani General Hospital
+897,Taleghani Hospital (Tehran)
+898,Taleqani Hospital (Tehran)
+899,Shohada Hospital (Khorramabad)
+900,Dr. Rahnamoun Hospital (Tehran)
+901,Dr. Rahnamun Hospital (Tehran)
+902,Najmieh Hospital
+903,Rahnamoun Hospital (Tehran)
+904,Rahnamun Hospital (Tehran)
+905,Shahid Rahnamoun Hospital (Tehran)
+906,Shahid Rahnamun Hospital (Tehran)
+907,ferme Sainte-Anne
+908,"GHU Paris Psychiatrie & neurosciences, site Sainte-Anne"
+909,hopital Saint-Anne
+910,hôpital Saint-Anne
+911,Hopital Pierre Boucher
+912,Centre hospitalier de St. Mary
+913,"St. Mary's Hospital, Montreal"
+914,"St. Marys Hospital, Montreal"
+915,GHI
+916,Centre hospitalier intercommunal Le Raincy-Montfermeil
+917,CHNU
+918,CHR de la Citadelle
+919,Hôpitaux Universitaires Henri Mondor
+920,Henri Mondor Hospital
+921,Henri Mondor University Hospital
+922,CHUG
+923,Grenoble University Hospital Centre
+924,"University Hospital, Grenoble"
+925,Affiliated Hospital of Nanjing University Medical School
+926,Nanjing Drum Tower Hospital
+927,Nanjing Gulou Yi Yuan
+928,Nanjing Red Cross Central Hospital
+929,Jiangsu Provincial Mental Health Center
+930,Nanjing Brain Hospital Affiliated Medical University
+931,Chia-Yi Christian Hospital
+932,CYCH
+933,IPMCH
+934,NCKU Hospital
+935,National Yang Ming University Hospital
+936,National Yang-Ming University Hospital
+937,The Ministry Hospital
+938,TYAFGH
+939,Country Hospital
+940,Hong'en Hospital
+941,Chinese Red Cross General Hospital
+942,CTH
+943,Hopital Saint-Luc
+944,Adventist Health Clear Lake Hospital
+945,Saint Helena Hospital Clearlake
+946,Hopital Tenon
+947,hôpital Vaugirard - Gabriel-Pallez
+948,Washington Sanitarium
+949,White Oak Medical Center
+950,Kasarmikatu 11
+951,Kasarmikatu 13
+952,Kirurginen sairaala
+953,Kirurgiska sjukhuset
+954,centre médical Marmottan
+955,MST
+956,Medisch Spectrum Twente Koningsplein
+957,MST Enschede
+958,Clinique de Belle-Idee
+959,Hospital la Ligniere
+960,Clinique medico-universitaire Georges-Heuyer
+961,Saint-Luc Academic Hospital
+962,Saint-Luc Hospital
+963,Universitair ziekenhuis Saint-Luc UCLouvain
+964,Antiguo Hospital de las Cinco Llagas (Sevilla)
+965,Hospital de Clinicas
+966,Yō’iku-in
+967,Tokyo Saiseikai Central Hospital
+968,Hiroo Hospital
+969,Tokyo Metropolitan Komagome Hospital
+970,Tokyo-Shinagawa Hospital
+971,Toshiba General Hospital
+972,Tokatsu Hospital
+973,Sakurajyuji Hospital
+974,Yokohama Minami Kyosai Hospital
+975,Yokohama Minami mutual aid hospital
+976,Yokohama Municipal Minato Red Cross Hospital
+977,Yokohama Asahi Chuo General Hospital
+978,Yokohama Sakae hospital
+979,YSK
+980,National Public Officers Mutual Aid Association Federation Yokosukakyosaibyoin
+981,Ibaraki clinic
+982,Mito Red Cross Hospital
+983,JA Aichi Koseiren
+984,Kōnan Welfare Hospital
+985,Nanbu Child Medical Center
+986,"University of California, Los Angeles, Santa Monica Medical Center"
+987,South Side Hospital
+988,UCMC
+989,University of Cincinnati Hospital
+990,The University of Illinois Hospital & Health Sciences System
+991,The University of Illinois Hospital & Clinics
+992,University of Illinois Hospital & Clinics
+993,Amplatz Children's Hospital
+994,American Hospital
+995,Moradian Hospital
+996,Masih Hospital (Kermanshah)
+997,McGuire VA Hospital
+998,Richmond VA Medical Center
+999,Richmond VAMC
+1000,La Castañeda Asylum
+1001,La Castañeda Psychiatric Center
+1002,La Castañeda Psychiatric Hospital
+1003,Hopital de Verdun
+1004,Hotel-Dieu Grace Healthcare
+1005,Hospital of Ibn Al-Nafees
+1006,CHU Ibn Tofail
+1007,Hospital Center Ibn Tofail
+1008,Hezar Takhtkhabi Hospital Center
+1009,H. Lee Moffitt Cancer Center and Research Institute
+1010,Moffitt Cancer Center
+1011,Başkent Üniversitesi Ankara Hastanesi
+1012,Marquesado mines
+1013,Minas del Marquesado
+1014,Indus Hospital & Health Network
+1015,Indus Hospital and Health Network
+1016,ICSP
+1017,Balkan Medical Centre
+1018,IMC
+1019,Selçuk Üniversitesi Tıp Fakültesi Hastanesi
+1020,Ankara Numune Training and Research Hospital
+1021,"Surgical Hospital, Helsinki"
+1022,Tähtitorninkatu
+1023,hôpital de La Roche-Guyon
+1024,Hopital de La Grave
+1025,Former Lapinlahti hospital
+1026,Lapinlahden Lähde
+1027,Lapinlahdenpolku 8
+1028,Lapinlahdentie 6
+1029,hopital de Sion
+1030,Hospital Sion
+1031,Adventist Health St. Helena Hospital
+1032,Saint Helena Hospital
+1033,St. Helena Hospital Napa Valley
+1034,Hôpital de la Sainte-Trinité de Beaune
+1035,The Danvers State Insane Asylum
+1036,Laivurinkatu 29
+1037,MC Slotervaart
+1038,Catharina Hospital
+1039,hospice de la Charite
+1040,Hospital Clinico de la Universidad de Chile Jose Joaquin Aguirre
+1041,Hospital Clinico de la Universidad de Chile José Joaquín Aguirre
+1042,Hospital Jose Joaquin Aguirre
+1043,Tianjin Mental Health Center
+1044,Tianjin No.1 Center Hospital
+1045,Peking University Binhai Hospital
+1046,Tanggu Hospital
+1047,Ningbo No. 2 Hospital
+1048,Ningbo No.2 Hospital
+1049,Ramada Hospital
+1050,Hospital General De Agudos Jose Penna
+1051,Hospital General de Agudos Dr. Cosme Argerich
+1052,Guangdong Provincial Hospital
+1053,Guangdong Provincial Hospital of Traditional Chinese Medicine
+1054,Guangzhou Hospital of Traditional Chinese Medicine
+1055,"Guangzhou University of Traditional Chinese Medicine, Second Affiliated Hospital"
+1056,Guangdong Province MCH
+1057,Guangzhou Overseas Chinese Hospital
+1058,Guangzhou Hospital of TCM
+1059,Guangzhou First Municipal People's Hospital
+1060,AOU Meyer
+1061,Azienda Ospedaliero Universitaria Meyer
+1062,Ospedale Regionale di Lugano
+1063,IRCCS Sacro Cuore Don Calabria Hospital
+1064,Hôpital Prince Albert
+1065,Princess Grace Hospital Centre
+1066,San Bortolo Hospital - Vicenza
+1067,Fondazione IRCCS San Gerardo dei Tintori
+1068,ospedale San Gerardo di Monza
+1069,Ospedale civile di Crotone
+1070,Ospedale civile San Giovanni di Dio
+1071,Ospedale di Crotone
+1072,Ospedale San Giovanni di Dio
+1073,San Giovanni di Dio Hospital
+1074,Ospedale San Giuseppe
+1075,azienda ospedaliera di Perugia
+1076,ospedale Santa Maria della Misericordia di Perugia
+1077,Ospedale Santa Maria della Misericordia di Udine
+1078,Pammatone
+1079,Hospital Pammatone
+1080,Ospedale di Pammatone
+1081,University Hospital of Parma
+1082,Madonna of humility
+1083,Ospedali Riuniti San Giovanni di Dio e Ruggi d'Aragona
+1084,"Pia Casa di Lavoro, Florence"
+1085,Pia Casa Montedomini
+1086,Pitié hospital
+1087,Hopital des Incurables
+1088,Hôpital des Incurables
+1089,HSCM
+1090,Sacred Heart Hospital of Montreal
+1091,European Georges Pompidou Hospital
+1092,HEGP
+1093,Hôpital Européen Georges-Pompidou
+1094,General Hospital of Quebec
+1095,Hopital-General de Quebec
+1096,Quebec General Hospital
+1097,Hospital São Pedro
+1098,Hospital Universitario San Vicente de Paúl
+1099,Institut mutualiste Montsouris
+1100,Montsouris Hospital
+1101,Montsouris Institute
+1102,Hopital Laval
+1103,Hôpital Laval
+1104,Institut universitaire de cardiologie et de pneumologie de Québec
+1105,Institut universitaire de cardiologie et de pneumologie de Québec – Université Laval
+1106,IUCPQ
+1107,Quebec Heart and Lung Institute
+1108,Centre hospitalier Robert-Giffard
+1109,CERVO
+1110,CERVO brain research center
+1111,University Institute in mental health Quebec
+1112,JIPMER
+1113,"Jawaharlal Institute of Post Graduate Medical Education & Research, Puducherry"
+1114,"OLVG, West location"
+1115,Sint Lucas Andreas Hospital
+1116,Cadiz Naval Arsenal
+1117,La Carraca Naval Arsenal
+1118,Royal Shipyard of Cadiz
+1119,Royal Shipyard of La Carraca
+1120,maison Michel Sarrazin
+1121,Michel Sarrazin House
+1122,Michel-Sarrazin House
+1123,Gemelli Molise Hospital
+1124,John Paul II Foundation for Research and Treatment
+1125,IRCCS Rizzoli Orthopaedic Institute
+1126,Rizzoli Orthopaedic Institute
+1127,Azienda Ospedaliera Istituto Ortopedico Gaetano Pini
+1128,Istituto ortopedico Gaetano Pini
+1129,Ospedale G. Pini
+1130,Hospital das Clinicas da Universidade Estadual de Campinas
+1131,University Hospital Vall d'Hebron
+1132,Vall d'Hebron University Hospital
+1133,Hospital Luigi Sacco
+1134,Ospedale Luigi Sacco
+1135,Vialba Hospital
+1136,Ospedale Maggiore Carlo Alberto Pizzardi
+1137,Ospedale Maurizio Bufalini
+1138,Ospedale Misericordia di Grosseto
+1139,Regina Margherita hospital
+1140,CCH
+1141,Gaobin Pavilion
+1142,Gaobinge
+1143,Kaobinge
+1144,Ko-pin-koh
+1145,Xuzhou Mining Group General Hospital
+1146,NJPH
+1147,CHGH
+1148,Shin Kong WHS Memorial Hospital
+1149,Third Affiliated Hospital of Nantong University
+1150,Affiliated Hospital of Jiangnan University
+1151,KBC Osijek
+1152,Hangzhou Hospital of TCM
+1153,HZTCM
+1154,Nanjing Medical University affiliated Hangzhou hospital
+1155,Zhejiang Academy of Medical Sciences
+1156,Hangzhou Charity Hospital
+1157,Zhejiang Province Traditional Chinese Medicine Hospital
+1158,Clinical Hospital Center Rijeka
+1159,Clinical Center Nis
+1160,Clinical Center of Niš
+1161,Tongji Hospital
+1162,Wuhan University Zhongnan Hospital
+1163,NIMHANS
+1164,"National Institute of Mental Health & Neuro Sciences, Bangalore"
+1165,azienda ospedaliera Fatebenefratelli e Oftalmico
+1166,ospedale Fatebenefratelli
+1167,San Giovanni Battista Hospital
+1168,Cà Granda
+1169,"Università Statale di Milano, headquarter"
+1170,Center for Orthopedic Trauma Hospital
+1171,Haartmaninkatu 4
+1172,Meilahden tornisairaala
+1173,Policlinico San Matteo
+1174,New Papworth Hospital
+1175,Andrew Fleming Hospital
+1176,Southern California State Asylum for the Insane and Inebriates
+1177,Peach County Hospital
+1178,Peter Mac
+1179,Peter Maccallum Cancer Center
+1180,Peter MacCallum Cancer Institute
+1181,Philadelphia State Hospital
+1182,Ziv Hospital
+1183,Ziv Medical Center
+1184,Piedmont Atlanta Hospital
+1185,formerly Pioneer Valley Hospital
+1186,Central General Hospital
+1187,Polyclinic Hospital
+1188,The Portland Hospital for Women and Children
+1189,Novant Health
+1190,Novant Health Huntersville Medical Center
+1191,PANCH
+1192,Novant Health Prince William Medical Center
+1193,Prince William Medical Center
+1194,TPMH
+1195,The Princess Margaret Hospital
+1196,PMH
+1197,Perth Children's Hospital
+1198,Professional Hospital Guaynabo
+1199,Hardegg Institute
+1200,Lurie Children's
+1201,Martha Wilson Memorial Pavilion
+1202,Maurice Porter Memorial Hospital
+1203,NYU Lutheran
+1204,Malabar Medical College
+1205,Mahosot Hospital-Wellcome Trust-University of Oxford Infectious Disease Centre
+1206,MALC
+1207,Valdecilla
+1208,Marques de Valdecilla University Hospital
+1209,Martha Jefferson Hospital
+1210,Martin Luther King Jr.-Harbor Hospital
+1211,Martin Luther King Jr./Drew Medical Center
+1212,MLK-Harbor
+1213,Maternidad Sarda
+1214,Protestant Hospital of Ngaoundere
+1215,Presence Covenant Medical Center
+1216,Provena Covenant Medical Center
+1217,Puhua International Hospitals
+1218,P.G.
+1219,Hospital Universiti Kebangsaan Malaysia
+1220,Pusat Perubatan UKM
+1221,UKM Medical Centre
+1222,UKMMC
+1223,QEH
+1224,HQE
+1225,Tsaritsa Yoanna – ISUL
+1226,Tsaritsa Yoanna Hospital
+1227,Children's Hospital and Health Center
+1228,RIPAS Hospital
+1229,Raja Isteri Pengiran Anak Saleha (RIPAS) Hospital
+1230,RMC
+1231,Ranken-Jordan Home for Convalescent Crippled Children
+1232,Mayo Clinic Health System in Red Wing
+1233,Rehabilitation Institute of Chicago
+1234,Niuvanniemi forensic psychiatric hospital
+1235,Niuvanniemi psychiatric hospital
+1236,NÄL
+1237,Northern Älvsborg county hospital
+1238,New Jersey State Village for Epileptics
+1239,NMLFH
+1240,Victoria Infirmary
+1241,Cornwell Center
+1242,Ochsner Kenner
+1243,Navicent Health Baldwin
+1244,formerly St. Benedict’s Hospital
+1245,Scottish Rite Hospital
+1246,Orange Walk Hospital
+1247,Our Lady's Hospital for Sick Children
+1248,Our Lady's Hospital for Sick Children in Crumlin
+1249,Owensboro Daviess County Hospital
+1250,Owensboro Medical Health System Hospital
+1251,Hinduja Hospital
+1252,"Hinduja Hospital, Mahim"
+1253,"Hinduja Hospital, Mumbai"
+1254,Hinduja National Hospital
+1255,P. D. Hinduja National Hospital & Medical Research Centre
+1256,U.S. Marine Hospital
+1257,Pacific Hospital Preservation and Development Authority
+1258,Pacific Medical Center
+1259,US Marine Hospital PacMed Building
+1260,Columbia Hospital
+1261,Richland Memorial Hospital
+1262,Hizen Psychiatric Center
+1263,NHO Nishibeppu Hospital
+1264,Nishibeppu National Hospital
+1265,National Hospital Organization SENDAI NISHITAGA HOSPITAL
+1266,NHO Nishigunma National Hospital
+1267,Kinki-Chuo Chest Medical Center
+1268,National Kinki Chuo Hospital for Chest Disease
+1269,NHO Kamaishi Hospital
+1270,KMC
+1271,Kanazawa Medical Center
+1272,Nagasaki Medical Center
+1273,National Hospital Organization Nagasaki Kawatana Medical Center
+1274,NHO Nagara Medical Center
+1275,HUB
+1276,Bellvitge University Hospital
+1277,"Hospital Príncipes de España, Ciudad Sanitaria de Bellvitge i Ciudad Sanitaria y Universitaria de Bellvitge"
+1278,University Hospital of Bellvitge
+1279,Cruces University Hospital
+1280,Kurutzetako Unibersidade Ospitalia
+1281,Maria Sklodowska-Curie Memorial Cancer Center and Institute of Oncology
+1282,Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy Oddział w Gliwicach
+1283,Centrum Onkologii – Instytut im. Marii Skłodowskiej-Curie
+1284,Centrum Onkologii Instytut
+1285,Hospital Sirio-Libanes
+1286,Syrian-Lebanese Hospital
+1287,"Bersohn and Bauman Children's Hospital, Warsaw"
+1288,Grochowski Hospital
+1289,Szpital Grochowski im. dr med. Rafała Masztaka SPZOZ
+1290,Na Czystem Hospital
+1291,Szpital Wojewódzki w Poznaniu
+1292,Konradstein Institution
+1293,Stanley Royd Hospital
+1294,Wakefield Asylum
+1295,West Riding Asylum
+1296,West Bank Health and wellness institute
+1297,Hospital for the Insane/Lunatic Asylum
+1298,Whitby Falls Estate
+1299,Whitby/Whitby Falls Home
+1300,Wilford Hall Ambulatory Surgical Center
+1301,Nassau County Hospital
+1302,Nassau Hospital
+1303,NYU Winthrop Hospital
+1304,Winthrop Hospital
+1305,Witham Hospital
+1306,Woodhull Medical Center
+1307,YGOPH
+1308,Ysbyty’r Tri Chwm
+1309,Hospital Bazan
+1310,emergencias
+1311,Hospital Naval Buenos Aires
+1312,Hospital de Niños Pedro de Elizalde
+1313,Hospital de Rosário
+1314,HU
+1315,University Hospital of the University of São Paulo
+1316,Hamamatsu University Hospital
+1317,Saiseikai Kyoto Hospital
+1318,Shonan Fujisawa Tokusyukai Hospital
+1319,Shonan Kamakura Hospital
+1320,Shiga University of Medical Science University Hospital
+1321,Shiga Medical Center
+1322,Kumamoto Central Hospital
+1323,Kumamotorōsai Hospital
+1324,Kumamoto Municipal Hospital
+1325,Japanese Red Cross Kumamoto Hospital
+1326,Inuyamachuobyoin
+1327,NHO Awara Hospital
+1328,Saigata National Hospital
+1329,Kurihama Medical and Addiction Center
+1330,NHO Kurihama Medical and Addiction Center
+1331,Kyushu Medical Center
+1332,National Kyushu Medical Center
+1333,Valiasr Hospital (Nurabad)
+1334,Poursina Hospital (Rasht)
+1335,Pursina Hospital (Rasht)
+1336,Poursina Hospital
+1337,801 Army General Hospital
+1338,307 Hospital of PLA
+1339,203 Hospital
+1340,Dermatology Hospital (Institute) of Chinese Academy of Medical Sciences
+1341,Ritan Hospital
+1342,Affiliated Hospital of Guangdong Public Institution of Medicine
+1343,Second Affiliated Hospital of Sun Yat-sen
+1344,Sun Yat-sen Memorial Hospital
+1345,The Canton Hospital
+1346,Fifth Affiliated Hospital of Sun Yat-sen University
+1347,Zhongshan Medical University Hospital
+1348,FEMH
+1349,Beijing First Infectious Diseases Hospital
+1350,PKUPH
+1351,Children's Hospital of Nanjing Medical University
+1352,Fourth Hospital of Nanjing
+1353,Jiangsu Second Red Cross Hospital
+1354,Second Clinical Hospital of Nanjing Medical University
+1355,Samitivej PCL
+1356,Samitivej Public Company Limited
+1357,Bell Land General Hospital
+1358,Ichinomiya Municipal City Hospital
+1359,Mitsubishi Nagoya Hospital
+1360,Mie Prefecture medical school
+1361,Chuno Kosei Hospital
+1362,11 Kuki General Hospital
+1363,Shin-Kuki General Hospital
+1364,JCHO Kyushu Hospital
+1365,Kyushu Hospital
+1366,Kyushu University Hospital
+1367,Clinicas Hospital
+1368,Hospital Dona Estefânia
+1369,Universidade Federal do Rio Grande do Norte. Hospital de Pediatria
+1370,Hospital de Santa Maria
+1371,Hospital of St. John
+1372,Hospital de Viseu
+1373,Hospital Distrital de Viseu
+1374,Hospital São Teotónio
+1375,Viseu Hospital
+1376,Golitsyn museum
+1377,Hospital 1
+1378,City Clinical Hospital No 31
+1379,St. Vladimir Children's Moscow Clinical Hospital
+1380,Carmel hospital
+1381,Sankti Jósepsspítali
+1382,Hospital of All Who Sorrow
+1383,Russian Scientific Research Neurosurgical Institute
+1384,Bệnh viện Việt Đức
+1385,"Dmitry Rogachev National Medical Center of Pediatric Hematology, Oncology and Immunology"
+1386,Shalvata Hospital
+1387,National Sanatorium Okinawa Airakuen
+1388,Army Central Hospital 108
+1389,Army Medical Institute 108
+1390,Central Military Hospital 108
+1391,Hospital Conde S. Januario
+1392,Hyogo Chuo National Hospital
+1393,National Hospital Organization Toneyama Hospital
+1394,Toneyama Hospital
+1395,Toneyama National Hospital
+1396,Beppu Medical Center
+1397,Hokkaido Cancer Center
+1398,Sapporo National Hospital
+1399,Chiba East Hospital
+1400,Minami Wakayama Medical Center
+1401,Minamiwakayama Medical Care Center
+1402,Nagoya Medical Center
+1403,National Hospital Organization Shikokugan Center
+1404,Shikoku Cancer Center
+1405,Oita Medical Center
+1406,Osaka National Hospital
+1407,Osaka Minami Medical Center
+1408,Ōsakaminami Medical Center
+1409,Kyoto Prefectural University of Medicine University Northern Medical Center
+1410,North Medical Center
+1411,Japanese Red Cross Kyoto Daiichi Hospital
+1412,Kyōtodaiichi Red Cross Hospital
+1413,Hakujujikai Sasebo Chuo Byoin
+1414,Hakujujikai Sasebo Chuo Hospital
+1415,Asama Sōgō Byōin
+1416,National Sakura Hospital
+1417,Sakura Rikugun Byoin
+1418,Tokyo Chindai Sakura Eisho Byoin
+1419,Saga Medical School Hospital
+1420,Ohara HealthCare Foundation
+1421,Kenwakai Ootemachi Hospital
+1422,Hospitalet Naruto
+1423,Kenkōhokennaruto Hospital
+1424,Nantan General Hospital
+1425,Kinki Central Hospital
+1426,Kanto Central Hospital
+1427,Kanto Central Hospital for Public School Teacher
+1428,Ono District General Hospital
+1429,Public Toyooka hospital union standing Toyooka hospital
+1430,Helse Stavanger HF
+1431,Stavanger Universitetssjukehus
+1432,National Sanatorium Oku-Komyoen
+1433,National Sanatorium Kikuchi Keifuen
+1434,National Sanatorium Tohokushinseien
+1435,National Sanatorium Tama Zenshoen
+1436,Zenshōen
+1437,National Sanatorium Matuoka Hoyoen
+1438,Northwestern Hospital for Women and Children
+1439,Acland Nursing Home
+1440,Sarah Acland Home for Nurses
+1441,Afro-American Hospital
+1442,"Patras General Hospital ""Agios Andreas"""
+1443,Albany Medical College
+1444,Sentara Albemarle Medical Center
+1445,UST Hospital
+1446,UTHealth
+1447,The UT Health Science Center at Houston
+1448,East Texas Tuberculosis Sanitarium
+1449,The University of Texas Health Science Center at Tyler
+1450,UT Health Northeast
+1451,UW Hospital and Clinics
+1452,Utah Valley Regional Medical Center
+1453,Ortopedska bolnišnica Valdoltra
+1454,Vestfold Hospital Trust
+1455,Mt. Carmel Regional Medical Center
+1456,Vietnam-Sweden Children’s Hospital
+1457,Vydehi Hospital
+1458,Västmanlands sjukhus Västerås
+1459,Merchant Seamen's Orphan Asylum
+1460,Washington University Medical Center Redevelopment Corporation
+1461,Wellington Regional Hospital
+1462,West China College of Stomatology
+1463,West China Hospital of Stomatology
+1464,West China School of Stomatology
+1465,West Jefferson Hospital
+1466,Lubaga Hospital
+1467,Roointan Arash Hospital
+1468,Rush Copley Foundation
+1469,"Russell Institute, 30 Causeyside Street, Paisley"
+1470,RGICD
+1471,SDS TRC & RGICD
+1472,St. Barnabas Medical Center
+1473,Jeffery Hale Hospital
+1474,Jeffery Hale Saint Brigid's
+1475,Jeffery Hale St Brigid's
+1476,UCSF Saint Francis Hospital
+1477,Sankt Görans sjukhus
+1478,St. John's Health Center
+1479,St. Johns Hospital and Health Center
+1480,Emory Saint Joseph’s Hospital
+1481,Saint Louis Hospital (Bangkok)
+1482,Azienda Ospedaliera Universitaria Seconda Università di Napoli
+1483,TweeSteden Hospital
+1484,TweeSteden ziekenhuis
+1485,Presidio Ospedaliero di Livorno
+1486,Spedali Riuniti
+1487,THI
+1488,University of Texas Health Center in San Antonio
+1489,State Autonomous Healthcare Institution of Yaroslavl Region
+1490,"Yaroslavl Oblast State Autonomous Healthcare Institution ""NV Solovyov Clinical Hospital for Emergency Care"""
+1491,Main Clinical Hospital of MIA
+1492,Kasumigaura Medical Center
+1493,National Epilepsy Center
+1494,Shizuoka Medical Center
+1495,National Hospital Organization Kagawa Children's Hospital
+1496,Takasaki General Medical Center
+1497,Takamatsu Medical Care Center
+1498,Kagoshima Medical Center
+1499,Koshigaya Hospital
+1500,shinsenkai imabari daiichi byouin
+1501,Sunagawa City Hospital
+1502,Social Insurance Central General Hospital
+1503,Social Insurance Chuo General Hospital
+1504,Social Insurance Yokohama Central Hospital
+1505,All Children's Hospital
+1506,Johns Hopkins All Children's
+1507,Ford Allegiance Health
+1508,Henry Ford Allegiance Health
+1509,W.A. Foote Memorial Hospital
+1510,Allen Memorial Hospital
+1511,Alta Bates Hospital
+1512,RSHS
+1513,Hospital Complex. Hasan Sadikin
+1514,Rumah Sakit Dr. Hasan Sadikin Bandung
+1515,Amrita Health Sciences campus
+1516,Amrita Institute of Medical Sciences and Research Centre
+1517,Amrita University Hospital
+1518,Doai Memorial Hospital
+1519,NCH
+1520,Nagoya University School of Medicine Hospital
+1521,Midori Municipal Hospital
+1522,Nagoya Ekisaikai Hospital
+1523,Japanese Red Cross Society Aichi Branch Nagoya hospital
+1524,Japanpost Nagoya-Teishin Hospital
+1525,Wakayamarōsai Hospital
+1526,Kihoku hospital
+1527,Yokkaichi Social Insurance Hospital
+1528,Matsudo City Hospital
+1529,Nokami Kousei Sougo Hospital
+1530,Fujiyoshida Municipal Medical Center
+1531,NRCD
+1532,International University of Health and Welfare Mita Hospital
+1533,IUHW Mita Hospital
+1534,Al Makassed Hospital
+1535,Al Makassed Islamic Charitable Society Hospital Jerusalem
+1536,Al Maqassed Hospital
+1537,Al-Makassed Hospital
+1538,Al-Makassed Islamic Charitable Society Hospital
+1539,Intersectoral Research and Technology Complex Eye Microsurgery
+1540,S. Fyodorov Eye Microsurgery Federal State Institution
+1541,Nauchno-issledovatelskiy institut skoroy pomoshchi im. N.V. Sklifosovskogo
+1542,Research Institute of Emergency Care
+1543,Scientific Research Institute of First Aid to them. N.V. Sklifosovsky
+1544,Sklif
+1545,Sklifosovsky Institute
+1546,Sklifosovsky Institute for Emergency Medicine
+1547,Institute of Oncology NN Petrov
+1548,M.M. Amosov National Scientific Center for Cardiovascular Surgery and Hereditary Pathology of the National Academy of Medical Sciences of Ukraine
+1549,Mechnikov Hospital
+1550,Dnipropetrovsk Oblast Clinical Hospital named after II Mechnikov
+1551,Regional Clinical Hospital named after II Mechnikov
+1552,INDC
+1553,MAC
+1554,Maternidade Alfredo da Costa
+1555,Maternidade Doutor Alfredo da Costa
+1556,Maternidade Dr. Alfredo da Costa
+1557,Padre Bento Complex
+1558,HSL
+1559,SOBRAPAR
+1560,Sociedade Brasileira de Pesquisa e Assistência para Reabilitação Crânio-facial
+1561,Hospital Sobrapar Crânio e Face
+1562,Convento de São José
+1563,Polo Joalheiro
+1564,Det Norske Diakonhjem
+1565,Diakonhjemmet Foundation
+1566,Anders Auster
+1567,Falu Lasarett
+1568,Falun Hospital
+1569,Beida Hospital
+1570,hôpital des Petites-Maisons
+1571,hospice des Ménages
+1572,maladrerie Saint-Germain
+1573,Petites Maisons
+1574,Hopital de la Trinite
+1575,Trinite Hospital
+1576,The Dublin Lying-In Hospital
+1577,Percy Jones Army Hospital
+1578,Western Health Reform Institute
+1579,Christian Medical College and Hospital Vellore
+1580,"Christian Medical College and Hospital, Vellore"
+1581,CMC Vellore
+1582,Mayo Clinic Florida
+1583,Mayo Clinic Jacksonville
+1584,Wuhan University on Zhongshan Hospital
+1585,First Affiliated Hospital of Wuhan University
+1586,Hubei General Hospital
+1587,Hubei Provincial People's Hospital
+1588,People's Hospital of Wuhan University
+1589,Renmin Hospital of Wuhan University
+1590,RHWU
+1591,Wuhan University Renmin Hospital
+1592,"Wuhan University, Tongren Hospita"
+1593,Zhenjiang Riverside Hospital
+1594,First Affiliated Hospital of Nanjing Medical University
+1595,Jiangyin TCM Hospital
+1596,Dwarkanath India Friendship Hospital
+1597,Henan Province Hospital of TCM
+1598,hnszyy.com.cn
+1599,Zhejiang Province Stomatological Hospital
+1600,First Affiliated Hospital Zhejiang University
+1601,Zheda Hospital
+1602,Zhejiang Provincial First Hospital
+1603,Huai'an No.1 People's Hospital
+1604,Huai'an Mercy Hospital
+1605,Shenzhen University First Affiliated Hospital
+1606,Futian Hospital
+1607,Futian People's Hospital
+1608,The Fourth People's Hospital of Shenzhen
+1609,Jyväskylä Central Hospital
+1610,NTT Sapporo Hospital
+1611,NTT East Tohoku Hospital
+1612,NTT West Matsuyama Hospital
+1613,Gori Military Hospital
+1614,Military Hospital of the Ministry of Defense of Georgia
+1615,Military Hospital of the Ministry of Defence of Georgia
+1616,St Martin's Hospital
+1617,DDC
+1618,Dhaka Dental
+1619,Dhaka Dental College
+1620,West Fort Hospital
+1621,RSTRCH
+1622,Mercy Hospital & Medical Center
+1623,Mercy Medical Center - Des Moines
+1624,Umpqua Arts Center
+1625,"Prince of Wales Orthopaedic Hospital, Rhydlafar"
+1626,Barnes Hospital
+1627,Franciscan Health Michigan City
+1628,Norton Children's Hospital
+1629,Bowral Hospital
+1630,CHB
+1631,First Hospital of China Medical University
+1632,"The First Affiliated Hospital, China Medical University"
+1633,Seba Hospital
+1634,"Suburban Hospital, Inc."
+1635,Boomin Hospital
+1636,Prince of Wales King Edwards Memorial Hospital for men
+1637,Washoe Medical Center
+1638,Morecambe Bay Hospitals National Health Service Trust
+1639,Morecambe Bay Hospitals NHS Trust
+1640,University Hospitals of Morecambe Bay NHS Trust
+1641,UCSF Benioff Children's Hospital San Francisco
+1642,Second Xiangya Hospital
+1643,Mid-Western Regional Maternity Hospital
+1644,UMHL
+1645,Norman Municipal Hospital
+1646,Ren Ci Community Hospital
+1647,Arunamari Specialist Medical Centre
+1648,HBCH
+1649,Worker's Hospital
+1650,North Lincoln County Hospital District
+1651,Mizoram Institute of Medical Education & Research
+1652,Clinica Somoso
+1653,Military Medical Academy of the Medical University of Lodz - Central Veteran Hospital
+1654,WIM
+1655,Zofiowka Sanatorium
+1656,AACD
+1657,Beneficência Portuguesa
+1658,Sao Jose Health House
+1659,Faculty of Medical Sciences of Santa Casa
+1660,FCMSCSP
+1661,Santa Casa de São Paulo School of Medical Sciences
+1662,Hospitais da Universidade de Coimbra
+1663,Hospital of the University of Coimbra
+1664,A.C.Camargo Cancer Center
+1665,Fundação Antonio Prudente
+1666,KCS
+1667,Clinical Center of Serbia
+1668,Clinical Center Serbia
+1669,Clinical Center Kragujevac
+1670,Clinical Center of Kragujevac
+1671,Nemocnica s poliklinikou Štefana Kukuru
+1672,Štefan Kukura Hospital and Polyclinic in Michalovce
+1673,Univerzitná nemocnica Bratislava
+1674,Splošna bolnišnica Brežice
+1675,Nova Gorica Dr Franc Derganc General Hospital
+1676,Nova Gorica General Hospital
+1677,Maribor UMC
+1678,UKC Maribor
+1679,Medical Park İzmir
+1680,Özel Su Hospital
+1681,Su Hospital
+1682,Bilkent City Hospital
+1683,Milli Onkologiya Merkezi
+1684,MSMC Hospital
+1685,HRH Princess Maha Chakri Sirindhorn Medical Center Hospital
+1686,PCMC
+1687,Panuanandabhikku Medical Centre
+1688,Panyananthapikhu Chonprathan Medical Centre Chonlaprathan
+1689,Chonprathan Hospital
+1690,CCIT
+1691,Khon Kaen Hospital
+1692,Klang Hospital
+1693,Fort Sunpasitthiprasong Hospital
+1694,Himeji Army Hospital
+1695,Himeji Army Mamoruinu Hospital
+1696,Ureshino Medical Center
+1697,Kyoto Municipal Utano
+1698,National Hospital Organization Sanyo hospital
+1699,National Hospital Organization Yamaguchi Ube Medical Center
+1700,National Sanyo Hospital
+1701,Okayama Medical Center
+1702,Iwakuni Medical Center
+1703,National Hospital Organization Tokushima hospital
+1704,Tokushima hospital
+1705,National Hospital Organization Hirosaki National Hospital
+1706,Ehime Medical Center
+1707,NHO Ibusuki Medical Center
+1708,Murayama Medical Center
+1709,Tokyo National Hospital
+1710,Higashi Nagoya National Hospital
+1711,National Hospital Organization east Nagoya hospital
+1712,Thammasat Chaloem Phra Kiat Hospital
+1713,Phra Chom Klao Hospital
+1714,Banphaeo General Hospital (Public Organization)
+1715,RAMKHAMHAENG HOSPITAL PUBLIC COMPANY LIMITED
+1716,Si Sa Ket Hospital
+1717,"Ananda Mahidol Hospital, Lopburi"
+1718,Crown Prince Pua Hospital
+1719,Sappasithiprasong Hospital
+1720,Chaophraya Yommarat Hospital
+1721,MTRH
+1722,Bangor Hospital
+1723,Gwynedd Hospital
+1724,Holles Street Hospital
+1725,Azumi General Hospital
+1726,North Alps Medical Center Azumi Hospital
+1727,Imperial Household Agency Hospital
+1728,Toyamarōsai Hospital
+1729,Shiseido Ishida Clinic
+1730,Tomitahama Hospital
+1731,Bisai Byoin
+1732,Inazawa Kosei Hospital
+1733,Yamaguchi Prefecture Central Hospital
+1734,Yuji Shina / Representative Director
+1735,Yamagata Prefectural Tsuruoka Hospital
+1736,Gihoku Kosei Hospital
+1737,Gifu Central Hospital
+1738,Gifushimin Hospital
+1739,Kani Tono Hospital
+1740,Dartmouth Hitchcock Medical Center
+1741,Mary Hitchcock Hospital
+1742,JPS Hospital
+1743,William Beaumont General Hospital
+1744,Altamont Hospital
+1745,Children’s Free Hospital
+1746,Milwaukee Children’s Hospital
+1747,The Baptist
+1748,Masarykův onkologický ústav
+1749,MMCI
+1750,Ajax and Pickering General Hospital
+1751,Krankenhaus West (Stralsund)
+1752,Nemocnice na Homolce
+1753,Nemocnice Na Homolce
+1754,Sanopz
+1755,"Calvary Hospital, Canberra"
+1756,Nippon Steel Yawata Memorial Hospital
+1757,SUWA Central Hospital
+1758,Suwa Lakeside Hospital
+1759,Toyokawa Shimin Byōin
+1760,Asuke Byoin
+1761,Kindai University Hospital
+1762,NIRS Hospital
+1763,Kanazawa City Hospital
+1764,Japanese Red Cross Kanazawa Hospital
+1765,Kim Man Yu Hospital
+1766,Nagayoshi General Hospital
+1767,Nagasaki Municipal Hospital
+1768,Nagano Prefectural Suzaka Hospital
+1769,Kansai Medical University Hirakata Hospital
+1770,NDMC
+1771,National Defence Medical Colledge Hospital
+1772,Aomorirōsai Hospital
+1773,Shizuoka City Hospital
+1774,"Repatriation General Hospital, Daw Park"
+1775,The Repat
+1776,Research Medical Center - Brookside Campus
+1777,RGH UMC
+1778,Riverside General Hospital University Medical Center
+1779,RUHS-MC
+1780,Roswell Park Memorial Institute
+1781,Centenary Health Centre
+1782,Scarborough Centenary Hospital
+1783,"Scarborough Health Network, Centenary Hospital"
+1784,London Hospital
+1785,London Infirmary
+1786,The London Hospital
+1787,Nagano National Hospital
+1788,Mito Medical Center
+1789,National Hospital Organization Shiga Hospital
+1790,Higashi-Ohmi General Medical Center
+1791,Kumamoto Medical Center
+1792,National Sagamihara Hospital
+1793,Kobe Medical Center
+1794,National Hospital Organization Fukushima Hospital
+1795,Fukuoka Yakatabara hospital
+1796,Naga Municipal Hospital
+1797,Hyogo Prefectural Cancer Center
+1798,Kobe Children's Hospital
+1799,HIBMC
+1800,Hyogo Medical Center
+1801,Hokudai Hospital
+1802,OTARU KYOKAI HOSPITAL
+1803,Social welfare corporation Hokkaido society Agency Obihiro
+1804,JCHO Hokkaido Hospital
+1805,Kita-akita Municipal Hospital
+1806,Japanese Red Cross Kitami Hospital
+1807,Kitano Hospital
+1808,Towada Municipal Central Hospital
+1809,Shiritsuhanda Hospital
+1810,Minamisoma Municipal General Hospital
+1811,Takaoka Hospital
+1812,Aso Iizuka Hospital
+1813,Tatebayashi Kosei General Hospital
+1814,Pegasus Baba Memorial Hospital
+1815,Surugadai Nihon University Hospital
+1816,Osaka Abu-San Red Cross hospital
+1817,Osaka Army Hospital Abuno Red Cross hospital
+1818,Takatsukisekijujibyoin
+1819,Tottori Prefecture Chuo Hospital
+1820,Tottori Prefectural Welfare Hospital
+1821,Tsuruoka Municipal Shonai Hospital
+1822,Kagoshima City Clinic
+1823,"""The Polish Mother Health Center"" Institute"
+1824,Centrum Zdrowia Matki Polki
+1825,Polish Mother’s Memorial Hospital Research Institute
+1826,The Polish Mother's Memorial Hospital - Research Institute
+1827,Mother and Child Institute
+1828,Instytut Psychiatrii i Neurologii
+1829,Alppikatu 2
+1830,Helsingin Diakonissalaitos
+1831,Helsinginkatu 50
+1832,Všeobecná fakultní nemocnice v Praze
+1833,Všeobecná Fakultní Nemocnice v Praze
+1834,KYS
+1835,KUH
+1836,Kuopion yliopistollinen sairaala
+1837,Agios Panteleimon General Hospital of Nikaia
+1838,General Hospital Nice Piraeus Saint Panteleimon
+1839,General State Hospital of Nikaia
+1840,Laiko General Hospital
+1841,Athens Naval & Veterans Hospital
+1842,ΝΝΑ
+1843,417 Medical Institution Military Shareholder Fund
+1844,417 NIMTS
+1845,NIMTS
+1846,NIMTS Hospital
+1847,Sotiria General Hospital
+1848,Tzaneio Prefecture General Hospital of Piraeus
+1849,Larisa General Hospital
+1850,General University Hospital Of Larissa
+1851,UHH
+1852,George Papanikolaou General Hospital
+1853,Papageorgiou Hospital
+1854,Hippokration General Hospital
+1855,Ippokrateio General Hospital of Thessaloniki
+1856,424 GSNE
+1857,424 Military Hospital
+1858,GSNE
+1859,Refugee Veria Hospital
+1860,General Hospital of Imathia - Naousa Unit
+1861,Florina Hospital
+1862,Panikario Hospital
+1863,Thoracic Diseases Hospital of Patras
+1864,Olympion Therapeutic - General Clinic of Patras
+1865,General Hospital of Elis - Nursing Unit of Amaliada
+1866,General Hospital of Laconia – Hospital Unit of Sparti
+1867,General Hospital of Argolida – Hospital Unit of Nafplio
+1868,Nafplio General Hospital
+1869,General Hospital of Argolida – Hospital Unit of Argos
+1870,Panarkadiko General Hospital of Tripoli
+1871,Corfu General Hospital
+1872,Andreas Papandreou General Hospital of Rhodes
+1873,"Geniko Nosokomio Rodou ""Andreas Papandreou"
+1874,ASz
+1875,University of Hong Kong - Shenzhen Hospital
+1876,HKU-SZH
+1877,Aghia Sophia Children's Hospital
+1878,Gemini Ziekenhuis
+1879,MCH Westeinde
+1880,Maaslandziekenhuis
+1881,RdGG
+1882,Slingeland Ziekenhuis
+1883,Onandjokwe Lutheran Hospital
+1884,Heliodor Swiecicki Clinical Hospital
+1885,Państwowy Szpital Kliniczny nr 2
+1886,Pierwszy Szpital Uniwersytecki im. Heliodora Święcickiego przy Alei Przybyszewskiego 49
+1887,Szpital Diakonisek
+1888,Szpital im. H. Święcickiego przy ul. Przybyszewskiego
+1889,Zakład Diakonisek
+1890,ZGV
+1891,Burgerspital
+1892,Citiziens Hospital Rapperswil
+1893,Hospital Rapperswil
+1894,Hôpital Général de Yaoundé
+1895,Molepolole Hospital
+1896,Indira Gandhi Children's Hospital
+1897,Bauxite Building
+1898,Gann House
+1899,Gann Memorial Library
+1900,Gann Museum
+1901,Gann Museum of Saline County
+1902,Children's Hospital Central California
+1903,Harbor-UCLA Medical Center
+1904,Deland Hospital
+1905,Bartonville State Hospital
+1906,Illinois Asylum for the Incurable Insane
+1907,Illinois General Hospital for the Insane
+1908,Peoria State Hospital Historic District
+1909,Social Insurance Kinan Hospital
+1910,Gunma Chuo Hospital
+1911,Kōberōsai Hospital
+1912,Fukuoka Children's Hospital and Medical Center for Infectious Diseases
+1913,Fukuoka clinic
+1914,Hatano Red Cross hospital
+1915,Inazawa Municipal Hospital
+1916,Rissho Kosei-kai Kosei Hospital
+1917,Daiyūkaidaiichi Hospital
+1918,Gunma Saiseikai Maebashi Hospital
+1919,Gunmaken Saiseikaimaebashi Hospital
+1920,Gunma Prefectural Cardiovascular Center
+1921,Self-Defense Forces Central Hospital
+1922,Kusatsu General Hospital
+1923,Japanese Red Cross Katsushika Maternity Hospital
+1924,Fujita Health University Nanakuri Sanatorium
+1925,Kätilöopisto
+1926,Nummelan parantola
+1927,Röykän sairaala
+1928,Röykkä Hospital
+1929,Oulainen Hospital
+1930,Pori Hospital
+1931,Heinolan reumasairaala
+1932,Vaasan keskussairaala
+1933,Hospital de la Seu d'Urgell
+1934,Sant Joan de Déu-Barcelona Children’s Hospital
+1935,Mútua Terrassa
+1936,MútuaTerrassa
+1937,University Hospital Mútua de Terrassa
+1938,Blefjell sykehus
+1939,Diakonhjemmet sykehus
+1940,Buskerud Central Hospital
+1941,Haraldsplass diakonale sykehus
+1942,Fakultní Nemocnice Brno
+1943,University Hospitals in Brno
+1944,MNGHA
+1945,Tarka Hospital
+1946,Aided Hospital
+1947,Alman Hastanesi
+1948,Taksim Alman Hastanesi
+1949,National Institute of  ENT
+1950,"National Institute of ENT, Dhaka"
+1951,Mary Theresa Hospital
+1952,Palm Springs Hospital
+1953,The Cabin
+1954,Alytus Kudirka hospital
+1955,Kantonsspital Baselland
+1956,Hospital Obwalden
+1957,Erskine Hospital
+1958,Mar Hall
+1959,Mar Hall Hotel
+1960,Princess Louise Scottish Hospital for Limbless Sailors and Soldiers
+1961,The Princess Louise Scottish Hospital for Limbless Sailors and Soldiers at Erskine House
+1962,Ascension Providence Park Hospital
+1963,Brooksby Convalescent Home
+1964,Brooksby House Hospital
+1965,Brooksby Medical & Resource Centre
+1966,"Largs, 18 Greenock Road, Brooksby House"
+1967,BMC
+1968,GPR hospital
+1969,Nemocnice s poliklinikou Ceska Lipa
+1970,AIIMS New Delhi
+1971,PKU First Hospital
+1972,Pori Central Hospital
+1973,Satasairaala
+1974,Skellefteå Hospital
+1975,Polyclinique Dejean de la Bâtie
+1976,Saigon Hospital
+1977,NHOG
+1978,Imam Reza Hospital (Lar)
+1979,Imam Ali Hospital (Andimeshk)
+1980,Razi Hospital
+1981,Hospital Infanto Juvenil Dra. Carolina Tobar Garcia
+1982,Gulf Hospital
+1983,Queen Anne's Hospital
+1984,Kansas Insane Asylum
+1985,State Insane Asylum
+1986,Sharm International Hospital
+1987,Budai Egészségközpont
+1988,BRD Medical College
+1989,Split University Hospital Centre
+1990,Tyone Abbey
+1991,Elise-Philomene-Stift
+1992,Katholisches Krankenhaus im Siebengebirge
+1993,St.-Johannes-Krankenhaus
+1994,AMF Facharztklinik Hamburg GmbH
+1995,Heilanstalt Winnenthal
+1996,Haydom Hospital
+1997,OLV Ziekenhuis
+1998,SKB
+1999,ZOL
+2000,TPCH
+2001,TPECH
+2002,Chula Vista Medical Center
+2003,SKIMS
+2004,Sher-e-Kashmir Institute of Medical Sciences
+2005,SKIMS Soura
+2006,Soura Hospital
+2007,Shore Memorial Hospital
+2008,Shriners Hospital
+2009,Sismanoglio hospital
+2010,The Society for the Fight Against Cancer of Ecuador
+2011,Sollefteå sjukhus
+2012,New Somerset Hospital
+2013,Marine Gate Mansions
+2014,Southport Convalescent Hospital
+2015,Southport Convalescent Hospital and Sea-Bathing Hospital
+2016,Southport Dispensary
+2017,Spartanburg Medical Center
+2018,St. Anthony’s Hospital
+2019,TJMUCH
+2020,Birmingham Isolation Hospital
+2021,Witton Hospital
+2022,Landseed Hospital
+2023,Bimarestan Marrakesh
+2024,Ospedale degli Incurabili (Genoa)
+2025,El Gigante de Barranca
+2026,Cheikh Zaid hospital of Rabat
+2027,National Psychiatric and Neurologic Institute
+2028,National Psychiatric Institute
+2029,OPNI
+2030,Psychiatric hospital Lipótmező
+2031,HHospital Psiquiatrico Lorenzo Ponce
+2032,Cancer Hospital of Thessaloniki
+2033,251 Airforce General Hospital
+2034,HAFGH
+2035,401 Military Hospital of Athens
+2036,Konstantopoulio Geniko Nosokomio
+2037,Hospital Agioi Anargyroi
+2038,Hospital Agios Savvas
+2039,Peripheral Cancer Hospital - Agios Savvas
+2040,St Savas Hospital
+2041,Aretaeio Hospital
+2042,Aretaieion Hospital
+2043,Asklepieio Voulas
+2044,Dromokaiteio
+2045,Dromokaition
+2046,Errikos Dunant Hospital Center
+2047,Henry Dunant Hospital
+2048,Ippokrateio General Hospital
+2049,Ippokratio General Hospital
+2050,Saint Luke's Hospita
+2051,SVMH
+2052,formerly Holy Cross Hospital
+2053,formerly Salt Lake Regional Medical Center
+2054,SAMMC
+2055,Tung Wah Dispensary
+2056,Chinese Hospital
+2057,SFGH
+2058,SF General
+2059,Zuckerberg San Francisco General Hospital and Trauma Center
+2060,Priscilla and Mark Zuckerberg San Francisco General Hospital and Trauma Center
+2061,ZSFG
+2062,Sanjay Gandhi Postgraduate Institute of Medical Sciences
+2063,PGI Lucknow
+2064,SG PGI
+2065,SGPGI
+2066,Satterlee Hospital
+2067,West Philadelphia General Hospital
+2068,JHAH
+2069,ShSMCH
+2070,Shands at the University of Florida
+2071,Grace–New Haven Hospital
+2072,New Haven Hospital
+2073,Yale New Haven Hospital
+2074,Yale-New Haven Hospital
+2075,Yale–New Haven Hospital
+2076,Sidra Medical & Research Center
+2077,Tijani Mahi Mental Hospital
+2078,Hôpital Habib Thameur
+2079,Hôpital Mongi Slim
+2080,Al Nasr Children's Hospital
+2081,Al Nasr Hospital
+2082,Abderrahmane Mami Hospital
+2083,King Fahad Hospital-Jeddah
+2084,Biodonostia Health Research Institute
+2085,biodonostia.org
+2086,Donostia University Hospital
+2087,lehen Donostia Ospitalea deitua
+2088,Saitama International Medical Center
+2089,Saiseikai Kurihashi Hospital
+2090,Tajimi City Hospital
+2091,Yamato Takada Municipal Hospital
+2092,Ōtsushimin Hospital
+2093,Kenporen Osaka Central Hospital
+2094,Osakakita Teishin Hospital
+2095,Ohta General Hospital
+2096,Mimuro Hospital
+2097,Nara Prefectural Mimuro Hospital
+2098,Seiwa Medical Center
+2099,Uji-Tokushukai Medical Center
+2100,Ube-Kohsan Central Hospital
+2101,Ube-Koshan Central Hospital
+2102,NRC
+2103,North-west Seoul Hospital
+2104,Seobuk Hospital
+2105,Eunpyeong Hospital
+2106,Korea Atomic Energy Academy
+2107,HGH
+2108,Kepco Medical Center
+2109,KBO
+2110,Klinička bolnica Osijek
+2111,Sungai Petani Hospital
+2112,Sultanah Bahiyah Hospital
+2113,Institut Jantung Negara
+2114,Fundeni Hospital
+2115,ivb.ro
+2116,Victor Babes Institute
+2117,Scju Cluj
+2118,SCJUC
+2119,Spitalul Clinic Județean de Urgență Cluj-Napoca
+2120,Nemocnice Mělník
+2121,Psychiatricka lecebna Horni Berkovice
+2122,Psychiatricka lecebna Havlickuv Brod
+2123,Léčebna tuberkulózy a respiračních nemocí Krhanice Prosečnice
+2124,Brooklyn City Hospital
+2125,Thomayerova nemocnice
+2126,German Underground Hospital
+2127,Ho8
+2128,Jersey War Tunnels
+2129,Naval Hospital Portsmouth
+2130,Portsmouth Naval Hospital
+2131,Dharmais Hospital National Cancer Center
+2132,Cipto Mangunkusumo
+2133,Dr. National Center General Hospital Cipto Mangunkusumo
+2134,Rumah Sakit Islam
+2135,Rumah Sakit Islam Banjarmasin
+2136,Rumah Sakit Khusus Bedah Siaga
+2137,RS Medistra
+2138,Prof. Dr. Sulianti Saroso Infectious Disease Hospital
+2139,RSPAD Gatot Soebroto
+2140,Rumah Sakit Pusat Angkatan Darat Gatot Soebroto
+2141,Gatot Soebroto Army Central Hospital
+2142,Suaka Insan Hospital
+2143,Centro Bernocchi
+2144,Ospedale di San Giacomo degli Incurabili
+2145,Ospedale di San Giacomo in Augusta
+2146,Saint James in Augusta
+2147,Saint James of the Incurables
+2148,ISAR Klinikum
+2149,Isar Medizin Zentrum
+2150,Krankenhaus der Barmherzigen Schwestern
+2151,Athol Hospital
+2152,Saint Barnabas's Hospital
+2153,Saint Clare's Hospital (Manhattan)
+2154,St Clare's Hospital
+2155,St. E's
+2156,Franciscan Health Lafayette East
+2157,Franciscan Health Lafayette Central
+2158,Franciscan St. Francis Health
+2159,St. Francis Hospital & Health Centers
+2160,St. John Health System
+2161,Dignity Health St. Joseph's Hospital and Medical Center
+2162,Carondelet St Joseph's Hospital
+2163,Carondelet St. Joseph's Hospital
+2164,St. Joe
+2165,Mount Sinai Roosevelt
+2166,St. Luke's Roosevelt Hospital Center
+2167,St. Luke's-Roosevelt Hospital
+2168,St. Luke's–Roosevelt Hospital Center
+2169,Wonju Medical Center
+2170,Incheon Medical Center
+2171,Jeju Medical Center
+2172,Seoul Veterans Hospital
+2173,Cheonan Medical Center
+2174,Cheongju Medical Center
+2175,Chungju Medical Center
+2176,Pohang Medical Center
+2177,Hongseong Medical Center
+2178,Demerdash hospital
+2179,Korea Workers' Compensation and Welfare Service Changwon Hospital
+2180,Klinikum Passau
+2181,San Hipólito Hospital
+2182,Sanatorio San Hipolito
+2183,Mary Thompson Hospital
+2184,Srithanya Hospital
+2185,Brühl 4
+2186,Nykøbing Hospital
+2187,"Children's Hospital ""P. & A. Kyriakou"""
+2188,Panagiotis & Aglaia Kyriakou Children's Hospital
+2189,1st hospital of Riga
+2190,Vífilsstaðaspítali
+2191,Kleppsspítali
+2192,Kleppur
+2193,Landspítali Kleppi
+2194,Grúpa Ospidéil an Larthair / an Larthuaiscirt
+2195,Abbotsford Regional Hospital & Cancer Centre
+2196,LUTH
+2197,Hospital Josep Trueta
+2198,Hospital de Palamós
+2199,Regional Mental Hospital
+2200,Del Mar Medical Center and Hospital
+2201,Aberdeen Community Health and Care Village
+2202,Hsiangya Hospital
+2203,Xiangya Hospital
+2204,Anhui Provincial Hospital
+2205,Hefei Christ's Hospital
+2206,Regional Hospital in Horsens
+2207,SPHCS
+2208,Presbyterian Hospital of Manhattan
+2209,Presbyterian Hospital of New York City
+2210,A juvenile in need of medical care who has been sent to a juvenile training school is accommodated.
+2211,Kita Harima Medical Center
+2212,National Hospital Organization Morioka National Hospital
+2213,Saga-Ken Medical Centre Koseikan
+2214,JCHO Hitoyoshi Medical Center
+2215,Fakultní nemocnice Hradec Králové
+2216,Chae Hom Hospital
+2217,KKE
+2218,Hospital Victor Larco Herrera
+2219,Al-Jahra Hospital
+2220,SCHMC
+2221,Third Xiangya Hospital of Central South University
+2222,Shenzhen KangNing Hospital
+2223,Shenzhen Kangning Psychiatric Hospital
+2224,Cabarrus Hospital
+2225,Cabarrus Memorial Hospital
+2226,NorthEast Medical Center
+2227,Immanuel Church
+2228,"St John's House and Chapel, Winchester"
+2229,Halston Hall Including Attached Flanking Walls And Balustrade To Rear
+2230,Pioneer Health Centre St Mary Road
+2231,Fishermen's Hospital
+2232,Horton Road Hospital
+2233,Bartlet Convalescent Home
+2234,Bartlet Hospital
+2235,"1a Drumoyne Drive, Elder Cottage Hospital"
+2236,Elder Cottage Hospital
+2237,Central Hospital of Valencia
+2238,FJCU Hospital
+2239,FJU Hospital
+2240,Fu Jen Hospital
+2241,Fu Jen University Hospital
+2242,Fu-Da Hospital
+2243,"Children’s Hospital, Zhejiang University School of Medicine"
+2244,"Children’s Hospital, Zhejiang University School of Medicine; Zhejiang University Press"
+2245,Taiwan Provincial Taoyuan Hospital
+2246,E-Da Hospital
+2247,Armed Forces No 802 General Hospital
+2248,Kaohsiung Military General Hospital
+2249,People's Hospital of Hebei Medical University
+2250,Zhejiang Hua Guangfu Hospital
+2251,People's Liberation Army 208 Hospital
+2252,Kensei Byoin
+2253,CMH
+2254,SAH
+2255,Cliff county MCH station
+2256,Sanya City Maternal and Child Health
+2257,LCH
+2258,Guangxi Third People's Hospital
+2259,Guangxi Jiangbin Hospital
+2260,Riverside Hospital of Guangxi
+2261,ERH
+2262,Emory Center for Rehabilitation Medicine
+2263,FASD
+2264,HSPM
+2265,Ann May Memorial Homeopathic Hospital
+2266,Fitkin Hospital
+2267,Jersey Shore Medical Center
+2268,Jersey Shore Medical Center – Fitkin Hospital
+2269,JSUMC
+2270,Raleigh Fitkin and Paul Morgan Memorial Hospital
+2271,UH Ireland Cancer Center
+2272,UH Seidman Cancer Center
+2273,Welfare Kyushu hospital
+2274,Ospidéal Mhuire
+2275,"Our Lady's Hospital, Navan"
+2276,Izu Nirayama Onsen Byoin
+2277,Yamamoto Uchiji Clinic
+2278,Casa di Cura Abano Terme Polispecialistica e Termale
+2279,174 Hospital
+2280,174th Hospital of PLA
+2281,Chenggong Hospital Affiliated to Xiamen University
+2282,Hospital of the 73rd Group Army of the PLAGF
+2283,No.174 Hospital
+2284,BCH
+2285,IADT
+2286,Landesklinik Brandenburg
+2287,CMCH
+2288,City Clinical Hospital № 57
+2289,CLRC
+2290,Dalian Mental Health Center
+2291,Centre hospitalier Esquirol
+2292,Centre hospitalier spécialisé Esquirol
+2293,CHL
+2294,CAC
+2295,DAC
+2296,CRCN
+2297,Liuzhou MCH
+2298,Desert Hospital
+2299,Fukuoka Memorial Hospital
+2300,Fundacion Oftalmológica de Santander Clinica Carlos Ardila Lulle
+2301,SCJU
+2302,SCJU Târgu Mureş
+2303,Hammoud Hospital
+2304,HHUMC
+2305,Hospital Blanca Paloma
+2306,Hermann Eye Center
+2307,Hospital de Vila Franca de Xira
+2308,HVFX
+2309,Hospital de Galdakao
+2310,Frederikshavn Hospital
+2311,Kolding Sygehus
+2312,Marselisborgcentret
+2313,Randers Regional Hospital
+2314,Roskilde Hospital
+2315,Roskilde Sygehus
+2316,ZUH
+2317,Saint Luke's Foundation
+2318,Ida-Tallinna Keskhaigla
+2319,North Estonian Regional Hospital Foundation
+2320,ZHA
+2321,People's Hospital of Shantou University
+2322,Jilin People's Hospital
+2323,Centralsjukhuset i Karlstad
+2324,Alzahra Hospital
+2325,Hutt Valley Hospital
+2326,Eastbourne District General
+2327,AKTH
+2328,Hämeenlinna Central Hospital
+2329,Tavastia Proper Central Hospital
+2330,Keski-Pohjanmaan keskussairaala
+2331,Centre hospitalier national Aristide Le Dantec
+2332,CGH
+2333,Hastings Hospital
+2334,Hawke's Bay Hospital
+2335,CDH
+2336,Argyll and Bute District Asylum
+2337,Argyll District Asylum
+2338,Chi Mei Hospital
+2339,Father Fox Foundation Hospital
+2340,Hopital de la Tour
+2341,Baptist Health Lexington
+2342,MVAHS
+2343,Hopital des Cadolles
+2344,Asser Central General Hospital
+2345,Ulin District General Hospital
+2346,RS Sari Mulia
+2347,Rumah Sakit Sari Mulia
+2348,Rumah Sakit Umum Sari Mulia
+2349,Central General Hospital dr. Sardjito
+2350,Konkuk University Medical Center
+2351,Konkuk University Medical Center Konkuk University Chungju Hospital
+2352,Gwangmyeong SungAe Hospital
+2353,KCH
+2354,House of Extended Grace
+2355,House of Universal Helpfulness
+2356,Hedi Chaker University Hospital
+2357,HHH
+2358,LNH
+2359,Irwin Hospital
+2360,G. Gennimatas General Hospital
+2361,ACH
+2362,HRH
+2363,CHAM
+2364,BJWHC
+2365,Siyami Ersek Hospital
+2366,BARC
+2367,CHRC
+2368,Mikkelin keskussairaala
+2369,HSNPH
+2370,CHU
+2371,Beijing Thoracic Tumor and Tuberculosis Hospital
+2372,Central Tuberculosis Institute
+2373,Beijing Minimally Invasive Hospital
+2374,Shanghai Eastern Hepatobiliary Surgery Hospital
+2375,Youan Hospital of Beijing
+2376,Bellin Hospital
+2377,Deaconess Sanitarium
+2378,HOPITAL EL AYACHI
+2379,hospital of El Ayachi
+2380,Benenden Hospital Trust
+2381,Faro Hospital
+2382,FHJ
+2383,Hospital de Jove
+2384,EHC
+2385,Elmhurst General Hospital
+2386,Zhushan Show Chwan Hospital
+2387,BMHRC
+2388,Hospital Ludovica
+2389,Hospital de Setúbal
+2390,Hospital General del Este
+2391,KBC Zvezdara
+2392,Zvezdara University Clinical Centre
+2393,hôpital de Purpan
+2394,Louis Pasteur University Hospital
+2395,Hospital de Salud Mental Braulio Moyano
+2396,Hospital Regional de Temuco Dr. Hernán Henríquez Aravena
+2397,Hospital de San Pablo
+2398,Hospital Manuel Arriarán
+2399,Hospital San Borja Arriarán
+2400,Giovanni Bosco Hospital
+2401,Torino Nord Emergeny - San Giovanni Bosco Hospital
+2402,ospedale di Lecco
+2403,"State Institution of Healthcare ""Saratov City Clinical Hospital № 2 named. IN AND. Razumovsky """
+2404,Pondok Indah Hospital
+2405,RSPI
+2406,RSUP Sanglah
+2407,Rumah Sakit Umum Pusat Sanglah Denpasar
+2408,Sanglah General Hospital
+2409,RKZ Surabaya
+2410,Hospital de Niños Ricardo Gutiérrez
+2411,Hospital General de Niños Ricardo Gutierrez
+2412,Hospital Gutierrez
+2413,NHIC Ilsan Hospital
+2414,National University Cancer Institute
+2415,Our Lady of Consolata Kisubi Hospital
+2416,Our Lady of Consolation Kisubi Hospital
+2417,NDHiT SRI
+2418,"Azienda Ospedaliera Ospedale San Carlo Borromeo"""""""
+2419,ospedale San Carlo Borromeo
+2420,Bangladesh Field Hospital
+2421,Rainbow Children's Hospital
+2422,San Juan de Dios Hospital
+2423,Headwin Hospital
+2424,Case Clinic
+2425,RCRPC
+2426,Russian Cardiology Research and Production Complex
+2427,"Federal State Scientific Institution ""Russian Scientific Center of Surgery named after Academician BV Petrovsky"""
+2428,Rossiyskiy Nauchnyy Tsentr khirurgii RAMN im. B.V. Petrovskogo
+2429,Splošna bolnišnica Slovenj Gradec
+2430,Hôpital Civil de Charleroi
+2431,Ibaraki Prefectural Chuobyoin
+2432,Fort of Saint Lawrence
+2433,Fortaleza de São Lourenço
+2434,Boldrini Children's Center
+2435,Hospital do Barlavento Algarvio
+2436,Portimão Hospital
+2437,Bucharest Central Military Hospital
+2438,Sapoca Hospital
+2439,SPMS Sapoca
+2440,Centrul Medical Unirea SRL
+2441,Private health network REGINA MARIA
+2442,REGINA MARIA
+2443,Dararasmi Hospital
+2444,Lillehammer sykehus
+2445,Ysbyty Brenhinol Caerdydd
+2446,Príomh-Ospidéal Meabhar-Ghalar
+2447,Wonju Christian Hospital
+2448,Wonju Christian Union Hospital
+2449,South Carelia Central Hospital
+2450,Järvenpää Social Hospital
+2451,Kemi Central Hospital
+2452,Kemi General Hospital
+2453,Haartmaninkatu 2
+2454,Helsinki Women's Hospital
+2455,Naistenklinikka
+2456,Stenbäckinkatu 9
+2457,"Women's Hospital, Helsinki"
+2458,Savonlinnan sairaala
+2459,Cisanello Hospital
+2460,Finnmarkssykehuset
+2461,"Banff, Ladysbridge Hospital"
+2462,Ladysbridge Hospital
+2463,"67-69 Coplaw Street, Royal Samaritan Hospital For Women"
+2464,Royal Samaritan Hospital
+2465,"253 Duke Street, Eastern District Hospital"
+2466,Hawick Cottage Hospital
+2467,"Hawick, Hawick Cottage Hospital And Lamp Standard"
+2468,"Lanark, Lockhart Drive, William Smellie Memorial Hospital"
+2469,Higashimatsuyama MA Hospital
+2470,NHO Suzuka National Hospital
+2471,Medisch Centrum Alkmaar
+2472,"Noordwest Ziekenhuisgroep, Alkmaar"
+2473,D-1-62-000-6285 in München
+2474,Fudan Children's Hospital
+2475,GGH
+2476,Nan Hospital
+2477,"Keelung Hospital, MOHW"
+2478,Kalpana Chawla Government Medical College and Hospital
+2479,Scottish Women's Hospitals for Foreign Service
+2480,"Old Jefferson Davis Hospital, City Council Hospital"
+2481,Greyfriars Abbey
+2482,Waterford Franciscan Friary
+2483,Piteå Älvdals Hospital
+2484,National Hospital Organization Mie Hospital
+2485,National Hospital Organization triple hospital
+2486,Siddhartha Children and Women Hospital
+2487,First Consultant Medical Center %
+2488,Good Heart Hospital
+2489,Carmarthen Infirmary
+2490,West Wales General Hospital
+2491,Izmirlian Center
+2492,Izmirlian Hospital
+2493,KERI
+2494,"Kazakh Order of the ""Badge of Honor"" Research Institute of Eye Diseases"
+2495,Imelda Hospital
+2496,Nastolan Aurinkolinna
+2497,Salpausselän parantola
+2498,Laurel Regional Hospital
+2499,Americas Health Care of Greensboro Nursing Facility
+2500,CHU Estaing
+2501,hôpital de Rangueil
+2502,Toulouse University Hospital
+2503,HUTVC
+2504,Hospital Universitari de Tortosa Virgen de la Cinta
+2505,Schlosspark-Clinic
+2506,San Sai Hospital
+2507,Circolo Hospital and Macchi Foundation
+2508,Del Ponte
+2509,Del Ponte Varese
+2510,Filippo Del Ponte Hospital
+2511,Ospedale Del Ponte
+2512,Ålesund Sjukehus
+2513,Rongphayaban Khon Kaen-Ram
+2514,CAAE
+2515,HPSL
+2516,Homerton Hospital
+2517,"Elisabeth Gasthuis, Haarlem"
+2518,Kennemer Gasthuis
+2519,Sint Johannes de Deoziekenhuis
+2520,Riverview Health Noblesville Hospital
+2521,Riverview Hospital
+2522,Regional General Hospital dr. H. Andi Abdurrahman Noor
+2523,UHI
+2524,C.M.N.
+2525,CMN IMSS
+2526,CMNSXXI
+2527,CMNSXXI IMSS
+2528,Claude-Bernard Hospital (Paris)
+2529,Bichat Hospital (Paris)
+2530,05G
+2531,NHS North Staffordshire CCG
+2532,North Staffordshire CCG
+2533,North Staffordshire Clinical Commissioning Group
+2534,NSCCG
+2535,10Q
+2536,NHS Oxfordshire CCG
+2537,OCCG
+2538,Oxfordshire CCG
+2539,Oxfordshire Clinical Commissioning Group
+2540,Jinan County Medical Center
+2541,Jinan Medical Center
+2542,Dino Stagno Hospital
+2543,Edinburgh Hospital for Crippled Children
+2544,Princess Margaret Rose Hospital for Children
+2545,Princess Margaret Rose Hospital for Crippled Children
+2546,Hospital General Universitari de Castelló
+2547,Rockland State Hospital
+2548,New York Hospital Queens
+2549,NYP/Q
+2550,Nankai University Affiliated Hospital
+2551,Tianjin Fourth Hospital
+2552,Tohoku Kosei Nenkin Hospital
+2553,Tohoku Pharmaceutical University and Hospital
+2554,Namegata Chiiki Iryo Center
+2555,Tsuchiura Kyodo Hospital Namegata District Medical Center
+2556,Hokuyūkaishinkei Hospital
+2557,Okinawa Urasoe Hospital
+2558,Kishiwada Tokusyukai Hospital
+2559,Splošna bolnišnica Celje
+2560,PVS Memorial Hospital
+2561,JG Strijdom
+2562,Kootenai Health
+2563,GLWACH
+2564,Sendai Shakai Hoken Hospital
+2565,ASPETAR
+2566,Aspetar Orthopaedic and Sports Medicine Hospital
+2567,Ghaem Hospital (Mashhad)
+2568,Qaem Hospital (Mashhad)
+2569,QEQM Hospital
+2570,Queen Elizabeth The Queen Mother Hospital
+2571,Caswell Clinic
+2572,NorthShore Glenbrook Hospital
+2573,Heritage Valley Sewickley
+2574,QSNICH
+2575,Tiantan Hospital
+2576,Ancien Hopital Bourgeois Haguenau
+2577,Chunghsing Hospital
+2578,Zhongxing Hospital
+2579,ASCH
+2580,Denbigh Asylum
+2581,Denbigh Hospital
+2582,Denbigh Mental
+2583,Five Counties Mental Hospital
+2584,North Wales Counties Lunatic Asylum
+2585,North Wales Counties Mental Hospital
+2586,North Wales Mental Hospital
+2587,Khatam al-Anbiya Hospital (Mashhad)
+2588,Khatam-ol-Anbia Eye Hospital
+2589,Gangneung Medical Center
+2590,Samcheok Medical Center
+2591,Gangjin Medical Center
+2592,Masan Medical Center
+2593,Gongju Medical Center
+2594,Gunsan Medical Center
+2595,Gimcheon Medical Center
+2596,Boramae Hospital
+2597,Boramae Medical Center
+2598,Seoul Boramae Hospital
+2599,Seoul Municipal Yeoungdeungpo Hospital
+2600,SMG-SNU
+2601,Namwon Medical Center
+2602,PNUYH
+2603,Mokpo City Medical Center
+2604,Mokpo Medical Center
+2605,Seogwipo Medical Center
+2606,Seosan Medical Center
+2607,Sokcho Medical Center
+2608,Suncheon Medical Center
+2609,Andong Medical Center
+2610,Yeongwol Medical Center
+2611,Gangwon State Yeongwol Medical Center
+2612,Uljin County Medical Center
+2613,Uljin Medical Center
+2614,"Fu Xing Hospital, Capital Medical University"
+2615,Zhengzhou Red Cross Hospital
+2616,Zhengzhou Traditional Chinese Medicine Hospital
+2617,Renai Hospital
+2618,"Victoria Hospital, Hong Kong"
+2619,1st Affiliated Hospital of Zhengzhou University
+2620,The   First Affiliated Hospital of Zhengzhou University
+2621,The 1st Affiliated Hospital of Zhengzhou University
+2622,zdyfy.com
+2623,St Paul's Hospital
+2624,St. Paul's Hospital of Sister St. Paul's Medical Corporation
+2625,Beijing Railway General Hospital
+2626,The Prince Philip Dental Hospital
+2627,PPDH
+2628,Kaohsiung Veterans General Hospital.
+2629,Veteran General Hospital Kaohsiung
+2630,VGH-KS
+2631,KMHK
+2632,Kaohsiung Municipal Hsiao-Kang Hospital
+2633,Kaohsiung Municipal Hslao-Kang Hospital
+2634,Joensuu Central Hospital
+2635,Northern Karelia Central Hospital
+2636,Beijing Tian Tan Hospital
+2637,LASUTH
+2638,EAMC
+2639,Green Bay hospital
+2640,Kaichi health hospital
+2641,Prince Mohammed Medical City
+2642,Tianjin Orthopaedic Hospital
+2643,NCH&C
+2644,Black Lion Hospital
+2645,HRC
+2646,Riviera-Chablais Hospital
+2647,"Riviera-Chablais Hospital, Vaud-Valais"
+2648,IHU France
+2649,GBUZ MONICA MO
+2650,State Budget health agency Moscow region Moscow Regional Research Clinical Institute
+2651,Federal Neurosurgical Center Novosibirsk
+2652,Chelyabinsk Regional Clinical Hospital
+2653,St. Francis Hospital Buluba
+2654,SPC
+2655,SPZ
+2656,Swiss Paraplegic Center
+2657,Mirebalais University Hospital
+2658,GMH
+2659,Hurkisondas Hospital
+2660,Sir H. N. Hospital
+2661,Sir Harkisandas Narottamdas Hospital
+2662,Sir Hurkisondas Nurrotumdas Hospital and Research Centre
+2663,Katherine Hospital
+2664,Marion Veterans Administration Hospital
+2665,Saint Kizito Hospital
+2666,St. Kizito Hospital
+2667,Mpigi General Hospital
+2668,"Saint Francis Hospital, Mutolere"
+2669,"St. Francis Hospital, Mutolere"
+2670,(SAITM)
+2671,Dr Neville Fernando Sri Lanka – Russia Friendship Teaching Hospital
+2672,Neville Fernando Hospital
+2673,St. Francis Hospital Nkokonjeru
+2674,Dwyer Memorial Hospital
+2675,Legacy Emanuel Children's Hospital
+2676,Reading Hospital And Medical Center
+2677,RVEEH
+2678,Victorian Eye and Ear Hospital
+2679,St. Vincent
+2680,Shoalhaven Hospital
+2681,Spire St. Anthony's Hospital
+2682,Little Sisters of the Poor Home for the Aged
+2683,The House of Refuge.
+2684,Western State School and Hospital
+2685,Wan Fang Medical Center
+2686,The Islands Healthcare Complex - Macao Medical Center of Peking Union Medical College Hospital
+2687,OMH
+2688,TMH
+2689,STEGH
+2690,NU-sjukvården
+2691,UMass Memorial Medical Center - University Campus
+2692,UMass Memorial Medical Center University Campus
+2693,"UMass Memorial Medical Center, Inc."
+2694,University of Massachusetts Medical Center
+2695,Casa di Cura Villa Maria Cecilia
+2696,Royal Navy Auxiliary Hospital
+2697,WDH
+2698,TJCH
+2699,Tianjin Women and Children
+2700,Haihe Hospital
+2701,Showa Hospital
+2702,Aichi Cancer Center
+2703,Aichi Cancer Center Central Hospital
+2704,Aichi Cancer Center Aichi Hospital
+2705,Aichi Prefectural Cardiovascular Respiratory Disease Center
+2706,Aichi Prefectural Owari hospital
+2707,Narita Red Cross Hospital
+2708,Todachuo General Hospital
+2709,Teinekeijinkai Hospital
+2710,Shinbeppu Hospital
+2711,Chiba Hokusou Hospital
+2712,Nippon Medical School Chiba Hokusou Hospital
+2713,Nippon Medical University Musasi Kosugi Hospital
+2714,"Nihon University Hospital, School of Dentistry at Matsudo"
+2715,Japanese Red Cross Society Wakayama Medical Center
+2716,Hoshi General Hospital
+2717,Showa University Toyosu Hospital
+2718,Central Hospital of Maputo
+2719,Hospital Miguel Bombarda
+2720,Hospital Universitari General de Catalunya
+2721,Vivantes Klinikum Prenzlauer Berg
+2722,Somdej Hospital
+2723,Edgewater Medical Center
+2724,NTRI
+2725,Hakodate Red Cross Hospital
+2726,Japanese Red Cross Society Red Cross Hospital Hakodate
+2727,Institut Frenopàtic de les Corts
+2728,"Waldkrankenhaus ""Rudolf Elle"""
+2729,King's Daughters
+2730,Burnley General Teaching Hospital
+2731,Larue D. Carter Memorial Hospital
+2732,"Greene Memorial Hospital, Inc."
+2733,Kettering Health Greene Memorial
+2734,John T Mather Memorial Hospital
+2735,John T. Mather Memorial Hospital
+2736,Port Jefferson Hospital
+2737,Tompkins County Hospital
+2738,Tompkins Community Hospital
+2739,LWC
+2740,Raja Rajeswari Dental College & Hospital
+2741,St. Anna Hospital (Herne)
+2742,HICCC
+2743,William Angliss Hospital
+2744,Park Ridge Hospital
+2745,Williamsport Regional Medical Center
+2746,St. Theodore's Hospital
+2747,Yichang City Second People's Hospital
+2748,Renhe Hospital
+2749,Three Hundred and Five Hospital
+2750,262 Hospital
+2751,Second Artillery General Hospital of Chinese People's Liberation Army
+2752,First Hospital of Tsinghua University
+2753,The First Affiliated Hospital of Tsinghua University
+2754,Gleneagles Hospital Kuala Lumpur
+2755,Gombe District Hospital
+2756,Gombe Hospital
+2757,Shandong Provincial Hospital Group Heze Hospital
+2758,Hubei Provincial Hospital of TCM
+2759,Hunan Provincial People's Hospital
+2760,Liuzhou General Hospital
+2761,Liuzhou Hospital
+2762,USP Clínica Sagrado CorazónWebsiteDirections
+2763,Lopburi Cancer Hospital
+2764,CHBS
+2765,KPJ APSH
+2766,Jiangxi Cancer Hospital
+2767,Jiangxi Provincial Second People's Hospital
+2768,Jiangxi Provincial Tumor Hospital
+2769,Sichuan MCH
+2770,Xuzhou MCH
+2771,MSRMH
+2772,LGH
+2773,BBCH
+2774,Liaoning Hospital of TCM
+2775,The First Clinical College
+2776,MLMC
+2777,Elizabeth Buxton Hospital
+2778,Mediciti Hospital
+2779,A.S.Loginov Moscow Clinical Scientific Centre
+2780,Clinical Research Center of Moscow
+2781,MKNC
+2782,MKNTS
+2783,Centre Hospitalier de Melun
+2784,OHH
+2785,"Mater Hospital, Auckland"
+2786,Mercy Ascot Hospitals
+2787,"Mercy Hospital, Ascot"
+2788,"Mercy Hospital, Auckland"
+2789,"Mercy Hospital, Epsom"
+2790,MercyAscot Hospitals
+2791,Azienda Ospedaliero Universitaria 'Ospedali Riuniti' di Foggia
+2792,NWCT
+2793,Pacific Clinical Research Medical Group
+2794,Hospital de Valls
+2795,Panyu Hospital of Traditional Chinese Medicine
+2796,RML
+2797,Angels Hospital
+2798,Rancho Specialty Hospital
+2799,San Pa Tong Hospital
+2800,Cangzhou People’s Hospital
+2801,CHP Privé Saint-Grégoire
+2802,CH de Saint-Malo
+2803,Hospital Center De Saint Malo
+2804,Shenzhen Nanshan District People's Hospital
+2805,RCT
+2806,St. Boniface Hospital Lingen
+2807,9th  Hospital of Nanchang
+2808,First Affiliated Hospital of Henan University of TCM
+2809,PLA 463 Hospital
+2810,PLAAF Shenyang Hospital
+2811,Nizhny Novgorod Regional Oncology Dispensary
+2812,Kazan City Oncology Center
+2813,Ubon Ratchathani Cancer Hospital
+2814,Spitalul Universitar C.F. Cluj-Napoca
+2815,UMC
+2816,UHC
+2817,University Medical Center
+2818,VRG & NOCCR
+2819,W.O. Moss Regional Hospital
+2820,Sint Vincentius Ziekenhuis
+2821,St. Vincentiusziekenhuis
+2822,Centinela Hospital
+2823,CHMC
+2824,Signature Healthcare Brockton Hospital
+2825,FCHC
+2826,Dartmouth-Hitchcock Keene
+2827,Portland City Hospital
+2828,Masindi Government Hospital
+2829,Maryborough Hospital
+2830,Ogun State University Teaching Hospital
+2831,Bwera Hospital
+2832,Nyenga Hospital
+2833,St. Francis Hospital Nyenga
+2834,Victorian Comprehensive Cancer Centre Project
+2835,UHL
+2836,Llandough Hospital
+2837,Llandough University Hospital
+2838,Nebraska Methodist Hospital
+2839,UKC Republike Srpske
+2840,Koševo Hospital
+2841,Bihac Cantonal Hospital
+2842,Kantonalna bolnica Bihać
+2843,Kantonalna bolnica Dr. Irfan Ljubijankić
+2844,General Hospital Tešanj
+2845,Opća bolnica Tešanj
+2846,Katakwi Hospital
+2847,Czech–Slovak–Ugandan Hospital
+2848,Fu Wai Hospital
+2849,An-Nan Hospital
+2850,GAM
+2851,Beijing Soviet Red Cross Hospital
+2852,Heiliggeistspital
+2853,Herz-Jesu-Krankenhaus
+2854,Herz-Jesu-Krankenhaus Fulda
+2855,Infermi hospital in Rimini
+2856,Ospedale Infermi
+2857,Ospedale Infermi di Rimini
+2858,Sygehus Thy-Mors
+2859,Martyr Yasser Arafat Governmental Hospital
+2860,Salfit Governmental Hospital
+2861,"Bloomfield Hospital, Orange"
+2862,Orange Mental Hospital
+2863,RAKUS LIC
+2864,Latvian Oncology Center
+2865,West Side VA Medical Center
+2866,JAHVH
+2867,HJD
+2868,Hospital For Joint Diseases
+2869,NYU Hospital for Joint Diseases
+2870,Shenzhen Bao'an Maternal And Child Health Hospital
+2871,SAMSPH
+2872,The Third People's Hospital of Shenzhen
+2873,KB Merkur
+2874,University Hospital Sant Joan de Reus
+2875,Hospital Nou de Reus
+2876,Hospital San Juan de Alicante
+2877,Hospital Universitari de Sant Joan d'Alacant
+2878,UTH
+2879,LAUTECH Teaching Hospital
+2880,UNIOSUNTH
+2881,National Hospital Organization Minamikyushu-hospital
+2882,NHO Minamikyushu National Hospital
+2883,JCHO Fukui Katsuyama General Hospital
+2884,Kurashikikinen Hospital
+2885,Kyenjojo District Hospital
+2886,Kyenjojo Government Hospital
+2887,Lyantonde District Hospital
+2888,Lyantonde Government Hospital
+2889,Kaabong District Hospital
+2890,Kent Institute of Medicine and Surgery
+2891,Katabi Miitary Hospital
+2892,Katabi UPDAF Hospital
+2893,Ronald Bata Memorial Hospital
+2894,B L Kapur Hospital
+2895,Masafu Hospital
+2896,Bukwo District Hospital
+2897,Bukwo Hospital
+2898,E.N. Meshalkin Siberian Federal Biomedical Research Center
+2899,NII Patologii Krovoobrashcheniya im. E.N. Meshalkina
+2900,NNIIPK
+2901,Novosibirsk Scientific Research Institute of Pathology
+2902,Novosibirsk Scientific Research Institute of Pathology named after Academician EN circulation Meshalkina
+2903,hospice de Villas
+2904,Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute
+2905,DCO
+2906,Antoni Jurasz University Hospital
+2907,Hospital Sungai Buloh
+2908,19-8 Hospital
+2909,Coyhaique Regional Hospital
+2910,Margaret Williamson Hospital
+2911,Obstetrics and Gynecology Hospital of Fudan University
+2912,Shanghai Red House Obstetrics and Gynecology Hospital
+2913,West Gate Hospital
+2914,Ximen Hospital
+2915,Nebbi Hospital
+2916,Atutur Hospital
+2917,Kiboga District Hospital
+2918,Kiboga Hospital
+2919,Kiboga main Hospital
+2920,Kitagata Hospital
+2921,Nikkilä mental hospital
+2922,Turunmaa Hospital
+2923,Kellokoski Hospital
+2924,Busto Arsizio Hospital
+2925,North Estonian Regional Hospital
+2926,Seewald mental hospital
+2927,Seewald psychiatric clinic
+2928,Hadassah Hospital Tel Aviv
+2929,Harzfeld Geriatric Hospital
+2930,Harzfeld Hospital
+2931,Harzfeld Medical Center
+2932,Narayana Hrudyalaya
+2933,Budi Kemuliaan
+2934,Budi Kemuliaan Hospital
+2935,Hospital São Bernardo
+2936,Setúbal Hospital
+2937,Hospital Colentina
+2938,Colchester General Hospital
+2939,Loudoun County Memorial Hospital
+2940,HFSE
+2941,Bryn Mawr Rehab Hospital
+2942,Eugenideio
+2943,HSC
+2944,Mauriziano Umberto Hospital
+2945,Luther Midelfort
+2946,JEH
+2947,Health Research Institute of the Hospital Clínico San Carlos
+2948,IdISSC
+2949,Santa Clara Medical Center
+2950,HNSG
+2951,FHMC
+2952,FSRMC
+2953,Hospital Universitario Juan Ramón Jiménez
+2954,KMTTH
+2955,PTCH
+2956,Karamandaneio General Hospital Pediatric of Patras
+2957,General Hospital for Children of Patras “Karamandaneio”
+2958,Karamandanio Children's Hospital
+2959,PUMC
+2960,"Ospedale ""Gian Battista Morgagni - Luigi Pierantoni"" di Forlì"
+2961,SJCH
+2962,Double Red Cross Hospital
+2963,Japan Anti-Tuberculosis Association Fukujuji Hospital
+2964,PPKMEC
+2965,SPH
+2966,Fukuyamajunkanki Hospital
+2967,MSH
+2968,Kern Hospital
+2969,Southeast Michigan Surgical Hospital
+2970,PGHC
+2971,Santa Maria alle Scotte Hospital
+2972,"Ospedale S. Maria delle Croci, Ravenna, Italy"
+2973,"S.Maria delle Croci Hospital in Ravenna, Italy"
+2974,"S.Maria delle Croci Hospital, Ravenna"
+2975,IRCH
+2976,"Lying-in Hospital, Newcastle"
+2977,MMHRC
+2978,Meitan General Hospital
+2979,Gallup Indian Hospital
+2980,GIMC
+2981,Ganga Medical Centre & Hospitals
+2982,KEH
+2983,MCH
+2984,KKESH
+2985,GEM Hospital
+2986,RU
+2987,Institute of Rheumatology
+2988,Revmatologicky Ustav
+2989,Lahey Hospital and Medical Center
+2990,SCCS
+2991,Śląskie Centrum Chorób Serca
+2992,SHATO
+2993,SCC
+2994,San Gallicano Dermatological Institute
+2995,Institut national de neurologie de Tunis
+2996,National Institute of Neurology Mongi Ben Hamida
+2997,NIO
+2998,National Institute for Rheumatology and Physiotherapy (Budapest)
+2999,ORFI
+3000,Országos Reumatológiai és Fizioterápiás Intézet
+3001,Steadman-Hawkins Clinic
+3002,National Koranyi Pulmonology Institute
+3003,CHU Sylvanus Olympio
+3004,CHU-SO
+3005,Tokoin University Hospital
+3006,POC
+3007,PMU
+3008,SPCSK
+3009,Inova Fairfax Hospital for Children
+3010,JHCH
+3011,AVH
+3012,AOEC
+3013,Fort Campbell Army Hospital
+3014,Bloomington Health Foundation
+3015,Long Island Community Hospital
+3016,Bhagwan Mahavir Medical Research Centre
+3017,BMCHRC
+3018,University of Chicago Children's Hospital
+3019,Wyler Children's Hospital
+3020,Cook County Health
+3021,A. Barton Hepburn Hospital
+3022,Ogdensburg City Hospital and Orphan Asylum
+3023,Florida Hospital Medical Group
+3024,Baptist Health Floyd
+3025,Steven and Alexandra Cohen Children's Medical Center
+3026,Idaho Elks Rehab
+3027,UPMC Jameson
+3028,JHSMH
+3029,Concord Hospital Laconia
+3030,Kannur Medical College
+3031,Maine General Medical Center
+3032,Jefferson Health
+3033,Providence Health and Services
+3034,Encompass Health Rehabilitation Hospital of Tinton Falls
+3035,HSHS St. Nicholas Hospital
+3036,Daniel Drake Center for Post-Acute Care
+3037,Drake Center
+3038,Spectrum Health
+3039,Underwood Memorial Hospital
+3040,Woodbury Inspira Medical Center
+3041,Bethune First Hospital of Jilin University
+3042,The First Bethune Hospital of Jilin University
+3043,Prevea Health
+3044,Arlington Hospital
+3045,VHC Health
+3046,INCLEN
+3047,KC CARE
+3048,Chard & District Community Hospital
+3049,Chard & District Hospital
+3050,Chard and District Community Hospital
+3051,CKBM
+3052,DRK Klinikum Berlin Köpenick
+3053,urkb
+3054,CLC
+3055,New South Glasgow Hospitals
+3056,"Queen Elizabeth Hospita, Glasgowl"
+3057,Ja Hokkaido Koseiren Obihiro Kosei Hospital
+3058,Koriyama Medical Care Hospital
+3059,National Hospital Organization Omuta hospital
+3060,Social Insurance Saitama Chuo Hospital
+3061,Japan Community Healthcare Organization Saitama Medical Center
+3062,Kenritsu General Hospital
+3063,Kenritsu Sogo Byoin
+3064,Shizuoka Prefectural Hospital Organization
+3065,Shimonosekishiritsuchuobyoin
+3066,Dryburn Hospital
+3067,HNSM
+3068,Reddington Hospital
+3069,Reddington Multi-specialist Hospital
+3070,VHS Hospital
+3071,Hospital Central do Funchal
+3072,HUSM
+3073,Riga East Clinical University
+3074,Ibn Al Haitham Hospital
+3075,KFAFH
+3076,Fatmawati Central General Hospital
+3077,Fatmawati Hospital
+3078,Madam Soekarno Hospital
+3079,RSUP Fatmawati
+3080,Sultanah Maliha Hospital
+3081,Sultanah Hajjah Kalsom Hospital
+3082,Hospital Pantai Kuala Lumpur
+3083,Pusat Perubatan Pantai
+3084,Clinical Research Centre Hospital Pulau Pinang
+3085,CRC Penang
+3086,Hospital Pulau Pinang
+3087,Putrajaya Hospital
+3088,Jubilee traumatology hospital
+3089,Úrazová Nemocnice v Brně
+3090,Crown Prince Sa Kaeo Hospital
+3091,Állami Szívkórház
+3092,Halifax Hospital
+3093,DCMH
+3094,GPH
+3095,ABMC
+3096,AMITA Health Alexian Brothers Medical Center
+3097,Tianjin Lake Hospital
+3098,Gävle Sjukhus
+3099,Gävle hospital
+3100,SPIG
+3101,Nemocnice AGEL Třinec-Podlesí
+3102,Nemocnice AGEL Třinec-Podlesí a.s.
+3103,Nemocnice Podlesí a.s.
+3104,"Krajská nemocnice Liberec, a.s."
+3105,Affiliated Eye Hospital of Shandong University of Traditional Chinese Medicine
+3106,Affiliated Hospital of Jianghan University
+3107,AGH
+3108,QUAH
+3109,Memorial Ankara Hastanesi
+3110,Affiliated Yancheng Hospital of Southeast University Medical college
+3111,Ospedale Bolognini
+3112,Dalian Railway Hospital
+3113,Beijing Fengtai District Hospital
+3114,Beijing Hospital of TCM
+3115,Aleris Hospitaler
+3116,Ali Osman Sönmez Onkoloji Hastanesi
+3117,BUTH
+3118,CSH
+3119,Fengtian Hospital of Shenyang Medical College
+3120,Children's Hospital of San Antonio
+3121,KKUH
+3122,ESI Hospital
+3123,First Maternity and Infant Hospital affiliated to Tongji University
+3124,Third Branch of Shandong Provincial Hospital
+3125,United Church of Christ Barco Gate Hospital
+3126,ferry hospital
+3127,Guizhou Provincial Hospital
+3128,JCHO Sapporo Hokushin Hospital
+3129,Tokyo-Kita Social Insurance Hospital
+3130,Aoto Hospital
+3131,Jikei University School of Medicine University Hospital
+3132,Tama-Hokubu Medical Center
+3133,Ohkubo Hospital
+3134,Ōkubo Hospital
+3135,Bududa Hospital
+3136,Kapchorwa Hospital
+3137,Bundibugyo District Hospital
+3138,Bundibugyo Hospital
+3139,Somdet Chao Phraya Hospital
+3140,The Mental Hospital
+3141,Tororo Hospital
+3142,Kawolo Hospital
+3143,Bugiri District Hospital
+3144,Bugiri Hospital
+3145,Iganga District Hospital
+3146,Iganga Main Hospital
+3147,Nakavule Hospital
+3148,Apac Hospital
+3149,Busolwe Hospital
+3150,Moyo Hospital
+3151,Rakai District Hospital
+3152,Rakai Hospital
+3153,Buwenge Hospital
+3154,Kalisizo Hospital
+3155,Kambuga Hospital
+3156,Hansel Center
+3157,EPH Sisters Bedj
+3158,Church and hospital of Santa Marta all Vaticano
+3159,Shohada Tajrish Hospital
+3160,Shohada-e-Tajrish Hospital
+3161,Shohada-ye Tajrish Hospital
+3162,Shohadaye Tajrish Educational Hospital
+3163,National Research Institute of Tuberculosis and Lung Diseases
+3164,NRITLD
+3165,Haugesund Sanitetsforenings Rheumatism Hospital AS
+3166,Xiaogan City Second People's Hospital
+3167,Chengdu Third People's Hospital
+3168,Chengdu 3rd. Hospital
+3169,The Fourth Affiliated Hospital of Guangxi Medical University
+3170,The First Affiliated Hospital of Nanchang University
+3171,Third Affiliated Hospital of Harbin Medical University
+3172,The First Affiliated Hospital of Anhui Medical University
+3173,SIVUH
+3174,Community General Hospital of Greater Syracuse
+3175,CBF
+3176,Charité – Campus Benjamin Franklin
+3177,Charité Universitätsmedizin Berlin Campus Benjamin Franklin
+3178,Freie Universität Berlin. Universitätsklinikum Benjamin Franklin
+3179,UDUTH
+3180,IOM
+3181,Tribhuvan University Institute of Medicine
+3182,TUTH
+3183,SQUH
+3184,Kanchi Kamakoti Childs Trust Hospital
+3185,KKCTH
+3186,UUTH
+3187,UCWI
+3188,UHWI
+3189,UITH
+3190,UVA Children's Hospital
+3191,PTV
+3192,UBTH
+3193,Buffalo VAMC
+3194,Bács-Kiskun County Hospital
+3195,CRH
+3196,HPC
+3197,ABUTH
+3198,GBPH
+3199,GB Pant Hospital
+3200,Xuan Wu Hospital of the Capital Medical University
+3201,Bunda Jakarta Hospital
+3202,Bina Estetika Hospital
+3203,Carabineros Hospital of General Humberto Arriagada Valdivieso
+3204,Spitali Universitar Shefqet Ndroqi
+3205,Fuchu Kita Municipal Hospital
+3206,Hospital Neuchatel
+3207,Chard and District Hospital
+3208,Chard Hospital
+3209,Chase Acute Outpatients Hospital
+3210,Cheadle Royal Hospital
+3211,Priory Cheadle Royal
+3212,Alston (Ruth Lancaster James) Community Hospital
+3213,Ruth Lancaster James Community Hospital
+3214,Ruth Lancaster James Hospital
+3215,Okehampton Hospital
+3216,Cheshire County Asylum
+3217,Cheshire County Mental Hospital
+3218,Parkside County Mental Hospital
+3219,Sidmouth Victoria Hospital
+3220,Sir Robert Peel Hospital
+3221,Petersfield Hospital
+3222,Skipton Hospital
+3223,Basildon Hospital
+3224,"Queen Mary's Hospital, Carshalton"
+3225,Bealey Hospital
+3226,Bealey Maternity Home
+3227,Bealey Memorial Convalescent Hospital
+3228,Penrice Hospital
+3229,BMI Bishops Wood Hospital
+3230,Crewkerne Hospital
+3231,"St Martin's Hospital, Canterbury"
+3232,Ripon and District Hospital
+3233,The Affiliated Hospital of Qingdao University Medical College
+3234,1st Affiliated Hospital of Harbin Medical University
+3235,Xuanwu Hospital
+3236,Acıbadem Kadıköy Hospital
+3237,Acıbadem
+3238,The Bayside Hospital
+3239,Crouse-Irving Hospital
+3240,Crouse-Irving Memorial Hospital
+3241,Christ Medical Center
+3242,Hope Children's Hospital
+3243,Illinois Masonic Hospital
+3244,Affiliated Hospital of Inner Mongolia Medical College
+3245,AIIMS Kalyani
+3246,All India Institute of Medical Science Kalyani
+3247,poor law hospital
+3248,poor law infirmary
+3249,Hawkesbury District Hospital
+3250,Hawkesbury Hospital
+3251,Taaone Hospital
+3252,CHPf
+3253,Federal State Budgetary Institution United Hospital with Clinic
+3254,United Hospital with Clinic of the Department of President Office Affairs
+3255,Centre Hospitalier Pierre-Janet
+3256,National Hospital Organization Shibukawa Medical Center
+3257,Jibing Hospital
+3258,Second Affiliated Hospital of the Air Force Medical University of the Chinese People's Liberation Army
+3259,"Tangdu Hospital, Fourth Military Medical University"
+3260,"Golden Jubilee Medical Center, Faculty of Medicine Siriraj Hospital, Mahidol University"
+3261,International Clinic Ibn Sina
+3262,East-West Medical College and Hospital
+3263,EWMCH
+3264,Kupecká nemocnice
+3265,SYSUCC
+3266,The Affiliated Tungwah Hospital of Sun Yat-sen University
+3267,Clinique Saint-Paul
+3268,Phuc Kien Hospital
+3269,Phuoc Kien Hospital
+3270,Rice Hospital
+3271,Rice Memorial Hospital
+3272,St. Joseph Hospital East
+3273,Xi'an Provincial Hospital of Traditional Chinese Medicine
+3274,Vallejo General Hospital
+3275,St. Mary’s Hospital
+3276,St. Mary’s Mercy Hospital
+3277,SOMC
+3278,Southern Ocean County Hospital
+3279,Taizhou No.4 People's Hospital
+3280,TOC
+3281,SGCMH
+3282,OSC
+3283,SSC
+3284,"Sports Surgery Clinic, Dublin"
+3285,CAPS
+3286,CAPS Clinic
+3287,TVC
+3288,Uniontown Hospital
+3289,Provincial Yuli Care Center
+3290,Children's Hospital of Henan Province
+3291,NAAFH
+3292,Klinikum Agnes Karll Laatzen
+3293,GHdC
+3294,MHAT “Hadji Dimitar”
+3295,Hôpital Saint-Jean
+3296,Kliniek Sint Jan
+3297,স্কয়ার হাসপাতাল লিমিটেড
+3298,DuBois Hospital
+3299,DuBois Regional Medical Center West
+3300,FCPHD
+3301,St. Mary's Hospital and Clinics
+3302,CPH
+3303,BHH
+3304,PHA
+3305,North Shore LIJ Syosset Hospital
+3306,North Shore University Hospital at Syosset
+3307,Syosset Community Hospital
+3308,Syosset General Hospital
+3309,Whitman Hospital
+3310,Whitman Hospital and Medical Center
+3311,San Jose Medical Center
+3312,Knoxville VA Medical Center
+3313,Ospedale San Camillo
+3314,IRCCS Ospedale San Camillo
+3315,San Camillo IRCCS
+3316,IRCCS San Camillo Hospital
+3317,PBNA
+3318,University Specialized Hospital forActive Treatment of Endocrinology Academician Ivan Pencev
+3319,Esophageal Cancer Hospital
+3320,Tumor Hospital of Linzhou
+3321,Dr. Shroff’s Charity Eye Hospital
+3322,Yantai Yuhuangding Hospital
+3323,Päijät-Hämeen Keskussairaala
+3324,St Oswald's Hospital
+3325,St. Oswald's Hospital
+3326,"General Hospital, Stroud"
+3327,Brixham Hospital
+3328,Cambridge Borough Isolation Hospital
+3329,Cambridge Infectious Diseases Hospital
+3330,Budleigh Salterton Hospital
+3331,Burnham on Sea Hospital
+3332,Burnham-on-Sea Hospital
+3333,Burnham-on-Sea War Memorial Hospital
+3334,Westbourne Green Community Health Centre
+3335,Abingdon Hospital
+3336,Abingdon Joint Hospital for Infectious Diseases
+3337,Abingdon Joint Isolation Hospital
+3338,Marcham Road Hospital
+3339,Acre Day Hospital
+3340,Chester-le-Street Hospital
+3341,"South Wimbledon, Merton and District Cottage Hospital"
+3342,Kings Norton Infectious Diseases Hospital
+3343,Victoria Cottage Hospital
+3344,Shipley Community Hospital
+3345,Withernsea Community Hospital
+3346,Wokingham Community Hospital
+3347,"Whitworth Hospital, Matlock"
+3348,"Exeter City Hospital, Exeter Workhouse, Royal Devon and Exeter Hospital (Heavitree)"
+3349,Queen Mary's Military Hospital
+3350,Whalley Asylum
+3351,Sixth Lancashire County Asylum
+3352,Ilkeston Community Hospital
+3353,The Maple Leaf Centre
+3354,Leeds Dental Hospital
+3355,Man Adult Hospital
+3356,Tsinghua Changgung Hospital
+3357,The Central Hospital of Wuhan
+3358,Wuhan Central Hospital
+3359,The Tenth Affilated Hospital of Southern Medical University
+3360,Shaanxi Tumor Hospital
+3361,2nd Clinical Medical College of Jinan University
+3362,Bao'an County People's Hospital
+3363,Hubei MCH
+3364,Hubei Province Hospital
+3365,IMPH
+3366,Inner Mongolia Autonomous Region People's Hospital
+3367,Jilin Cancer Hospital
+3368,Jilin Province Cancer Hospital
+3369,San Leandro Medical Center
+3370,Hospital de S. Sebastião
+3371,Hospital de Santa Maria da Feira
+3372,Don Dat Hospital
+3373,Hung Vuong Maternity Hospital
+3374,Drouhet Hospital
+3375,Hong Bang Hospital
+3376,Hitchcock Memorial Hospital
+3377,Al Ahli Hospital
+3378,St. Lukes Hospital
+3379,Mount Sinai Morningside Hospital
+3380,Mount Sinai St. Luke's
+3381,Saint Lukes Hospital
+3382,KKN
+3383,Karlovarská krajská nemocnice a.s.
+3384,Nemocnice v Karlovych Varech
+3385,LDN
+3386,Nemocnice Blansko
+3387,"Nemocnice Břeclav, příspěvková organizace"
+3388,"Nemocnice Havlíčkův Brod, příspěvková organizace"
+3389,"Oblastní nemocnice Kladno, a.s., nemocnice Středočeského kraje"
+3390,Městská nemocnice Čáslav
+3391,Nemocnice Na Pleši s.r.o.
+3392,Městská nemocnice Ostrava
+3393,"Městská nemocnice Ostrava, příspěvková organizace"
+3394,"Nemocnice Prachatice, a.s."
+3395,"Nemocnice Vyškov, příspěvková organizace"
+3396,Nemocnice Znojmo
+3397,"Nemocnice Znojmo, příspěvková organizace"
+3398,Jindřichův Hradec Hospital
+3399,Dr. Kenessey Albert Kórház-Rendelőintézet
+3400,Kenessey Albert City Hospital and Clinic
+3401,Pikonlinna Hospital
+3402,New York Woman's Hospital
+3403,New York Women's Hospital
+3404,Woman's Hospital New York
+3405,Women's Hospital New York
+3406,Victoria Jubilee Lying-In Hospital
+3407,E-24 Hospital
+3408,Good Sam
+3409,Children’s Hospital St. Paul
+3410,NLSH Bodø
+3411,Hope Hospital
+3412,Boston Shriners Hospital
+3413,RM
+3414,Royal Cancer Hospital
+3415,Cancer Hospital (Free)
+3416,Free Cancer Hospital
+3417,LHCH
+3418,Liverpool Heart & Chest Hospital
+3419,Ospedale
+3420,Presidio ospedaliero Santa Maria del Carmine
+3421,Shanghai Tongji Hospital
+3422,MAZ
+3423,Sanjivani Hospital
+3424,SKAMCH & RC
+3425,Shikshana Prasaraka Samiti’s Dhanvantari Ayurvedia Medical College and Hospital
+3426,Shree O H Nazar Ayurved Mahavidyalaya
+3427,Shree O.H.Nazar Ayurved College & Shree Swami Atmanand Saraswati Ayurvedic Hospital
+3428,SSHRI
+3429,Sujata Birla Memorial Hospital
+3430,Zuleikhabai Valy Md Unani Medical College and Hospital
+3431,Fuyang Traditional Chinese Medicine Hospital
+3432,Zhongshan Hospital of Zhejiang Province
+3433,DR. Bidari’s Ashwini Hospital Ashwini Institute of Child Health And Research Centre
+3434,SR Dental College
+3435,AHRI
+3436,BNCHY
+3437,CEHRI
+3438,KMCH
+3439,"MGM Dental College & Hospital, Kamothe, Navi Mumbai"
+3440,MGM Dental College and Hospital
+3441,"MGM Dental College, Kamothe"
+3442,Mar Augustine Golden Jubilee Hospital
+3443,"K. J. Somaiya Medical College, Hospital & Research Centre"
+3444,"Nair Hospital Dental College, Mumbai"
+3445,IGESI
+3446,Indira Gandhi ESIC Hospital
+3447,Meher Nursing Home
+3448,SR Kalla Hospital
+3449,MVHR
+3450,ONP
+3451,KUIMS
+3452,Hospital of Schlanders
+3453,Hospital of Silandro
+3454,Schlanders Hospital
+3455,Silandro Hospital
+3456,Monkole
+3457,Ospedale Santa Chiara
+3458,Clínica HLA Montpellier
+3459,Clínica Quirón
+3460,Blackburn and East Lancashire Royal Infirmary
+3461,Brockhall Institution
+3462,Jenin Governmental Hospital
+3463,General Hospital Building of Skopje
+3464,Surgery St. Naum Ohridski (new name)
+3465,Workers' Social Insurance Center (former name)
+3466,Marienhaus Klinikum Hetzelstift
+3467,Kalinga Hospital
+3468,The Landmark
+3469,Ramsey Hotel
+3470,Hospital de San Lázaro
+3471,Hospital Real de San Rafael
+3472,San Rafael Royal Hospital for Miners
+3473,Rebecca and John Moores Cancer Center
+3474,HMSJ
+3475,AHMC
+3476,MCDH
+3477,Adventist Mendocino
+3478,Mendocino Coast District Hospital
+3479,Adventist Mendocino Coast
+3480,Prinses Máxima Centrum voor kinderoncologie
+3481,Peoria Hospital
+3482,Hubei Xinhua Hospital
+3483,Chengdu University of Traditional Chinese Medicine Hospital
+3484,Atakent Hospital
+3485,Hospital Lamine Debaghin
+3486,Chongqing Children's Hospital
+3487,Ain Shams University hospital
+3488,Ain Shams University hospitals
+3489,Ain Shams University Hospitals
+3490,Hospital HM Sanchinarro
+3491,HUUFMA
+3492,HUN
+3493,Hospital Universitario Hernando Moncaleano Perdomo
+3494,IUHW
+3495,IUHW ATAMI HOSPITAL
+3496,HULW-UFPB
+3497,Lauro Wanderley University Hospital
+3498,KHUH
+3499,Mae Fah Luang University Medical Center Hospital
+3500,Minya University Hospitals
+3501,UFSC
+3502,San Rafael University Hospital
+3503,"Sixth Affiliated Hospital, Sun Yat-sen University"
+3504,Gastrointestinal and Anal Hospital
+3505,Guangdong Gastrointestinal Hospital
+3506,Zhongshan Six Hospital
+3507,Jiang Zhong Er attached hospital
+3508,UCSF
+3509,Oulu Hospital
+3510,Xuzhou Hospital Affiliated to Jiangsu University
+3511,Xuzhou Third People's Hospital
+3512,TCH
+3513,Victor Babes Hospital
+3514,Wuhan Fourth Hospital
+3515,Zhuzhou City First Hospital
+3516,"""Enrique Schueg Chassin"
+3517,Hospital Oncológico de Santiago de Cuba
+3518,Ospedale Ferdinando Veneziale di Isernia
+3519,Butare Hospital
+3520,CHUB
+3521,Stadtklinik Frankenthal
+3522,"Al-Zakat Hospital, Tulkarm"
+3523,Hospital de Avilés
+3524,Pushkarayurveda
+3525,Busselton Regional Hospital
+3526,Western Regional Hospital.
+3527,HEH
+3528,Hospital Kosice-Saca
+3529,Nemocnica Kosice-Saca
+3530,Arnett-Crockett Clinic
+3531,IU Health Arnett Hospital
+3532,Turkey Hospital
+3533,Queen Sirikit Hospital
+3534,Hospital of Ibn Samim
+3535,Social Welfare Foundation St. John's Society Sakuramachi Hospital
+3536,Maria Ebene
+3537,KUGH
+3538,Hospital of Tichilești
+3539,Tichilești Hospital
+3540,UPMC Passavant – McCandless
+3541,Domenico Cotugno Hospital
+3542,Ospedale Domenico Cotugno
+3543,"El Hospital Militar ""Dr. Alejandro Dávila Bolaños"""
+3544,Hospital Militar Escuela Dr. Alejandro Dávila Bolaños
+3545,New Military Hospital
+3546,Hua-Lien Hospital
+3547,new national hospital of Saint Lucia
+3548,CMC
+3549,HNO
+3550,Hospital Nobo Otrobanda
+3551,Corning Hospital
+3552,MSJMC
+3553,Republic of Nauru Hospital
+3554,RON Hospital
+3555,Million Cato Memorial Hospital
+3556,Clinical Center of Montenegro Podgorica
+3557,PBMC
+3558,Troy Hospital
+3559,Troy Community Hospital
+3560,Guthrie Towanda Memorial Hospital
+3561,Mills Community Hospital
+3562,Mills Maternity and Convalescent Home
+3563,Cortland County Hospital
+3564,Cortland Hospital
+3565,Cortland Medical Center
+3566,Cortland Memorial Hospital
+3567,Cortland Regional Medical Center
+3568,Hospital de Caridad de San Salvador
+3569,BARE
+3570,Baycrest Academy for Research and Education
+3571,Mersin City Hospital
+3572,Tropicana Medical Centre
+3573,Hospital 9 d'Octubre
+3574,"Hospital de la Cruz Roja (Córdoba, Spain)"
+3575,Hospital de la Cruz Roja Córdoba
+3576,Hospital General de La Palma
+3577,Bolnica Vukovar
+3578,Nacionalna memorijalna bolnica Vukovar
+3579,Opća bolnica Vukovar
+3580,Vukovar Hospital
+3581,Vukovarska bolnica
+3582,Vukovarska opća bolnica
+3583,University Hospital of Obstetrics and Gynaecology
+3584,Jenin Hospital
+3585,Tubas Hospital
+3586,Tubas Turkish Hospital
+3587,Qalqilia Governmental Hospital
+3588,Qalqilia Hospital
+3589,Jesenicka Nemocnice
+3590,Ariano Irpino Hospital
+3591,Frangipane Hospital
+3592,Our Shared Purpose
+3593,St Andrews Hospital
+3594,psychoneurologic dispensary
+3595,Hospital Teodoro Maldonado Carbo
+3596,Guangdong Provincial Work Injury and Rehabilitation Hospital
+3597,Guangdong Provincial Work Injury Rehabilitation Center
+3598,Nankai University Stomatological Hospital
+3599,CDSCHC
+3600,NRLC
+3601,Oguchi Hospital
+3602,Ōguchi Hospital
+3603,Hospital General Penitenciari
+3604,Kalevankatu 48
+3605,Lönnrotinkatu 37
+3606,Laivastokatu 22
+3607,Ponghwa Clinic
+3608,Ponghwa Clinic and Hospital
+3609,HJRA
+3610,Klinikum der Universität München
+3611,LMU Hospital
+3612,University Hospital München
+3613,Phelps Hospital Center
+3614,Phelps Memorial
+3615,Phelps Memorial Hospital
+3616,Phelps Memorial Hospital Center
+3617,UGMC
+3618,Jasper Community Hospital
+3619,RKU
+3620,UHMCBK
+3621,Eye Hospital Ljubljana
+3622,Očesna klinika
+3623,Očesna klinika Ljubljana
+3624,Očesna klinika UKC Ljubljana
+3625,Očesna klinika UKCL
+3626,Očesna klinika Univerzitetnega kliničnega centra Ljubljana
+3627,"Očesna klinika, Ljubljana"
+3628,"Očesna klinika, Univerzitetni klinični center Ljubljana"
+3629,The State Clinical Hospital
+3630,University Clinical Hospital in Białystok
+3631,UMBAL Sveti Georgi
+3632,"University Multiprofile Hospital for Active Treatment ""Dr. Georgi Stranski"""
+3633,Parma Community General Hospital
+3634,Parma Hospital
+3635,UH Parma Medical Center
+3636,UH Sharon Health Center
+3637,University of New Mexico Children's Hospital
+3638,CHIREC
+3639,Fundación Cardioinfantil - Instituto de Cardiología
+3640,Dr. Thakorbhai V. Patel Eye Institute
+3641,"Chongqing Obstetrics and Gynecology Hospital, Chongqing Institute of Reproductive and Genetics"
+3642,Institute of Ophthalmology FAP Conde de Valenciana
+3643,Institute of Ophthalmology Foundation Conde de Valenciana Private Assistance
+3644,Sarajevo Gureba Hospital
+3645,Comprehensive Cancer Center
+3646,Rogel Cancer Center
+3647,U-M Comprehensive Cancer Center
+3648,German Hospital of Chicago
+3649,Lincoln Park Hospital
+3650,Iran INI
+3651,Kale-Tagundaing Station Hospital
+3652,Khale - Tagundaing Station Hospital
+3653,PJSC
+3654,PMMPMHAMB Hospital
+3655,Pengiran Isteri Hajah Mariam Hospital
+3656,Elisha Hospital
+3657,Gleneagles JPMC Cardiac Centre
+3658,PHC
+3659,Lebanese Hospital Geitaoui - UMC
+3660,Lebanese Hospital Geitaoui-University Medical Center
+3661,Our Lady of Meritxell Hospital
+3662,WIHCC
+3663,Winslow IHS
+3664,Hedwig und Max Pinkus Stift
+3665,"Hospital in Prudnik, 64 Piastowska Street"
+3666,Prudnickie Centrum Medyczne
+3667,Bath Memorial Hospital
+3668,Raaseporin sairaala
+3669,Raseborgs sjukhus
+3670,Hospital d'Olot
+3671,Clínica del Vallès
+3672,Hospital de Sant Pere de Ribes
+3673,Hospital Residència Sant Camil - Consorci Sanitari del Garraf
+3674,Médipôle Saint-Roch polyclinic
+3675,Supervaltech clinic
+3676,René Favaloro Hospital
+3677,Alberto Balestrini Hospital
+3678,Simplemente Evita Hospital
+3679,Navarra University Hospital
+3680,Centre hospitalier de Limoux-Quillan
+3681,hospital of Quillan
+3682,Ascension St. Vincent Fishers Hospital
+3683,St. Vincent's Fishers
+3684,Community Health Systems - The Orthopedic Hospital
+3685,The Orthopedic Hospital
+3686,Indiana University Health Blackford Hospital
+3687,Goshen General Hospital
+3688,Michiana Behavioral Health
+3689,St. Vincent Randolph Hospital
+3690,St. Vincent Clay Hospital
+3691,Unity Physician's Hospital
+3692,Saint Joseph Health Mishawaka Medical Center
+3693,Saint Joseph Health System - Mishawaka Medical Center
+3694,Assurance Psychiatric Hospital
+3695,Regency Northwest Indiana - Porter County
+3696,Indiana University Health Tipton Hospital
+3697,St. Vincent Anderson Regional Hospital
+3698,Hancock Health
+3699,IU West Hospital
+3700,Community Health Systems - Bluffton Regional Medical Center
+3701,Henry County Hospital-New Castle
+3702,Henry County Memorial Hospital
+3703,Methodist Hospitals Southlake
+3704,Bryn Beryl Hospital
+3705,Tywyn & District War Memorial Hospital
+3706,Rahway Hospital
+3707,Rahway Memorial Hospital
+3708,High Specialty Medical Unit Pediatric Hospital «Doctor Silvestre Frenk Freund»
+3709,Central Blood Bank
+3710,Ceylan Hospital
+3711,Princeton Medical Center
+3712,Princeton Plainsboro hospital
+3713,VA Hospital
+3714,Dalin Tzu Chi General Hospital
+3715,Natchitoches Hospital
+3716,Natchitoches Parish Hospital
+3717,NRMC
+3718,Keumkang Asan Hospital
+3719,Kumkang Asan Hospital
+3720,Yeongdeok Asan Hospital for recuperation
+3721,Roberval Hospital
+3722,Klinikum Wolfenbüttel
+3723,Jericho Governmental Hospital
+3724,Jericho New Hospital
+3725,City Clinical Hospital No. 67
+3726,L. A. Vorohobov City Clinical Hospital No. 67 MHD
+3727,Vorohobov’s hospital
+3728,Sichon Hospital
+3729,Antigo Hospital Português e Jardins
+3730,Convento da Sagrada Família
+3731,Hospital Sagrada Família
+3732,442nd Military Clinical Hospital
+3733,hôpital de la Garde consulaire
+3734,hôpital des Gardes-Françaises
+3735,hôpital du Gros-Caillou
+3736,Marcio Cunha Hospital
+3737,NICN
+3738,National Institute of Clinical Neurosciences
+3739,OITI
+3740,Országos Idegsebészeti Tudományos Intézet
+3741,Hospital Juan Grande
+3742,Sanatorio de Santa Rosalía y Beato Juan Grande
+3743,Clínica Médico-Quirúrgica Santa Mª del Puerto
+3744,La Linea Hospital
+3745,VDM
+3746,Hospital Virgen del Mar
+3747,HUVDM
+3748,HUVM
+3749,HVDM
+3750,Sanitas Virgen del Mar University Hospital
+3751,HC Marbella
+3752,Doctor Negrín University Hospital
+3753,Hospital Universitario de Gran Canaria Doctor Negrin
+3754,Hospital de La Gomera
+3755,Hospital General de La Gomera
+3756,Hospital Recoletas Segovia Ntra. Sra. de la Misericordia
+3757,Auxologico Capitanio
+3758,Calpulalpan General Hospital
+3759,Tzompantepec
+3760,Hospital Rovirosa
+3761,Chetumal General Hospital
+3762,Principality Stadium field hospital
+3763,Bravis Ziekenhuis (Bergen op Zoom)
+3764,Bravis Ziekenhuis BOZ
+3765,Casa di Cura La Madonnina
+3766,Clinica Madonnina
+3767,Palazzo Madonnina
+3768,Hanga Roa Hospital
+3769,Medical Center en Grand Riverside Hotel
+3770,Royal Care Residence Zorghotel
+3771,Deva County Hospital
+3772,Deva Emergency Hospital
+3773,Winslow Indian Health Care Center
+3774,Ararat Public Hospital
+3775,East Grampians Health Service (Ararat)
+3776,hôpital des Tournelles
+3777,Splošna bolnišnica Murska Sobota
+3778,Splošna bolnišnica Jesenice
+3779,602nd General Hospital
+3780,Campo de Mayo Military Hospital Cirujano Primero Dr. Juan Madera
+3781,Selebi Phikwe Government Hospital
+3782,Hamilton Insane Asylum
+3783,Taylor County Hospital
+3784,Friendship Hospital
+3785,Viet Xo Hospital
+3786,Vietnam – Soviet Friendship Hospital
+3787,Ptuj Dr Jože Potrč General Hospital
+3788,Splošna bolnišnica dr. Jožeta Potrča Ptuj
+3789,Splošna bolnišnica Novo mesto
+3790,Splošna bolnišnica Izola
+3791,Kirurška klinika Ljubljana
+3792,Kirurška klinika UKC Ljubljana
+3793,Kirurška klinika UKCL
+3794,Kirurška klinika Univerzitetnega kliničnega centra Ljubljana
+3795,"Kirurška klinika, Ljubljana"
+3796,"Kirurška klinika, Univerzitetni klinični center Ljubljana"
+3797,Interna klinika Ljubljana
+3798,Interna klinika UKC Ljubljana
+3799,Interna klinika UKCL
+3800,Interna klinika Univerzitetnega kliničnega centra Ljubljana
+3801,"Interna klinika, Ljubljana"
+3802,"Interna klinika, Univerzitetni klinični center Ljubljana"
+3803,Nevrološka klinika Ljubljana
+3804,Nevrološka klinika UKC Ljubljana
+3805,Nevrološka klinika UKCL
+3806,Nevrološka klinika Univerzitetnega kliničnega centra Ljubljana
+3807,"Nevrološka klinika, Ljubljana"
+3808,"Nevrološka klinika, Univerzitetni klinični center Ljubljana"
+3809,Stomatološka klinika Ljubljana
+3810,Stomatološka klinika UKC Ljubljana
+3811,Stomatološka klinika UKCL
+3812,Stomatološka klinika Univerzitetnega kliničnega centra Ljubljana
+3813,"Stomatološka klinika, Ljubljana"
+3814,"Stomatološka klinika, Univerzitetni klinični center Ljubljana"
+3815,Queen Geraldine University Hospital for Obstetrics and Gynaecology
+3816,Queen Geraldine University Hospital of Obstetrics and Gynaecology
+3817,University Hospital for Obstetrics and Gynaecology
+3818,Queen Geraldine Maternity Hospital
+3819,Castelo Branco Hospital
+3820,Hospital de Castelo Branco
+3821,Hospital Nova
+3822,Kistarcsai Flór Ferenc Kórház
+3823,Universitätsklinik Marburg
+3824,Leipzig Universitätsklinik
+3825,Inverness District Asylum
+3826,Northern Counties District Lunatic Asylum
+3827,Krankenhaus Zell am See
+3828,Miskolc Semmelweis Hospital and University Hospital
+3829,Semmelweis Hospital
+3830,Psychiatrisch centrum Sleidinge
+3831,sanatoriums in Ghana
+3832,Maristan of Sultan al-Mansur Qalawun
+3833,Howard Hospital and Infirmary for Incurables
+3834,Dermatovenerološka klinika Ljubljana
+3835,Dermatovenerološka klinika UKC Ljubljana
+3836,Dermatovenerološka klinika UKCL
+3837,Dermatovenerološka klinika Univerzitetnega kliničnega centra Ljubljana
+3838,"Dermatovenerološka klinika, Ljubljana"
+3839,"Dermatovenerološka klinika, Univerzitetni klinični center Ljubljana"
+3840,Klinika za infekcijske bolezni in vročinska stanja Ljubljana
+3841,Klinika za infekcijske bolezni in vročinska stanja UKC Ljubljana
+3842,Klinika za infekcijske bolezni in vročinska stanja UKCL
+3843,Klinika za infekcijske bolezni in vročinska stanja Univerzitetnega kliničnega centra Ljubljana
+3844,"Klinika za infekcijske bolezni in vročinska stanja, Ljubljana"
+3845,"Klinika za infekcijske bolezni in vročinska stanja, Univerzitetni klinični center Ljubljana"
+3846,Klinika za otorinolaringologijo in cervikofacialno kirurgijo Ljubljana
+3847,Klinika za otorinolaringologijo in cervikofacialno kirurgijo UKC Ljubljana
+3848,Klinika za otorinolaringologijo in cervikofacialno kirurgijo UKCL
+3849,Klinika za otorinolaringologijo in cervikofacialno kirurgijo Univerzitetnega kliničnega centra Ljubljana
+3850,"Klinika za otorinolaringologijo in cervikofacialno kirurgijo, Ljubljana"
+3851,"Klinika za otorinolaringologijo in cervikofacialno kirurgijo, Univerzitetni klinični center Ljubljana"
+3852,Ortopedska klinika Ljubljana
+3853,Ortopedska klinika UKC Ljubljana
+3854,Ortopedska klinika UKCL
+3855,Ortopedska klinika Univerzitetnega kliničnega centra Ljubljana
+3856,"Ortopedska klinika, Ljubljana"
+3857,"Ortopedska klinika, Univerzitetni klinični center Ljubljana"
+3858,Klinika za nuklearno medicino Ljubljana
+3859,Klinika za nuklearno medicino UKC Ljubljana
+3860,Klinika za nuklearno medicino UKCL
+3861,Klinika za nuklearno medicino Univerzitetnega kliničnega centra Ljubljana
+3862,"Klinika za nuklearno medicino, Ljubljana"
+3863,"Klinika za nuklearno medicino, Univerzitetni klinični center Ljubljana"
+3864,New York United Hospital Medical Center
+3865,"United Hospital, Port Chester"
+3866,Baekam Mental Hospital
+3867,Chukryeong Mental Hospital
+3868,Goyang Mental Hospital
+3869,GHICL
+3870,Cardiovascular Institute of Rosario
+3871,IMP
+3872,HGZMF 1 CD. VÍCTORIA
+3873,MIDAS
+3874,THOCC
+3875,Edificio de Parque Nacional
+3876,Hospital De Puerto Iguazú
+3877,CCMR
+3878,Ayesha Memorial Hospital
+3879,Aysha Memorial Hospital
+3880,Universal Cardiac Hospital
+3881,Universal Medical College
+3882,UMCH
+3883,"Universal Hospital, Dhaka"
+3884,Universal Medical College and Hospital Ltd.
+3885,"Universal Medical College and Hospital, Mohakhali, Dhaka"
+3886,Igreja da Misericórdia
+3887,Santa Casa da Misericórdia
+3888,hospital of Bourg-en-Bresse
+3889,Alan Blyth Hospital
+3890,Brewelskloof TB Hospital
+3891,Ambia Hospital
+3892,Barisal Sadar Hospital
+3893,"Rahat Anwar Hospital, Barishal"
+3894,South Sarasota County Memorial Hospital
+3895,Venice Memorial Hospital
+3896,Venice Regional Bayfront Health
+3897,Mankweng Hospital
+3898,Nemocnice Novy Jicin
+3899,Nemocnice Nový Jičín a.s.
+3900,Hospital Jihlava
+3901,Středomoravská nemocniční
+3902,Středomoravská nemocniční a.s.
+3903,Stredomoravska nemocnicni as
+3904,Nemocnice ve Frydku-Mistku
+3905,"Oblastní nemocnice Příbram, a.s."
+3906,Nemocnice Tabor
+3907,"Nemocnice Tábor, a.s."
+3908,Nemocnice Trinec
+3909,"Nemocnice Nové Město na Moravě, příspěvková organizace"
+3910,Oblastní nemocnice Jičín a.s.
+3911,Nemocnice Šumperk a.s.
+3912,Sumperska nemocnice as
+3913,Oblastní nemocnice Náchod a.s.
+3914,Uherskohradistska nemocnice
+3915,Uherskohradišťská nemocnice a.s.
+3916,Klaudianova Nemocnice
+3917,"Oblastní nemocnice Mladá Boleslav, a.s., nemocnice Středočeského kraje"
+3918,Nemocnice
+3919,"Nemocnice s poliklinikou Karviná-Ráj, příspěvková organizace"
+3920,People Health Center
+3921,People Health Centre
+3922,Hospital of the Frades Menores Capuchinho
+3923,Dar el Beida Palace
+3924,Nemocnice Vsetín
+3925,"Všeobecná veřejná okresní nemocnice (Slaný, Česko)"
+3926,Nemocnice Valašské Meziříčí a.s.
+3927,Nemocnice Rudolfa a Stefanie Benesov
+3928,"Nemocnice Rudolfa a Stefanie Benešov, a.s., nemocnice Středočeského kraje"
+3929,"Nemocnice s poliklinikou Havířov, příspěvková organizace"
+3930,"Nemocnice Český Krumlov, a.s."
+3931,Jubilejní všeobecná veřejná nemocnice císaře Františka Josefa I.
+3932,Kroměřížská nemocnice
+3933,Veřejná nemocnice
+3934,Všeobecná veřejná nemocnice
+3935,Rehabilitacni ustav Kladruby
+3936,Nemocnice Pelhrimov
+3937,"Nemocnice Pelhřimov, příspěvková organizace"
+3938,Nemocnice TGM Hodonin
+3939,Psychiatricka lecebna Kosmonosy
+3940,Mestska nemocnice v Litomericich
+3941,Nemocnice Strakonice
+3942,Strakonice Hospital
+3943,Psychiatricka lecebna Sternberk
+3944,NCI
+3945,Spital Clinic de Urgenţă „Prof. Dr. Octavian Fodor
+3946,NINS
+3947,NHFH&RI
+3948,house of U. D. Chubarova
+3949,City Hospital No. 5
+3950,KGBUU Regional Clinical Hospital
+3951,OGKBU SokB
+3952,Smolensk Regional Clinical Hospital
+3953,Regional Children's Clinical Hospital No. 1
+3954,"St. Petersburg State Budgetary Healthcare Institution ""City Hospital No. 26"""
+3955,"SPb GBUZ ""City Polyclinic №106"""
+3956,ICDC
+3957,St. Petersburg State Budgetary Healthcare Institution Children's polyclinic № 45
+3958,City Clinical Hospital named V.M.Buyanova
+3959,"State Autonomous Healthcare Institution ""Republican Clinical Hospital of the Ministry of Health of the Republic of Tatarstan"""
+3960,Vinmec Times City International Hospital
+3961,"Clinical Neuroscience Research Association, Inc"
+3962,TOCA
+3963,404 Military Hospital
+3964,Golden Isles Hospital
+3965,CM Chungmu Hospital
+3966,CHA
+3967,BAH
+3968,North Texas hospital
+3969,CCT
+3970,GC
+3971,Gastrobese Clinic
+3972,CARE-ID
+3973,AOC
+3974,CIC Grenoble
+3975,CIC-IT
+3976,CPMI
+3977,DCLP
+3978,Deyang Third People's Hospital
+3979,Ephrata Community Hospital
+3980,DHR
+3981,Fujian Fuzhou TB Hospital
+3982,Fairview Maple Grove Medical Center
+3983,HCP
+3984,GGC
+3985,El Hospital El Cruce Alta Complejidad en Red
+3986,HEC
+3987,AHN Forbes Hospital
+3988,Foshan Hospital of Traditional Chinese Medicine
+3989,Ruikang Affiliated Hospital of Guangxi University of Chinese Medicine
+3990,HOB
+3991,Passo Fundo Orthopedic Hospital
+3992,PFOH
+3993,HRAE
+3994,HRPA
+3995,HSJA
+3996,RMH
+3997,Margaret R. Pardee Memorial Hospital
+3998,Sant'Ambrogio Clinical Institute
+3999,CSM Hospital Ozaukee
+4000,Foshan Branch of Guangdong Provincial Maternal and Child Health Care Hospital
+4001,Foshan MCH
+4002,L+M Waterford Cancer Care Center
+4003,Lewistown Hospital
+4004,Geisinger-Lewistown Hospital
+4005,FMH
+4006,NWCC
+4007,MFC
+4008,Norton Suburban Hospital
+4009,RMMSC
+4010,Rocky Mountain MS Clinic
+4011,Brick Hospital
+4012,Ocean University Medical Center
+4013,Rumah Sakit dr. Saiful Anwar
+4014,PCI
+4015,Fukuoka Mirai Hospital
+4016,Kyushu Clinical Pharmacology Research Clinic
+4017,Sugioka Memorial Hospital Clinical Research Center
+4018,Pocono Medical Center
+4019,PCM
+4020,"ALMEDA, a.s. Nemocnice Neratovice"
+4021,Lužická nemocnice a poliklinika
+4022,Domazlicka nemocnice
+4023,Nemocnice Valtice sro
+4024,Karvinská hornická nemocnice
+4025,Nemocnice Boskovice sro
+4026,MEDIPONT sro
+4027,Ban Lamung Hospital
+4028,Bang Lamung District Hospital
+4029,Cottage Hospital
+4030,General hospital Villach
+4031,Saint-Vincent House
+4032,HAJ
+4033,CHM
+4034,SCJUPBT
+4035,Spitalul Clinic Județean de Urgență Timișoara
+4036,Dubbo Base Hospital
+4037,St.-Josef-Krankenhaus Haan
+4038,Shenyang Brain Hospital
+4039,HMRC
+4040,KGH
+4041,Cement Hospital
+4042,NEH
+4043,BKZ
+4044,Psychiatricka Lecebna Bohnice
+4045,Hospital of Moulay Ismaïl|Hospital of Moulay Ismail
+4046,Lekbibat Hospital
+4047,Prédio Central da Santa Casa de Misericórdia
+4048,Santa Casa de Misericórdia of Santo Amaro
+4049,Repton Hall
+4050,Brentry House
+4051,The Christie Hospital
+4052,Northern State Hospital for the Criminally Insane
+4053,AIIMS Nagpur
+4054,All India Institute of Medical Sciences Nagpur
+4055,Comprehensive Rehabilitation Services Uganda
+4056,Hospital of Louis hotel
+4057,"Scarborough General Hospital, Tobago"
+4058,Diphu Medical College and Hospital
+4059,Chandler Hospital
+4060,Norwegian American Hospital
+4061,Jersey Lunatic Asylum
+4062,Northern Ohio Lunatic Asylum
+4063,University of Berlin Surgical Hospital on Ziegelstreet
+4064,University Surgical Clinic Ziegelstrasse
+4065,Proton Beam Center
+4066,ULHG
+4067,Scarborough Grace Hospital
+4068,"Scarborough Health Network, Birchmount Hospital"
+4069,Burntwood Asylum
+4070,Burntwood Hospital
+4071,Second Staffordshire County Asylum
+4072,"United Hospital Limited, Dhaka"
+4073,Winwick Asylum
+4074,Winwick Hall
+4075,Winwick Lunatic Asylum
+4076,Winwick Park Asylum
+4077,Winwick Park Hospital
+4078,St. Luke's Health System
+4079,"St. Luke's Health System, Boise, Idaho"
+4080,AIIMS Raebareli
+4081,"All India Institute of Medical Sciences (AIIMS), Raebareli"
+4082,Hospital Amadora-Sintra
+4083,Hospital Fernando Fonseca
+4084,Indonesian Hospital in Gaza
+4085,"Medicare Clinic, Hospital and Advanced Diagnostic Center"
+4086,Medicover Hospital
+4087,Tampere Infectious Disease Hospital
+4088,Varkaus health centre and hospital
+4089,Nihar Nagar hospital
+4090,All India Institute of Medical Sciences Madurai
+4091,Amir al-Momenin Hospital (Rasht)
+4092,Belle Vue Hospital
+4093,Tembisa Hospital
+4094,Hospital General de Agudos Dr. Abel Zubizarreta
+4095,Hospital Álvarez
+4096,Hospital de Agudos Teodoro Álvarez
+4097,RGD
+4098,Regionale Gezondheids Dienst
+4099,Hospital of Dobele and their neibourhood
+4100,East Orange General
+4101,Hopital du Suroit
+4102,Chikumasou Hospital
+4103,Tikumaso Hospital
+4104,Konan Hospital
+4105,Saint Mary's Hospital Taitung
+4106,Hospital Nossa Senhora (Barretos)
+4107,Military Hospital
+4108,Military Hospital at Petrovaradin
+4109,Novi Sad Military Hospital
+4110,Petrovaradin Military Hospital
+4111,Cho Quan Hospital
+4112,Municipality Hospital
+4113,hospital provincial
+4114,Houston Methodist San Jacinto Hospital
+4115,San Jacinto Memorial Hospital
+4116,Budai Irgalmasrendi Kórház
+4117,Royal Irgalmasrendi Hospital
+4118,Comodoro Rivadavia Military Hospital
+4119,H Mil Rgn Comodoro Rivadavia
+4120,Saint Clair Hospital
+4121,Saint Clair Memorial Hospital
+4122,Bundoora Convalescent Farm
+4123,Bundoora Homestead
+4124,Bundoora Homestead Art Centre
+4125,Bundoora Repatriation Hospital
+4126,"Bundoora Repatriation Mental Hospital ""B"""
+4127,"Repatriation Mental Hospital, Bundoora"
+4128,Former Red Cross Rest House
+4129,Dhelkaya Health - Maldon Campus
+4130,Hospital de Bragança
+4131,Igreja da Misericórdia de Freixo de Espada à Cinta
+4132,Hospital de Viana do Castelo
+4133,Hospital Distrital de Viana do Castelo
+4134,Viana do Castelo Hospital
+4135,Imperial Hospital
+4136,Hospital Geral
+4137,Hospital dos Covões
+4138,Hospital Geral dos Covões
+4139,Hospital Sanatório da Colónia Portuguesa do Brasil
+4140,Sydney Medically Supervised Injecting Centre
+4141,Uniting MSIC
+4142,PRONATAL s.r.o.
+4143,INMED sro
+4144,Bellshill Hospital
+4145,Hassan II hospital of Ben Slimane
+4146,Hospital of Errazi
+4147,Hospital of Berrchid
+4148,Hospital of Hassan II (Khouribga)
+4149,Hospital of Oued Zem
+4150,Hospital of Bejaad
+4151,Hospital of Ben Ahmed
+4152,Hospital of Mohamed V (El Jadida)
+4153,Hospital of Azemmour
+4154,Hospital of Mohamed V (Safi)
+4155,Hospital of Zemamra
+4156,Hospital of Lalla Hasna
+4157,Hospital of Al Idrissi
+4158,Hospital of Zoubir Skirej (Souk Larbaa)
+4159,Hospital of Abou Kacem Zahraoui
+4160,Hospital of Sidi Kacem
+4161,Hospital of Sidi Slimane
+4162,Halloran Hospital
+4163,cts Sankt Rochus Kliniken Bad Schönborn
+4164,Santa Casa da Misericórdia (Manaus)
+4165,Margaret Hague Hospital
+4166,Indian River Hospital
+4167,L'Ospedale San Camillo
+4168,St. Camillo Hospital Penghu
+4169,Salzkammergut-Klinikum
+4170,Noginsk. Hospital number 2
+4171,"Semmelweis University, Department of Urology"
+4172,Mount Isa Hospital
+4173,Domadgee Rural Hospital
+4174,Quilpie Multipurpose Health Service
+4175,Kununurra District Hospital
+4176,Onslow District Hospital
+4177,United Hospitals of Saint Stephen and Saint Ladislaus
+4178,United Saint Stephen and Saint Ladislaus Hospital-Clinic
+4179,Unified Saint István and Saint László Hospital and Outpatient Clinic of the Municipality of Budapest
+4180,Unified Saint Stephen and Saint Ladislaus Hospital and Outpatient Clinic of the Municipality of Budapest
+4181,Szent István Hospital
+4182,Szent László Hospital
+4183,Stefan Cherkezov hospital
+4184,Saint Gregory the Illuminator hospital
+4185,Saint Gregory the Illuminator Medical Center
+4186,Medical Park Tarsus Hospital
+4187,International Evangelical Hospital in Genoa
+4188,Edinburgh Dental Dispensary
+4189,Salus building
+4190,Stirling Community Hospital
+4191,Collinsville Multi Purpose Health Service
+4192,Burton General Hospital
+4193,Burton-on-Trent General Infirmary
+4194,Burton-upon-Trent Infirmary
+4195,Lock Hospital
+4196,SMC
+4197,Socorro Hospital
+4198,Universitas Hospital
+4199,Boitumelo Regional Hospital
+4200,Bongani Hospital (Goldfields)
+4201,Bongani Regional Hospital
+4202,Dihlabeng Hospital (Bethlehem)
+4203,Dihlabeng Regional Hospital
+4204,Mofumahadi Manapo Mopeli Regional Hospital
+4205,Pelonomi Regional Hospital
+4206,Clinica 76
+4207,Clinica 68
+4208,Hospital Geral São Mateus
+4209,Ospedale Maggiore della Carità
+4210,Ospedale Maggiore della Carità di Novara
+4211,Ospedale Maggiore di Novara
+4212,Inova Mt. Vernon Hospital
+4213,Vryburg Hospital
+4214,Mafikeng/Bophelong Hospital Complex
+4215,Job Shimankana Tabane Provincial Hospital
+4216,Rustenburg Hospital
+4217,Zeerust District Hospital
+4218,The Bank of Ghana Hospital
+4219,Zebediela Government Hospital
+4220,Rumah sakit UNAND
+4221,Universitas Andalas Hospital
+4222,Busan Adventist Hospital
+4223,Järve Unit of the East Tallinn Central Hospital
+4224,Seran Hospital
+4225,"Nonthavej, NTV"
+4226,Si Sangwon Hospital
+4227,Si Sangwon Sukhothai Hospital
+4228,Hospital of Jurmala
+4229,Jurmala hospital
+4230,Hospital of Madona
+4231,Woori Hostpital (Pocheon)
+4232,IlSim Foundation Pocheon Woori hospital
+4233,Harapan Kita Hospital
+4234,Kuwait Bangladesh Friendship Hospital
+4235,Kuwait Bangladesh Hospital
+4236,Kuwait Bangladesh Maitree Hospital
+4237,Isawa Kyoritsu hospital
+4238,Oncological Institute Prof. Dr. Ion Chiricuţă Cluj-Napoca
+4239,Childrens Hospital and Center for Reconstructive Surgery
+4240,Kagoshima Seikyo Hospital
+4241,Hospital General De Agudos Donacion Francisco Santojanni
+4242,Agadez Regional Public Hospital
+4243,Centre Hospitalier Régional d'Agadez
+4244,CHR Agadez
+4245,Marlborough House
+4246,Hospital Natales
+4247,CFFH
+4248,Cardoso Fontes Hospital
+4249,HFCF
+4250,laboratory
+4251,emergency room
+4252,wellness center
+4253,Iwate Prefectural Iwai Hospital
+4254,Daugavpils Regional Hospital
+4255,Saiseikai Yamaguchi Hospital
+4256,"Dajia Lee's General Hospital, Lee’s Medical Corporation"
+4257,Lee’s Medical Corporation Dajia Lee’s General Hospital
+4258,Shahid Dastgheib Hospital
+4259,Jamaica Hospital
+4260,St. Bernard's Medical Center
+4261,St. Bernards Hospital
+4262,St. Bernards Regional Medical Center
+4263,WAKZ
+4264,NFRMC
+4265,Espacio V Centenario - Antigua Facultad de Medicina
+4266,HJKO
+4267,Chapel of San Bartolome
+4268,Chapel of San Bartolomé
+4269,Hospital del Cardenal Salazar
+4270,Mater Olbia
+4271,"Central Police Hospital, Daka"
+4272,Rajarbag Central Police Hospital
+4273,Rajarbagh Police Line Hospital
+4274,Başakşehir City Hospital
+4275,Columbus Regional Hospital
+4276,Piedmont Columbus Regional
+4277,Bukavu Hospital
+4278,Sycamore Hospital
+4279,Chaves Hospital
+4280,Hospital de Chaves
+4281,Bellevue Woman's Center
+4282,Bellevue Woman's Hospital
+4283,ZGT Almelo
+4284,ZGT Hengelo
+4285,Adrz
+4286,Admiraal De Ruyter Hospital (Goes)
+4287,Admiral de Ruyter Hospital Goes
+4288,Rijnlandziekenhuis Alphen aan den Rijn
+4289,WFG
+4290,Westfriesgasthuis
+4291,Waterlandziekenhuis
+4292,ziekenhuis Hilversum
+4293,Dolgellau & Barmouth District Hospital
+4294,Dolgellau & Barmouth District Hospital building
+4295,"Dolgellau & Barmouth District Hospital, Hospital Drive"
+4296,Dolgellau & Barmouth Hospital
+4297,Dolgellau and Barmouth District Hospital
+4298,ziekenhuis Zevenaar
+4299,Ziekenhuis Arnhem
+4300,TweeSteden Ziekenhuis Waalwijk
+4301,Mongolor Building
+4302,NYC Health + Hospitals/North Central Bronx
+4303,Sancaktepe Emergency Hospital
+4304,Kensington Hospital for Women
+4305,Kensington Women's Hospital
+4306,MPMC
+4307,Suratthani Hospital
+4308,Beebe Hospital
+4309,St. Antonius locatie Woerden
+4310,SJG Weert
+4311,Oberlin clinic
+4312,hospital Westbrandenburg - Potsdam
+4313,Beatrixziekenhuis Gorinchem
+4314,KUNO Clinic St. Hedwig
+4315,Ziekenhuis Nieuwegein
+4316,SInt Antonius Utrecht
+4317,The Mater
+4318,Kedah Medical Center
+4319,Stonewall Jackson Hospital
+4320,Mon Health Stonewall Jackson Memorial Hospital
+4321,RSUD Datu Sanggul
+4322,RSUD Datu Sanggul Rantau
+4323,Northwestern Medicine Prentice Women's Hospital
+4324,Brandenburgklinik Berlin-Brandenburg
+4325,Madou Sin-Lau Hosptial
+4326,Madou Sinla Hosptial
+4327,Matou Sinlau Hospital
+4328,SGH
+4329,J.B. Roy State Ayurvedic Medical College and Hospital
+4330,Ashtanga Ayurveda Vidyalaya
+4331,Jamini Bhushan Ashtanga Ayurveda Vidyalaya
+4332,H.P.R.C.
+4333,Isala ziekenhuis
+4334,"Amphia Ziekenhuis, locatie Langendijk"
+4335,Roseland Hospital
+4336,Blenheim Hospital
+4337,Zurbrugg Hospital
+4338,Jyoban Hospital of Tokiwa Foundation
+4339,ISTH
+4340,Otibhor Okhae Teaching Hospital
+4341,Xiangshan County First People's Hospital
+4342,Bragança Hospital
+4343,Military Emergency Clinical Hospital „Dr. Ştefan Odobleja ”Craiova
+4344,Klinikum Nürnberg Süd
+4345,An Bình Hospital
+4346,Somdej Phra Chao Taksin Maharat Hospital
+4347,Kofu Kyoritsu hospital
+4348,Saint Francis Community Health Center
+4349,RSUD KRT. Setjonegoro Wonosobo
+4350,malwa hospital
+4351,malwa ortho
+4352,muktsar
+4353,muktsar hospital
+4354,ortho
+4355,ortho hospital
+4356,ortho muktsar
+4357,UCTH
+4358,Ustav Chirurgie Ruky a Plasticke Chirurgie
+4359,Vojensky rehabilitacni ustav Slapy
+4360,State Asylum for the Chronic Insane
+4361,Masarykova nemocnice Rakovník
+4362,Psychiatrická nemocnice Brno
+4363,Maria Theresia-Frauen-Hospital
+4364,Maria-Theresien-Frauen-Hospital
+4365,KH. Daud Arif Public Hospital
+4366,RSU Islam Madinah Kasembon
+4367,"Prof. Dr. Margono Soekarjo Regional General Hospital, Purwokerto"
+4368,Hospital de Nuestra Señora de los Ángeles
+4369,"Hospital Noble, Málaga"
+4370,Hospital de los Venerables
+4371,Almadén de la Plata Town Hall
+4372,Centro Regional de Enfermedades Autoinmunes y Reumáticas
+4373,centre hospitalier départemental stell
+4374,Hôpital Stell
+4375,Franciscan St James Health - Olympia Fields
+4376,Franciscan St. James Health - Olympia Fields
+4377,Hospital Amparo de Maria
+4378,Centro de Salud
+4379,Taihoku Tetsudo Byōin
+4380,Camogli Healthcare Centre
+4381,MediPlex Sejong Hospital
+4382,Mercy Medical Center Aurora
+4383,Japan Community Health care Organization Uwajima Hospital
+4384,T.G.H
+4385,University of Washington Medical Center - Northwest
+4386,RSU Islam Gondanglegi
+4387,Jenderal Soedirman University Educational Dental and Oral Hospital
+4388,CHU Gabriel-Montpied
+4389,Gabriel Montpied hospital
+4390,Gabriel-Montpied hospital
+4391,"Gabriel-Montpied Hospital, Clermont-Ferrand"
+4392,Arizona Cancer Center
+4393,City of Hope Comprehensive Cancer Center
+4394,Guangdong General Hospital and Guangdong Academy of Medical Sciences
+4395,"Newark Beth Israel Heart Transplant Unit, Beth Israel Medical Center Heart Transplant Unit, Newark Beth Israel Medical Center Heart Transplant Team"
+4396,Breakspear Hospital
+4397,AEFUTHA
+4398,Igbinedion University Teaching Hospital
+4399,IUTH
+4400,PCOTH
+4401,Motayo Hospital Limited
+4402,NDUTH
+4403,Lurie Cancer Center
+4404,Lurie Comprehensive Cancer Center
+4405,Robert H. Lurie Cancer Center
+4406,Elizabeth General Hospital and Dispensary
+4407,Yunlin Chang Gung Memorial Hospital (Taiwan)
+4408,OSPA
+4409,Resnick Neuropsychiatric Hospital at UCLA
+4410,RNPH
+4411,Stewart and Lynda Resnick Neuropsychiatric Hospital at UCLA
+4412,"University of California, Los Angeles Resnick Neuropsychiatric Hospital"
+4413,Alfad Specialist medical centre
+4414,Living Stream Hospital
+4415,Nakowa Hospital
+4416,policlinico Sant'Orsola
+4417,ex convento di San Procolo
+4418,ex monastero di San Procolo
+4419,Mitra Medika Batanghari Hospital
+4420,RSIA Bantuan 05.08.05 Surabaya
+4421,Rumah Sakit Ibu dan Anak Bantuan 05.08.05 Surabaya
+4422,Desert Mission Hospital
+4423,John C. Lincoln Medical Center
+4424,Centre hospitalier national El-Maarouf
+4425,CHN El-Maarouf
+4426,Hospital of St. Mary Magdalen
+4427,Community Hospital at Glen Cove
+4428,North Country Community Hospital
+4429,North Shore University Hospital at Glen Cove
+4430,Intermountain Spanish Fork Hospital
+4431,Turku University Hospital Main Hospital
+4432,TYKS Main Hospital
+4433,State Medical Institute of the Ministry of Interior and Administration
+4434,Baptist Health Hardin
+4435,Hayek Hospital
+4436,30 Seventh Avenue
+4437,Edward and Theresa O'Toole Medical Services Building
+4438,Joseph Curran Building
+4439,National Maritime Union Ballroom
+4440,Hospital Ibn al-Khatib
+4441,NTU Hospital Jinshan Branch
+4442,NTUH Jinshan Hospital
+4443,Ahmad Ripin Hospital
+4444,Carl von Basedow Klinikum
+4445,Fillmore Community Medical Center
+4446,University of Texas Health East Texas
+4447,Grays Harbor Community Hospital
+4448,Abrantes Hospital
+4449,Centro Hospitalar do Médio Tejo - Unidade de Abrantes
+4450,Hospital Doutor Manoel Constâncio
+4451,Hospital Dr. Manoel Constâncio
+4452,Hospital Ortopético de Santiago do Outão
+4453,Sant'Iago do Outão Orthopedic Hospital
+4454,N. M. Wadia Hospital
+4455,former Portuguese Hospital
+4456,Lahane Hospital
+4457,Okediji
+4458,Hôpital d'Amqui
+4459,Montefiore St. Luke's Cornwall
+4460,St Luke's Cornwall Hospital
+4461,Městská nemocnice Hustopeče
+4462,"Bellevue Clinic and Surgery Center, Seattle Children's"
+4463,centre hospitalier régional de Rimouski
+4464,hôpital de Rimouski
+4465,hôpital régional de Rimouski
+4466,Rimouski Hospital
+4467,Wanganui Hospital
+4468,centre hospitalier régional du Grand-Portage
+4469,hôpital régional de Rivière-du-Loup
+4470,Rivière-du-Loup Regional Hospital
+4471,centre hospitalier de Trois-Pistoles
+4472,hôpital de Trois-Pistoles
+4473,Vila da Serra hospital
+4474,Palos Hospital
+4475,hôpital de Mont-Joli
+4476,Mont-Joli Hospital
+4477,Minnesota Inebriate Asylum
+4478,Second Minnesota Hospital for the Insane
+4479,St. Ansgar Hospital Höxter
+4480,St. Ansgar Krankenhaus Höxter
+4481,Beneficiente Portuguesa
+4482,Sociedade Beneficiente Portuguesa
+4483,DELSUTH
+4484,Samsung Medical Center Seoul Hospital
+4485,Hospital Getúlio Vargas
+4486,Hospital Universitário Getúlio Vargas /UFAM
+4487,HUGV
+4488,New Taipei Municipal Tucheng Hospital (Built and Operated by Chang Gung Medical Foundation)
+4489,Tucheng Hospital
+4490,Municipal Tucheng Hospital
+4491,Hongren Hospital
+4492,Xinzhuang Jenchi Hospital
+4493,Sinjhuang Jenchi Hospital
+4494,Sinjhuang Jen-Chi Hospital
+4495,NTU Cancer Center
+4496,NTUCC
+4497,NTUHBH
+4498,NTUH Bei-hu Branch
+4499,Joutsenrannan B-mielisairaala
+4500,CCAH
+4501,Corazon
+4502,Midland at Home
+4503,Sonnenhofspital
+4504,STM HL
+4505,Health care
+4506,Health care Centre
+4507,Toun Memorial
+4508,"Lautech Teaching Hospital,Osogbo"
+4509,Lauth
+4510,LAUTH
+4511,Agbowa General Hospital
+4512,Amity Adventist Hospital
+4513,Genral Hospital Auchi
+4514,Okene General Hospital
+4515,General Hospital Ogori
+4516,"The Nigerian Police Clinic,Lokoja"
+4517,Felele Modern Primary Health Centre
+4518,General Hospital Offa
+4519,Generel Hospital Ilorin
+4520,Federal Medical Center Keffi
+4521,"Federal Medical Centre, Keffi"
+4522,General Hospital Somolu
+4523,"National Orthopeadic Hospital, Igbobi"
+4524,"First Mercy Specialist Hospital -Avon Healthcare, Ondo State"
+4525,Muslim hospital
+4526,OAU CDL Health Clinic
+4527,State Hospital Oyo
+4528,tapan mondal
+4529,Ultimate Specialist Clinics and Hospital Port Harcourt
+4530,Sonabel Medical Centre
+4531,GBEYE HOSPITAL
+4532,Gbeye Clinic
+4533,Adanta Children Hospital
+4534,Heroeland Specialist Hospital
+4535,May Hospital-Shendam
+4536,Fertile Ground Hospital
+4537,Living Hope Hospital
+4538,"Apex Medical Center, Ilé-Ifẹ̀"
+4539,Owokoniran Memorial Hospital-Sagamu
+4540,MedicPlus Hospita- Mowe
+4541,"Idera Hospital& Trauma Center, Sagamu"
+4542,Oke Afa Health Centre Magboro
+4543,Nasara Clinic & Maternity Hospital
+4544,Life Point Medical Centre
+4545,MAWAR (Mardi Waloeja Rampal) - Mother & Child Hospital
+4546,BROS
+4547,Brawijaya University Hospital
+4548,RSI Aisyiyah Malang
+4549,Hospital de Crianças da Liga Baiana contra mortalidade infantil
+4550,Montefiore Mount Vernon Hospital
+4551,"Central Hospital, Nancy, France"
+4552,Baptist South
+4553,HJS
+4554,Center for Health Humanization
+4555,Scott County Hospital
+4556,Southern Maryland Hospital Center
+4557,The Ohio State University Wexner Medical Center East Hospital
+4558,Hospital of Tukums
+4559,Tukuma slimnīca
+4560,Hospital of Kuldīga
+4561,Kuldīga hospital
+4562,MercyOne Hospital in Clinton
+4563,KiTZ
+4564,Tanner Hospital
+4565,Lalitha Hospital
+4566,Lalitha Super Speciality Hospital
+4567,Chapel Hill North Hospital
+4568,Chapel Hill North Medical Center
+4569,Redlands Hospital
+4570,JCHO Yokohama Hodogaya Central Hospital
+4571,Moedjito Dwidjosiswojo General Hospital
+4572,RSU Aghisna Medika Hospital - Sidareja
+4573,Rumah Sakit Primasatya Husada Citra (PHC) Surabaya
+4574,Saratoga Medical Center
+4575,Taiba Specialized Hospital
+4576,Armant Central Hospital
+4577,Bayadiya Specialized Hospital
+4578,Nemocnice Ostrov
+4579,Nemocnice Ostrov s.r.o.
+4580,Mirgasimov Republican Clinical Hospital
+4581,Mahasarakham Hospital
+4582,Somdej Phra Pinklao Hospital
+4583,Philhaven Hospital
+4584,AHS Hillcrest Medical Center
+4585,Gui de Chauliac
+4586,Waitaki District Health Services
+4587,TidalHealth Nanticoke
+4588,Barreiro Districit Hospital
+4589,Barreiro Hospital
+4590,RSU Surya Husadha
+4591,Hospital do Barreiro
+4592,South Fulton Medical Center
+4593,Divina Providencia Hospital
+4594,El Hospital de La Divina Providencia
+4595,BGH
+4596,B.G.H.
+4597,St. Jerome Hospital
+4598,Elisabeth-Klinik Bigge
+4599,Elisabeth-Klinik gGmbH
+4600,"Elisabeth-Klinik,  Olsberg-Bigge"
+4601,Sultan 2. Abdülhamid Han Educational and Research Hospital
+4602,Sultan 2. Abdülhamid Han Research Hospital
+4603,Brack
+4604,Dura Governmental Hospital
+4605,Hôpital général de référence de Niamey
+4606,Sensō-ji Hospital
+4607,Kuramoto Memorial Hospital
+4608,Secom Chiba Hospital
+4609,RSU Al-Irsyad Surabaya
+4610,"Hospital 199, Ministry of Public Security"
+4611,RS Fatima Makale
+4612,"Oaklands Centre for actute care, Chichester"
+4613,Ehemaliges Spital
+4614,Honesty
+4615,Onze-Lieve-Vrouwehospitaal (Aalst)
+4616,Hospital Piñeyro del Campo
+4617,"Hawley Tuberculosis Hospital, Hawley Manor"
+4618,"Wonford House, Wonford House Asylum, Exe Vale Hospital"
+4619,"Exeter Community Hospital (Whipton), Whipton Isolation Hospital"
+4620,"Heavitree Sanatorium, Exeter Corporation Tuberculosis Sanatorium, Pinhoe Remand Home for GIrls"
+4621,"Honeylands Children's Sanatorium, Honeylands Children's Centre"
+4622,Diff
+4623,OCH
+4624,Sung Chinh Hospital
+4625,Motion Picture Hospital
+4626,Motion Picture Television Fund Home
+4627,Nguyen Van Hoc Hospital
+4628,Luna parc
+4629,Luna Parc y Hospital Star Médica
+4630,Lunaparc
+4631,at-home hospital
+4632,home hospital
+4633,hospital-at-home
+4634,しょうわだいがくふじがおかリハビリテーションびょういん
+4635,ショウワダイガクフジガオカリハビリテーションビョウイン
+4636,MARSHAL
+4637,Hainan Province Wanning People's Hospital
+4638,People's Hospital of Wanning
+4639,People's Hospital of Wanning City
+4640,Wanning City People's Hospital
+4641,Wanning People's Hospital
+4642,Sneh IVF Centre
+4643,AASH
+4644,RHM
+4645,National Medical Research Radiological Center of the Ministry of Health of the Russian Federation
+4646,RUDN University Clinic named after V.V. Vinogradov
+4647,City Clinical Hospital named after V.V. Vinogradov of the Moscow Health Department
+4648,City Clinical Hospital No. 64
+4649,"Federal State Budgetary Healthcare Institution ""V.V. Vinogradov Clinical Hospital"""
+4650,YRH
+4651,"Norvic International Hospital, Kathmandu"
+4652,Roman Hospital
+4653,Keimyung University Hospital
+4654,Pima
+4655,Suntresu
+4656,MUNICIPAL HOSPITAL
+4657,Herrera Llerandi Hospital
+4658,impact
+4659,Achimota District Hospital
+4660,Achimota Government Hospital
+4661,Achimota Municipal Hospital
+4662,C&J
+4663,Edfou General Hospital
+4664,St Andrew's Mission Hospital
+4665,Saint Mary of Nazareth Hospital Center
+4666,Specialized Obstetrics and Gynecology Hospital in Port Said
+4667,مستشفي كوم امبو العام
+4668,مستشفي كوم امبو المركزي
+4669,Loimaa hospital
+4670,GHPP
+4671,Sheikh Fazilatunnesa Mujib Memorial KPJ Specialized Hospital and Nursing College
+4672,CKD Hospital
+4673,Western Medical Center
+4674,Western Medical Center Santa Ana
+4675,AIIMS Manethi
+4676,Mediciti
+4677,PRIVATE HEALTH FACILITY
+4678,LABAID
+4679,Labaid Hospital
+4680,NIKDU
+4681,"Banner MD Anderson Cancer Center at Banner Gateway Medical Center, Banner M.D. Anderson, Banner MD Anderson"
+4682,BMDACC
+4683,Wiegmann hospital
+4684,General Hospital Kottayam
+4685,Cherthala Taluk Hospital
+4686,Taluk Hospital Thamarassery
+4687,Ningbo Cancer Hospital
+4688,Ningbo Urology and Nephrology Hospital
+4689,The Affiliated Urology and Nephrology Hospital of Ningbo University
+4690,Henry Heywood Memorial Hospital
+4691,Bathlaros Hospital
+4692,Germiston Hospital
+4693,Hôpital de District de Tchintabaraden
+4694,Hôpital de District de Tanout
+4695,COMINAK Hospital
+4696,Hôpital de District de Bilma
+4697,Centre Hospitalier Régional de Diffa
+4698,Hôpital de District de Maïné-Soroa
+4699,Hôpital de District de N’Guigmi
+4700,Centre Hospitalier Régional de Dosso
+4701,Hôpital de District de Dogondoutchi
+4702,Hôpital de District de Gaya
+4703,Hôpital de District de Loga
+4704,Hôpital de Référence de Maradi
+4705,Centre Hospitalier Régional de Maradi
+4706,Hôpital de District d’Aguié
+4707,Hôpital de District de Dakoro
+4708,Hôpital de District de Guidan Roumdji
+4709,Japan Community Healthcare Organization Yamanashi Hospital
+4710,JCHO Yamanashi Hospital
+4711,Hacettepe İhsan Doğramacı Children’s Hospital
+4712,Specialist Hospital Amachara
+4713,Lawrence
+4714,Irua
+4715,Ankara Sanatorium
+4716,Atatürk Sanatorium
+4717,Keçiören Sanatorium
+4718,Gettysburg Hospital
+4719,Yusuf Hospital
+4720,Nursing Home
+4721,Yakowa Hospital
+4722,Afriglobal
+4723,ACEGID
+4724,Newton Memorial Hospital
+4725,PTM Kalari
+4726,Sichuan Academy of Medical Sciences
+4727,Istanbul Education Research Hospital
+4728,"Kaohsiung Veterans General Hospital, Pingtung Branch"
+4729,Pocheon Kang's Medical Center
+4730,New hospital
+4731,Abana
+4732,USP Naki-Ouest
+4733,centre médico-social
+4734,Gandawu
+4735,Ningbo Seventh Hospital
+4736,Jiangbei People's Hospital
+4737,Ningbo First Hospital Jiangbei Branch
+4738,Ningbo Yinzhou People's Hospital
+4739,Zhejiang University Mingzhou Hospital
+4740,Kohnodai Hospital
+4741,"Kohnodai Hospital, National Center for Global Health and Medicine"
+4742,Kounodai Hospital
+4743,NCGM Kohnodai Hospital
+4744,NCGMKH
+4745,AMU
+4746,Aichi Ika Daigaku Medical Center
+4747,あいちいかだいがくメディカルセンター
+4748,アイチイカダイガクメディカルセンター
+4749,Hôpital Kira
+4750,Üsküdar University Dental Hospital
+4751,Masarykova městská nemocnice
+4752,Nemocnice Jilemnice
+4753,LRN Cvikov
+4754,hospital in Semily
+4755,"MMN, a.s. - nemocnice Semily"
+4756,Nemocnice Semily
+4757,Adıyaman University Education and Research Hospital
+4758,Eastern Kings Memorial Hospital
+4759,Taconic Development Disabilities Service Office (DDSO)
+4760,The Wassaic Development Center
+4761,Wassaic School for Feeble Minded Children
+4762,Hospital Beneficente Portuguesa
+4763,Hospital D. Luiz I
+4764,Hôpital de District de Madarounfa
+4765,Hôpital de District de Mayahi
+4766,Hôpital de District de Tessaoua
+4767,Hôpital de District de Boboye
+4768,Centre Hospitalier Régional de Poudrière
+4769,Centre Hospitalier des Armées de Niamey
+4770,Centre Hospitalier des Armées Gamkalley
+4771,Hopital de Garnison
+4772,Hopital Militaire
+4773,Centre Hospitalier Régional de Tillabéri
+4774,Hôpital de District d’Abalak
+4775,Hôpital de District de Bagaroua
+4776,Hôpital de District de Birni-N’Konni
+4777,Hôpital de District de Bouza
+4778,Hôpital de District d’Illéla
+4779,Hôpital de District de Keita
+4780,Hôpital de District de Madaoua
+4781,Hôpital de Madaoua
+4782,Madaoua Hospital
+4783,Hôpital de District de Filingué
+4784,Hôpital de District de Gothèye
+4785,Hôpital de District de Kollo
+4786,Hôpital de District de Ouallam
+4787,Hôpital de District de Say
+4788,Hôpital de District de Téra
+4789,Hôpital National de Zinder
+4790,Hôpital de District de Zinder
+4791,Hôpital de District de Damagaram Takaya
+4792,Hôpital de District de Gouré
+4793,Hôpital de District de Magaria
+4794,Hôpital de District de Matamèye
+4795,Hôpital de District de Mirriah
+4796,Centre Hospitalier Régional de Tahoua
+4797,Sapporo Shiroishi Kinen Byoin
+4798,MCS
+4799,Mindanao Central Sanitarium
+4800,ZRMC
+4801,hôpital de la place Royale
+4802,Xiamen Eye Center of Xiamen University
+4803,"Apollo Hospitals, Chennai"
+4804,P H  C DEPT
+4805,Foix Hospital
+4806,Randle hospital
+4807,INR
+4808,"National Rehabilitation Institute of ""Dra. Adriana Rebaza Flores"" Peru-Japan Friendship"
+4809,Instituto Nacional de Rehabilitación Dra. Adriana Rebaza Flores
+4810,National Institute of Rehabilitation of Peru
+4811,RS Bhayangkara Jambi
+4812,Caron Keele Center
+4813,Caron Treatment Center's Keel Center
+4814,Keele Center
+4815,Klinika Dr. Pírka
+4816,Prisão-Hospital de São João de Deus
+4817,Ospedale Valli del Noce
+4818,Riverside Sanitarium
+4819,NBRHC
+4820,Veterans Administration Hospital
+4821,Jerusalem St. Joseph's Hospital
+4822,Blue Sisters’
+4823,HCO
+4824,FMC Abuja
+4825,Ikorodu General Hospital
+4826,MAWTH
+4827,Wake Forest Baptist Comprehensive Cancer Center
+4828,WFBCCC
+4829,Family Health Center Susana Centeno
+4830,Susana Centeno Hospital
+4831,Vieques hospital
+4832,Health Center of Nafpaktos
+4833,Laconia General Hospital - Molaoi Nursing Unit
+4834,Korolev Specialized Cardiac Surgery Hospital
+4835,Specialized cardiosurgical clinical hospital named after academician B. A. Korolev
+4836,Kabsad
+4837,هتیتی
+4838,Kings Mills Hospital
+4839,Landeskrankenhaus Voitsberg
+4840,LKH Voitsberg
+4841,"LKH Weststeiermark, Standort Voitsberg"
+4842,Hospital in Szigetvár
+4843,Hospital of Szigetvár
+4844,Hospital Szigetvar
+4845,Szigetvar Hospital
+4846,Szigetvár Hospital
+4847,Child and Adolescent Psychiatry Karlsruhe
+4848,PHC Shanono
+4849,Rogo Hospital
+4850,CRHC
+4851,Eagle Butte Hospital replacement
+4852,Sa'ida PHC
+4853,El-Specialist Hospital
+4854,Bagwai PHC
+4855,Krown Hospital & Maternity Centre
+4856,Nakhonnayok Hospital
+4857,Creu Roja
+4858,Cruz Roja
+4859,Hôpital de l'Amitié Niger-Turquie
+4860,44 hospital kaduna
+4861,Rano
+4862,"Asibitin Dutse, Kaduna"
+4863,Sefa
+4864,FMC Azare
+4865,Chirayinkil Taluk Hospital
+4866,FTHG
+4867,Uvira Hospital
+4868,BGMC
+4869,Banner Baywood Heart Hospital
+4870,Banner Heart
+4871,Banner Del Webb Medical Center
+4872,BDWMC
+4873,Del E. Webb Medical Center
+4874,China-Finland Friendly Wenrong Hospital
+4875,Sino-Finnish Wenrong Hospital
+4876,Dixie Hospital
+4877,Hampton General Hospital
+4878,IUHW Shioya Hospital
+4879,CHU Louise Michel
+4880,CHU Louise-Michel
+4881,Regional hospital of Quetzaltenango
+4882,President Mahmoud Abbas Gov. Hosp.- Halhoul
+4883,Yamashita Kōjōsen Byōin
+4884,Yamashita Kojosen Byouin
+4885,YTH
+4886,やまし た こうじょう せん びょう いん
+4887,ヤマシタ コージョーセン ビョーイン
+4888,"Kollam's ""hospital of ‘women and children"""
+4889,kismayo medicine
+4890,LCTH
+4891,Lee Chun Tek Hospital
+4892,Lee Chun Tek Orthopaedic Specialty Hospital
+4893,LeeChunTek Hospital
+4894,Jim Pattison Outpatient Care and Surgery Centre in Surrey
+4895,Woodstock Community Health
+4896,Woodstock Hospital
+4897,Augustana Hospital and Deaconess Institution
+4898,Hopital Beau-Sejour
+4899,Nurayni
+4900,Bayfront Health Seven Rivers Hospital
+4901,Bravera Health Seven Rivers
+4902,Seven Rivers Regional Medical Center
+4903,"Magdalen Hospital, St George's Fields, Southwark"
+4904,Medical Corporation Kaiseikai Takarazuka Hospital
+4905,Ayder Comprehensive Specialized Hospital
+4906,Hazrat-e Mahdi Hospital
+4907,Mahdi Hospital (Tehran)
+4908,Gusztáv Merényi Hospital
+4909,Nkinga mission hospital
+4910,Mahachai Hospital Public Company Limited
+4911,"Mahachai Hospital Public Co., Ltd."
+4912,Leros Health Center
+4913,State Therapeutic Hospital - General Hospital - Leros Health Center
+4914,General Hospital of Messinia - Nursing Unit of Kyparissia
+4915,General Hospital of East Achaea - Nursing Unit of Kalavryta
+4916,Karystos Health Center
+4917,General Hospital of Pella - Hospital Unit of Giannitsa
+4918,St. Monica's hospital
+4919,OAUTH
+4920,ICCONS
+4921,Matane Hospital
+4922,Federal Medical Center Gombe
+4923,FNPH
+4924,Federal Neuro -Psychiatric Hospital Kaduna
+4925,"U.S. Naval Hospital, Washington, D.C."
+4926,TWH
+4927,Old hospital
+4928,Andalusia Al Shalalat Hospital
+4929,Andalusia Group
+4930,Camp Hoffman
+4931,Hammond Hospital
+4932,Point Lookout Prison Camp for Confederates
+4933,Point Lookout Prisoner of War Camp
+4934,Klinika za tumore Zagreb
+4935,"Manor Hospital, Oxford"
+4936,"Nuffield Health Oxford, The Manor Hospital"
+4937,"The Manor Hospital, Oxford"
+4938,Lincoln Memorial Hospital
+4939,Franklin General Hospital
+4940,Franklin Hospital
+4941,Franklin Hospital Medical Center
+4942,LIJVS
+4943,Valley Stream Hospital
+4944,"Hospital General de Indios, Mexico"
+4945,"Hospital Real de Indios, Mexico"
+4946,"Hospital Real de Naturales, Mexico"
+4947,Hospital Real y General de los Indios
+4948,Academician Mustafa Topchubashov Center for Scientific Surgery
+4949,M.A.Topchubashov Scientific and Surgical Center
+4950,Scientific Surgical Center named after Academician M. Topchubashov
+4951,Klinik Lippoldsberg
+4952,Klinikum Lippoldsberg
+4953,Ahli Arab Hospital
+4954,Ahli Baptist Hospital
+4955,al-Ahli Arabi Baptist
+4956,al-Ahli Baptist Hospital
+4957,Beit Hanoun Governmental Hospital
+4958,Methodist Memorial Hospital
+4959,Nasser Hospital
+4960,Ai Iok Tng
+4961,Dar Al-Shefa Hospital
+4962,Dar Al-Shifa Hospital
+4963,Meltola Hospital
+4964,PSC
+4965,An Hospital in Lagos
+4966,CHI St. Vincent
+4967,St. Vincent Infirmary
+4968,Hospital Distrital de Pombal
+4969,Amrita Hospital Delhi NCR
+4970,Makri Sanatorium
+4971,Tripoli Sanatorium
+4972,Paholpolpayuhasena Hospital
+4973,alade
+4974,Alrazi Hospital
+4975,BAMC
+4976,Prime Alliance Multicare Specialist Hospital
+4977,Fort Taluk Hospital
+4978,Varkala Taluk Hospital
+4979,Nemom Taluk Hospital
+4980,Attingal Taluk Hospital
+4981,Nedungolam Taluk Hospital
+4982,Kundara Taluk Hospital
+4983,Kadakkal Taluk Hospital
+4984,Njarackal Taluk Hospital
+4985,Karivelipadi Taluk Hospital
+4986,Angamaly Taluk Hospital
+4987,Puthenvelikkara Taluk Hospital
+4988,Piravom Taluk Hospital
+4989,Palluruthy Taluk Hospital
+4990,Chelakkara Taluk Hospital
+4991,Elappully Taluk Hospital
+4992,Pattambi Taluk Hospital
+4993,Areekode Taluk Hospital
+4994,Kuttippuram Taluk Hospital
+4995,Wandoor Taluk Hospital
+4996,Feroke Taluk Hospital
+4997,Kuttiyadi Taluk Hospital
+4998,Nadapuram Taluk Hospital
+4999,Perambra Taluk Hospital
+5000,Balusery Taluk Hospital
+5001,Koothuparamba Taluk Hospital
+5002,Payyangadi Taluk Hospital
+5003,Peringome Taluk Hospital
+5004,Iritty Taluk Hospital
+5005,Payyannur Taluk Hospital
+5006,Peravoor Taluk Hospital
+5007,Trikaripoor Taluk Hospital
+5008,Neeleswaram Taluk Hospital
+5009,Puthukkad Taluk Hospital
+5010,Changampally Remedium Hospital
+5011,Changampally Remedium Integrated Healthcare
+5012,CRIH
+5013,CRIH Hospital
+5014,Vittorio Emanuele II Hospital
+5015,Three pyramids
+5016,Wesley
+5017,living petals
+5018,UNM Health Sciences Center
+5019,PRCS Hospital (Jerusalem)
+5020,Asibitin Miyetti
+5021,Well equipped 24 hours laboratory service
+5022,VISH
+5023,ADMC
+5024,Masaukin Abdulrashid Toure
+5025,Asibitin Amira
+5026,El Awda Hospital
+5027,Harris Methodist Walls Regional Hospital
+5028,Texas Health Cleburne
+5029,Walls Regional Hospital
+5030,Asibitin Nakowa
+5031,Asibitin Haske
+5032,Asibitin Yambu
+5033,Kamaal Aduan Hospital
+5034,Kamal Edwan Hospital
+5035,al-Aqsa Hospital
+5036,al-Aqsa Martyrs Hospital
+5037,Condell Medical Center
+5038,Bethesda Oak
+5039,Comboni Hospital Kyamuhunga
+5040,Comboni Kyamuhunga Hospital
+5041,St. Daniel Hospital Kyamuhunga
+5042,al-Amal Hospital
+5043,el-Amal Hospital
+5044,"St Luke's Hospital, Rugby"
+5045,Laguna Honda Hospital and Rehabilitation Center
+5046,Kailash Group
+5047,Kailash Group of Hospitals
+5048,Puti hospital
+5049,SDCH
+5050,St. Dominic Catholic Hospital
+5051,Korea-Mexico Friendship Hospital
+5052,Shanghai Pudong New Area Zhoupu Hospital
+5053,JCHO Amakusa Central General Hospital
+5054,Mercy Hospital - Isialangwa
+5055,Health clinic
+5056,Ekenobizi
+5057,SRJMCH
+5058,SRJMCH SAMASTIPUR
+5059,Malam sidi
+5060,PRCS Hospital (Tulkarm)
+5061,Patient's Friends Society Infirmary (Tulkarm)
+5062,PFS Infirmary (Tulkarm)
+5063,Xishuangbanna People's Hospital
+5064,Dignity Health Arizona General Hospital
+5065,Dignity Health St. Joseph's Westgate Medical Center
+5066,Kitwe Teaching Hospital
+5067,Beja Hospital
+5068,Hospital de Beja
+5069,Hospital Regional de Beja
+5070,Eduardo Santos Silva Hospital
+5071,Gaia Hospital
+5072,Vila Nova de Gaia Hospital
+5073,Hospital Comendador Manuel Moreira de Barros
+5074,Unit II if Centro Hospitalar de Vila Nova de Gaia/Espinho
+5075,Centro Materno-Infantil do Norte Albino Aroso
+5076,CMIN
+5077,Centro de Reabilitação do Norte Dr. Ferreira Alves
+5078,Hospital de Espinho
+5079,Hospital Nossa Senhora da Ajuda
+5080,Unit III of Centro Hospitalar de Vila Nova de Gaia/Espinho
+5081,Barcelos Hospital
+5082,Hospital de Barcelos
+5083,Santa Maria Maior Hospital
+5084,Hospital de Vila do Conde
+5085,Vila do Conde Hospital
+5086,Hospital da Póvoa de Varzim
+5087,Hospital de Leiria
+5088,Hospital Distrital de Leiria
+5089,Leiria Hospital
+5090,Hospital Conde de São Bento
+5091,Hospital de Santo Tirso
+5092,Hospital de Famalicão
+5093,Hospital S. João de Deus
+5094,Águeda Hospital
+5095,Hospital de Águeda
+5096,Guarda Hospital
+5097,Hospital da Guarda
+5098,Coimbra Children's Hospital
+5099,Coimbra Pediatrics Hospital
+5100,Maternidade Daniel de Matos
+5101,Gatonde Hospital
+5102,Hopital de Nemba
+5103,Nemba Hospital
+5104,Edificio de la Bomba Lima
+5105,Bury Dispensary Hospital
+5106,CMCK
+5107,Millennium hospital
+5108,"PIC, Peshawar Heart Hospital, Peshawar Cardiac Hospital"
+5109,Atua Hospital
+5110,Agormanya Hospital
+5111,Amarante Hospital
+5112,Hospital de Amarante
+5113,Hospital de S. Gonçalo
+5114,Hospital de São Gonçalo - Amarante
+5115,Hospital de São Gonçalo de Amarante
+5116,Aveiro Hospital
+5117,Hospital de Aveiro
+5118,Hospital de Ovar
+5119,Ovar Hospital
+5120,Hospital de Lamego
+5121,Lamego Hospital
+5122,Hospital de Oliveira de Azeméis
+5123,Hospital S. Miguel
+5124,São Miguel Hospital
+5125,Centro Hospitalar Universitário de São João - Pólo de Valongo
+5126,Hospital de Valongo
+5127,Hospital da Figueira da Foz
+5128,Hospital da Covilhã
+5129,County Institution
+5130,Todmorden Union Workhouse
+5131,Todmorden Workhouse
+5132,Cândido de Figueiredo Hospital
+5133,Hospital Cândido de Figueiredo
+5134,Hospital de Tondela
+5135,Tondela Hospital
+5136,Hospital São Gonçalo de Lagos
+5137,Lagos Hospital
+5138,Terras do Infante Hospital
+5139,Hospital de Portalegre
+5140,Hospital Distrital de Portalegre
+5141,Hospital Doutor José Maria Grande
+5142,Hospital Regional de Portalegre
+5143,Portalegre Hospital
+5144,Elvas Hospital
+5145,Hospital de Elvas
+5146,Caldas da Rainha Hospital
+5147,Centro Hospitalar das Caldas da Rainha
+5148,Centro Hospitalar do Oeste - Unidade de Caldas da Rainha
+5149,Hospital de Caldas da Rainha
+5150,Hospital Distrital das Caldas da Rainha
+5151,Centro Hospitalar do Oeste - Unidade de Peniche
+5152,Hospital de Peniche
+5153,Hospital de S. Pedro Gonçalves Telmo
+5154,Peniche Hospital
+5155,Hospital de S. Pedro
+5156,Hospital de Vila Real
+5157,São Pedro Hospital
+5158,Vila Real Hospital
+5159,Hospital de Tomar
+5160,Tomar Hospital
+5161,Hospital de Torres Novas
+5162,Torres Novas Hospital
+5163,Hospital de Macedo de Cavaleiros
+5164,Macedo de Cavaleiros Hospital
+5165,UH de Macedo de Cavaleiros
+5166,Hospital de Mirandela
+5167,Mirandela Hospital
+5168,Doubelli
+5169,Bwarronji Health center
+5170,Mpanda General Hospital
+5171,umuozugwo health post
+5172,Maternal and child Health clinic
+5173,Maternal and Child Health clinic
+5174,Ardo Clinic
+5175,nare Maternal and Child Health Clinic
+5176,Umumkpeyi Primary Health Center
+5177,Alaukwu Model primary health centre
+5178,Mbutu Ngwa Health Center
+5179,Ikeala Mbutu Health Post
+5180,ebeyi primary health center
+5181,Obintu Mbutu HealthPost
+5182,mbutu umuoko primary health center
+5183,Umuajuju Primary Health Center
+5184,UMUIHIE HELTH POST
+5185,christianways mission hospital
+5186,Omoba Primary Health Centert
+5187,"A healthcare center in Abia State, Nigeria"
+5188,LIGHT OF GOD
+5189,Bīmārestān-e Shahīd Modarres
+5190,Kashmar Maternity Hospital
+5191,Modaress Hospital (Kashmar)
+5192,Shahid Modarres Hospital (Kashmar)
+5193,Bīmārestān-e Navad-o Shesh Takhtekhvābī-ye Kāshmar
+5194,Hazrat Abolfazl Hospital (Kashmar)
+5195,Yeoju Korea Hospital
+5196,Ospedale di Pergola
+5197,Pergola hospital
+5198,Frederick Douglass Memorial Hospital
+5199,Hospital of Naval Padang
+5200,Middletown Hospital
+5201,Middletown Regional Hospital
+5202,"Westminster Branch of the Moorfields, Westminster and Central Eye Hospital"
+5203,Hospital for Women
+5204,Birmingham and Midland Eye Hospital
+5205,Lawrence & Memorial Hospital
+5206,Lawrence and Memorial Hospital
+5207,Saint Panteleimon Clinical Hospital
+5208,Saint Panteleimon Sumy Clinical Hospital
+5209,Sharad Pawar Dental College
+5210,Shri Sharad Pawar Dental College and Hospital
+5211,Medical Centre
+5212,DICON staff clinic
+5213,Ascension Borgess
+5214,Borgess Hospital
+5215,Borgess Medical Center
+5216,Ehime Cancer Center
+5217,WIWO
+5218,Municipal Fongshan Hospital
+5219,JICON
+5220,Asibitin Musulmi Kawo
+5221,PHC Bagado
+5222,JINTA
+5223,Al-Madinat
+5224,Refinery Hospital
+5225,Al-Kausar
+5226,Bengola
+5227,Asibitin Musulmi Zango
+5228,Epworth Eastern Hospital
+5229,Mt. Zion Hospital
+5230,Sujud
+5231,United
+5232,First Care
+5233,National Center for Global Health and Medicine
+5234,Sahel General Hospital
+5235,C.B.CA Ndosho
+5236,Camperdown campus South West Healthcare
+5237,Medical Park Antalya
+5238,Kirehe District Hospital
+5239,Eko Hospital - Ikeja
+5240,chez Dr Kanimba
+5241,Rapha Hospital Barnawa
+5242,Asibitin yara
+5243,Kadpoly Hospital
+5244,"Asibitin Yara, Tudun Wada, Kaduna."
+5245,Asibitin Rayyanu
+5246,PHC Tudun Nupawa
+5247,Asibitin Saby
+5248,"Asibitin Amina Namadi, Kinkinau"
+5249,PHC Miyatti Allah Rigasa
+5250,"Asibitin Biba, Kaduna"
+5251,Benziger Hospital
+5252,Bayan Dutse Primary Health Care
+5253,AITAM
+5254,"Asibitin Algarqawi, Kinkinau, Kaduna"
+5255,"Nana Aisha Islamic Hospital, Tudun Nupawa, Kaduna"
+5256,"Asibitin Musulmi Tudun Wada, Kaduna"
+5257,Government General Hospital Karkala
+5258,District Hospital Udupi
+5259,MCH Udupi
+5260,Taluk General Hospital Kundapura
+5261,Asibitin Amal
+5262,Kinkinau Clinic
+5263,CHC Poonthura
+5264,CHC Kallara SCP
+5265,CHC Vakkom
+5266,CHC Poovar
+5267,CHC Manamboor
+5268,CHC Perumkadavila
+5269,CHC Vellanadu
+5270,CHC Kattakada
+5271,CHC Vizhinjam
+5272,CHC Vellarada
+5273,CHC Puthenthopu
+5274,CHC Kanyakulangara
+5275,CHC Pulluvilla
+5276,CHC Kesavapuram
+5277,CHC Pallickal
+5278,CHC Vilappil
+5279,CHC Aryanad
+5280,CHC Anchuthengu
+5281,CHC Venpakal
+5282,CHC Andoorkonam
+5283,Annnex
+5284,Ed White Hospital
+5285,HCA Edward White Hospital
+5286,RULI health centres
+5287,Virrey Solís
+5288,Iyienu hospital ogidi
+5289,GHE
+5290,Holy Rosary Medical center
+5291,Bang Yai Hospital
+5292,LMC
+5293,CRE-TEA
+5294,Hospital Zuidwal
+5295,"East London Hospital for Children, Shadwell"
+5296,Princess Elizabeth of York Hospital for Children (from 1932)
+5297,Srinakorn Hospital
+5298,Kusong City Hospital
+5299,USC Maternal Fetal Medicine-Burbank
+5300,DEN
+5301,Harrow House
+5302,Toho Hospital
+5303,RSFUTH
+5304,Fango-Anstalt
+5305,Champodonamu Hospital
+5306,FUTHW
+5307,UNIMEDTH
+5308,Auchi General Hospital
+5309,"General Hospital, Auchi"
+5310,IMAN WALI GENERAL HOSPITAL
+5311,"Municipal hospital, Wervik"
+5312,"Daradia Pain Clinic,  Daradia Hospital,  Daradia clinic,  Daradia pain hospital,  Daradia"
+5313,Potiskum Specialist Hospital
+5314,PHC Karamana
+5315,PHC Chettivilakam
+5316,PHC MCH Unit Pangappara
+5317,PHC Ulloor
+5318,PHC Bharathannur
+5319,PHC Kizhuvilam
+5320,PHC Mudakkal
+5321,PHC Chenkal
+5322,PHC Kulathoor
+5323,PHC Karode
+5324,PHC Cheruniyur
+5325,PHC Vettur
+5326,PHC Ottur
+5327,PHC Edava
+5328,PHC Thonippara
+5329,PHC Chembooru
+5330,PHC Kollayil
+5331,PHC Perumpazhuthoor
+5332,PHC Uzhamalakkal
+5333,PHC Kuttichal
+5334,PHC Kallikadu (old)
+5335,PHC Mukkola (Vizhinjam New)
+5336,PHC Amboori
+5337,Cincinnati City Hospital
+5338,Cincinnati General Hospital
+5339,Madina
+5340,St. Luke's Hospital Monroe Campus
+5341,St. Luke's Monroe Campus
+5342,Westport Hospital
+5343,SCH onitsha
+5344,Throne Room Hospital Kafanchan
+5345,Nihohe Hospital
+5346,NOREB
+5347,Ugbokpo General Hospital
+5348,Grinzinger Spital
+5349,CHT Carnarvon Care Home
+5350,Senri Chuo Hospital
+5351,Kazakhstan National Centre for Neurosurgery
+5352,Harney County Hospital
+5353,"Leningrad Oblast Hospital, Saint Petersburg"
+5354,Cedar Hill Regional Medical Center GW Health
+5355,LION
+5356,A.S.Z. Wetteren
+5357,Psychiatrisch Ziekenhuis Frapello
+5358,PZ Frapello
+5359,Anyang Samhospital
+5360,Gunpo Jisamhospital
+5361,chadian Hospital
+5362,Uoori Hospital
+5363,T-poly Hospital
+5364,Hopital de Chandler
+5365,hôpital Notre Dame des Apôtres
+5366,Jaffa hospital
+5367,Jaffa Medical Hospital
+5368,Hospital Center De La Mère Et De L'enfant De Tillaberi
+5369,Issaka Gazobi maternity hospital
+5370,Issaka Gazoby Maternity of Niamey
+5371,Central London Ophthalmic Institution
+5372,London Ophthalmic Hospital
+5373,Ophthalmic Hospital (London)
+5374,Ləki settlemet hospital
+5375,Centre National Hospitalier d'Enfants Albert Royer
+5376,"Univerzitná nemocnica s poliklinikou Milosrdní bratia, spol. s r. o."
+5377,Enloe Hospital
+5378,Arzuka Health Centre
+5379,Lyford Cay Medical Center
+5380,Anchuna Health Centre
+5381,St. Canice's Lunatic Asylum
+5382,Clinique Saint Augustin
+5383,Clinique Saint Augustin Bordeaux
+5384,Clinique Saint Augustin de Bordeaux
+5385,Clinique St-Augustin
+5386,Saint-Augustin Bordeaux
+5387,Goran Gida Health Clinic Kaduna
+5388,Saint Mary's Mercy Hospital
+5389,Rooms Savannah Hospital
+5390,Marin General Hospital
+5391,Clínica Uandes
+5392,Tzu Chi Hospital (Indonesia)
+5393,Ahsania Mission Cancer & General Hospital
+5394,AMCGH
+5395,Local Public Hospital
+5396,Public Sector Hospital
+5397,RSUD Sleman
+5398,BNH
+5399,FMC MARKUDI
+5400,Victoria Hospital Guernsey
+5401,Victoria Military Hospital
+5402,"Eromosele Medical Centre, Ekpoma"
+5403,Hôpital de Farcha Zarafa
+5404,Ağstafa District Children Hospital
+5405,Ağstafa District Central Hospital
+5406,Ağstafa District Railway Hospital
+5407,Fred & Lena Meijer Heart Center
+5408,Meijer Heart Center
+5409,Ağsu City Hospital
+5410,Ağsu District Central Hospital
+5411,Bideford and District Hospital
+5412,Bideford and Torridgeside Hospital
+5413,Westfield House
+5414,Alford District War Memorial Hospital
+5415,Alford Hospital
+5416,Arthur Webster Clinic
+5417,Children's Surgical Home
+5418,Haymeads
+5419,Haymeads Institution
+5420,Berryfields Hospital
+5421,Bradford-on-Avon Maternity Hospital
+5422,Mount Forest Hospital
+5423,Warrnambool and District Base Hospital
+5424,"The Second Affiliated Hospital of The Chinese University of Hong Kong, Shenzhen"
+5425,Fremont Medical Center
+5426,Baylor Grapevine
+5427,All Saints Episcopal Hospital
+5428,Baylor All Saints
+5429,Baylor Fort Worth
+5430,Fakultní nemocnice v Motole
+5431,Motol University Hospital
+5432,"University Hospital, Motol"
+5433,AMSH
+5434,Amanuel Mental Hospital
+5435,Saint Amanuel Mental Specialized Hospital
+5436,Griesgasse 13
+5437,CRAMI
+5438,Gibbeum General Hospital
+5439,Gibbeum Surgical Hospital
+5440,APH
+5441,Lunatic Asylum
+5442,Bwaila Maternity Hospital
+5443,Bwaila District Hospital
+5444,K. Mardaleishvili Medical Centre · MMC · Cancer Research Centre · Mardaleishvili Medical Center
+5445,Rohi
+5446,Hospital de la Policía Nacional
+5447,Castañer Hospital
+5448,Hopital de Sainte-Anne-des-Monts
+5449,Sainte-Anne-des-Monts Hospital
+5450,HHC
+5451,NTH
+5452,Al Nasiriya Teaching Hospital
+5453,Al Nasiriyah Teaching Hospital
+5454,Al-Nasiriya Teaching Hospital
+5455,Al-Nassiriyah Teaching Hospital
+5456,Nasiriyah Teaching Hospital
+5457,KNMH
+5458,KNMH Hospital
+5459,KNMH Prayagraj
+5460,SIAM Thailand
+5461,Lawnwood Hospital
+5462,Lawnwood Medical Center
+5463,Lawnwood Regional Medical Center
+5464,"SOLCA, Cuenca"
+5465,Providence Memorial Hospital
+5466,Town Hospital Egypt
+5467,Town Hospital New Cairo
+5468,"Chaloem Phrakiat Princess Maha Chakri Sirindhorn Hospital Siam Boromrajakumari, Rayong"
+5469,People's Hospital of Wuming County
+5470,People's Hospital of Wuming District
+5471,Vinmec Da Nang General Hospital
+5472,Vinmec Da Nang International Hospital
+5473,Vinmec Danang Hospital
+5474,Vinmec Danang International Hospital
+5475,Arghun al-Kamili Bimaristan
+5476,Argun Bimaristan
+5477,Bimaristan al-Arghuni
+5478,Polly Ryon Memorial Hospital
+5479,Moolchand Hospital; MCKRH; Moolchand; Moolchand Kharaiti Ram Hospital; Moolchand Medcity
+5480,Hospital of Cochabamba
+5481,Hospital Viedma
+5482,Balaji Horizon Hospital
+5483,Balaji Women's Clinic
+5484,Balaji Horizon
+5485,Mampong District Hospital
+5486,Salaga District Hospital
+5487,B&C Medical College Teaching Hospital
+5488,Unity Clinic
+5489,Ndukwu Ezeamah Hospital
+5490,Portercare Adventist Health System
+5491,"FMC Yola, MAUTH yola"
+5492,"specialist hospital, general hospital"
+5493,Dawa'u
+5494,Government House Clinic
+5495,Burn Center
+5496,Lucina Obstetrics and Gynecology Clinic
+5497,Renyou General Hospital
+5498,Lasarettet i Kalmar
+5499,AA Koto PHC
+5500,Giza PHC
+5501,Hospital Intermedio de Lima
+5502,Ashford Presbyterian Community Hospital
+5503,RSKB Columbia Asia
+5504,Rumah Sakit Khusus Bedah Columbia Asia
+5505,Rumah Sakit St. Elisabeth Semarang
+5506,Kinder
+5507,Kinder Hospital Cherthala
+5508,Kinder Women's Hospital
+5509,Pharmacy in Nigeria
+5510,UIC Hospital
+5511,UIC Medical Center
+5512,University of Illinois at Chicago Hospital
+5513,University of Illinois at Chicago Medical Center
+5514,University of Illinois Chicago Medical Center
+5515,Martigny Hospital
+5516,Juaneda Miramar
+5517,Juaneda Miramar Hospital
+5518,Policlínica Miramar
+5519,EJH
+5520,East Jeddah General Hospital
+5521,Sharvari Hospital Pimple Nilakh
+5522,Sharvari Hospital Pune
+5523,Pontypool Hospital
+5524,Al Thaghr Hospital
+5525,Al Thagr General Hospital
+5526,Al-Thager General Hospital
+5527,Al-Thager Hospital
+5528,Al-Thagher Hospital
+5529,Adham GH
+5530,Adham Hospital
+5531,Al Lith General Hospital
+5532,Al-Leith General Hospital
+5533,Al-Lith Hospital
+5534,Alleith General Hospital
+5535,CHH Cebu City
+5536,Chong Hua Cebu City
+5537,CHH Mandaue
+5538,Chong Hua Mandaue
+5539,Hospital and Medical College
+5540,Hengsheng Hospital
+5541,ARNAS G. Brotzu
+5542,Ospedale San Michele
+5543,"Hill clinic, Хил Клиник, Хил клиник"
+5544,KUC
+5545,Kapoor's Kidney and Urostone Center
+5546,Kapoor’s Kidney and Urostone Centre
+5547,Kidney & Urostone Centre
+5548,Kidney and Urostone Centre
+5549,Hospital Primario Comandante Tomás Borge Martínez
+5550,Hospital Primario de Chichigalpa
+5551,North Kivu Provincial Referral Hospital
+5552,Reston Hospital
+5553,Priory Infirmary
+5554,Ui Chonchubhair medical school
+5555,O'Connor medical school
+5556,Saint Andrew's Health Center
+5557,The Third Affiliated Hospital of Jinzhou Medical University
+5558,The Modern Hospital Karachi
+5559,TMH Hyderabad
+5560,TMH Islamkot
+5561,TMH Mithi
+5562,Hazleton General Hospital
+5563,Najaf Teaching Hospital
+5564,Vedamrita Ayurveda Hospital
+5565,Ved Amrit
+5566,Vedamrit
+5567,Vedamrita Hospital
+5568,Vedamrita Wellness
+5569,"RAM2 Hospital, โรงพยาบาลรามคำแหง 2"
+5570,"RAMNAKARA CO., LTD."
+5571,Doruk Nilüfer Hastanesi
+5572,GSU CLINIC
+5573,Aji Muhammad Idris Hospital
+5574,Hospital in Nigeria
+5575,Pearl International Hospital
+5576,TMH Sukkur
+5577,TMH Trauma Centre DHA City
+5578,TMH Gharo
+5579,TMH Mirpurkhas
+5580,Ellen Farrer Hospital
+5581,Sinaia Town Hospital
+5582,Orienda Hospital
+5583,Dhruva Hospital
+5584,Dhruva Hospitals Kadapa
+5585,"Dhruva Hospitals, Kadapa"
+5586,St. Bernard Hospital and Health Care Center
+5587,St. Bernard Hotel Dieu
+5588,St. Bernard's Hotel Dieu
+5589,Vinmec Ocean Park 2
+5590,Vinmec Tuyen Quang
+5591,Adhventha Hospital Jayanagar
+5592,Adhventha Hospitals
+5593,Adventha Hospital
+5594,HCA Healthcare UK The Harborne Hospital
+5595,The Harborne Hospital

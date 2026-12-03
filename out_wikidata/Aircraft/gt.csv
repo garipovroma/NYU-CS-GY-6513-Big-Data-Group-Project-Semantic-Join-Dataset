@@ -1,0 +1,618 @@
+id_l,title_l,id_r,title_r
+26,Beardmore W.B.2,0,Beardmore W.B.II
+150,Blériot VI,1,Bleriot VI
+152,Blériot VIII,2,Bleriot VIII
+153,Blériot VII,3,Bleriot VII
+259,Boeing XB-55,4,Boeing Model 474
+259,Boeing XB-55,5,Boeing Project 479
+260,XP-15,6,Boeing XP-15
+261,XP-9,7,Boeing XP-9
+265,Royal Aircraft Factory B.E.12,8,RAF B.E.12
+267,Breguet 16,9,Bréguet Br.16
+267,Breguet 16,10,Bréguet Br.XVI
+267,Breguet 16,11,Bréguet XVI
+181,Breguet Br.270,12,Bréguet 27
+181,Breguet Br.270,13,Bréguet 270
+181,Breguet Br.270,14,Bréguet 271
+181,Breguet Br.270,15,Bréguet 272 TOE
+181,Breguet Br.270,16,Bréguet 273
+181,Breguet Br.270,17,Bréguet 274
+181,Breguet Br.270,18,Bréguet 330
+181,Breguet Br.270,19,Bréguet Br.270
+181,Breguet Br.270,20,Bréguet Br.271
+181,Breguet Br.270,21,Bréguet Br.272 TOE
+181,Breguet Br.270,22,Bréguet Br.273
+181,Breguet Br.270,23,Bréguet Br.274
+181,Breguet Br.270,24,Bréguet Br.27S
+181,Breguet Br.270,25,Bréguet Br.330
+181,Breguet Br.270,26,Bréguet Br.330.01
+181,Breguet Br.270,27,Bréguet Br.XXVII
+181,Breguet Br.270,28,Bréguet Br.XXVIIS
+181,Breguet Br.270,29,Bréguet XXVII
+2,Myasishchev M-55,30,Mystic
+2,Myasishchev M-55,31,M-55
+2,Myasishchev M-55,32,M-17/55
+2,Myasishchev M-55,33,M-17/M-55 family
+2,Myasishchev M-55,34,Myasishchev M-17/M-55
+2,Myasishchev M-55,35,М-55 «Геофизика»
+3,Eurocopter EC130,36,H130
+65,Douglas D-558-2 Skyrocket,37,Skyrocket
+65,Douglas D-558-2 Skyrocket,38,D-558-2 Skyrocket
+71,DC-10 Air Tanker,39,Ten Tanker
+354,AAI RQ-7 Shadow,40,AAI Shadow 200
+354,AAI RQ-7 Shadow,41,Quick-MEDS
+354,AAI RQ-7 Shadow,42,RQ 7 Shadow
+354,AAI RQ-7 Shadow,43,RQ-7
+354,AAI RQ-7 Shadow,44,RQ-7 Shadow
+354,AAI RQ-7 Shadow,45,RQ7 Shadow
+354,AAI RQ-7 Shadow,46,Shadow 200
+354,AAI RQ-7 Shadow,47,Shadow drone
+115,De Havilland DH.93 Don,48,DH.93 Don
+36,Piper PA-32 Cherokee Six,49,PA-32 Cherokee Six
+37,Radioplane Q-1,50,Radioplane XQ-3
+37,Radioplane Q-1,51,YQ-1B
+39,Payen Pa 49,52,Payen Pa 49 Katy
+209,Scheibe SF 34,53,SF 34
+441,Mayo Composite,54,Short Mayo Composite
+443,Scaled Composites White Knight,55,Scaled Composites Model 318 White Knight
+134,Macchi M.B.323,56,Macchi MB.323
+135,Sänger,57,Sanger
+135,Sänger,58,Saenger
+136,Mitsubishi Ki-2,59,Louise
+142,Sikorsky Cypher,60,Cypher UAV
+17,Nazi UFOs,61,Haunebu
+19,Kawasaki Army Type 88 Reconnaisance Aircraft,62,KDA-2
+43,Heinkel He 176,63,He 176
+429,GippsAero GA8 Airvan,64,Gippsland GA8 Airvan
+432,aeromedical aircraft,65,aeromedical transport aircraft
+432,aeromedical aircraft,66,air medical transport aircraft
+93,Myasishchev VM-T Atlant,67,Atlant
+93,Myasishchev VM-T Atlant,68,3M-T
+93,Myasishchev VM-T Atlant,69,Vladimir Myasishchev – Transport
+93,Myasishchev VM-T Atlant,70,VM-T 'Atlant'
+155,Northrop HL-10,71,HL-10
+156,Northrop M2-F2,72,M2-F2
+159,Binder EB29,73,EB29
+160,L-23 Super Blaník,74,L23
+160,L-23 Super Blaník,75,LET L-23
+160,L-23 Super Blaník,76,Super Blanik
+161,Bloch MB.300 Pacifique,77,Pacifique
+161,Bloch MB.300 Pacifique,78,Bloch MB.300
+161,Bloch MB.300 Pacifique,79,MB.300
+161,Bloch MB.300 Pacifique,80,MB.300 Pacifique
+278,MÁVAG Héja,81,MAVAG Heja
+118,AEG DJ.I,82,DJ.I
+92,Type E,83,Avro 500
+92,Type E,84,Avro 502
+92,Type E,85,Avro E
+92,Type E,86,Avro Type 500
+92,Type E,87,Avro Type 502
+92,Type E,88,Avro Type E
+92,Type E,89,Type 500
+92,Type E,90,Type 502
+323,Aero A.200,91,A200
+323,Aero A.200,92,A 200
+323,Aero A.200,93,A.200
+327,Aerovolga LA-8,94,AeroVolga LA-8
+328,Ka-32,95,KA32
+328,Ka-32,96,Kamov 32
+328,Ka-32,97,Kamov Ka-32
+218,Lim-6,98,PZL-Mielec Lim-6
+222,A160 Hummingbird,99,Boeing A160 Hummingbird
+542,HeS 3,100,Heinkel HeS 3
+274,Vought XF5U,101,Flying Pancake
+274,Vought XF5U,102,F5U-1
+274,Vought XF5U,103,Flying Flapjack
+274,Vought XF5U,104,Vought XF5U-1 Flying Flapjack
+274,Vought XF5U,105,XF5U Flying Flapjack
+274,Vought XF5U,106,XF5U-1
+435,White Dwarf (dirigible),107,human-powered blimp
+437,Double Eagle II,108,The Spirit of Albuquerque
+439,CL-89,109,Canadair CL-89
+439,CL-89,110,CL89
+619,Red Wing,111,AEA Red Wing
+9,Yak-36,112,Freehand
+9,Yak-36,113,Izdeliye V
+9,Yak-36,114,Yakovlev Yak-36
+10,Épervier,115,Epervier
+10,Épervier,116,MBLE Epervier
+10,Épervier,117,MBLE Épervier
+11,Alliant RQ-6 Outrider,118,Outrider drone
+11,Alliant RQ-6 Outrider,119,RQ-6 Outrider
+11,Alliant RQ-6 Outrider,120,RQ6 Outrider
+126,Fairey Rotodyne,121,Rotodyne
+132,Pilatus PC-11,122,PC-11
+132,Pilatus PC-11,123,Pilatus B4-PC11
+241,Sikorsky S-69,124,S-69
+241,Sikorsky S-69,125,H-59
+241,Sikorsky S-69,126,Sikorsky XH-59
+241,Sikorsky S-69,127,XH-59
+241,Sikorsky S-69,128,XH59
+244,Honeywell RQ-16 T-Hawk,129,Honeywell RQ-16A T-Hawk
+246,Glasflügel H-101,130,Start + Flug H-101
+248,HOTOL,131,British Aerospace HOTOL
+58,Glasflügel 303,132,Glasflügel Mosquito
+59,Glasflügel BS-1,133,Stender BS-1
+60,Gee Bee Model Z Super Sportster,134,GBZ
+60,Gee Bee Model Z Super Sportster,135,Gee Bee Super Sportster
+60,Gee Bee Model Z Super Sportster,136,Gee Bee Z
+60,Gee Bee Model Z Super Sportster,137,Granville Gee Bee Model Z Super Sportster
+61,Savoia-Marchetti SM.73,138,S73
+61,Savoia-Marchetti SM.73,139,Savoia-Marchetti S.73
+61,Savoia-Marchetti SM.73,140,SM.73
+61,Savoia-Marchetti SM.73,141,SM73
+54,Martin XB-33 Super Marauder,142,Martin Model 190
+56,Fairchild 100 Pilgrim,143,100 Pilgrim
+56,Fairchild 100 Pilgrim,144,Fairchild Model 100 Pilgrim
+56,Fairchild 100 Pilgrim,145,Fairchild Pilgrim 100
+56,Fairchild 100 Pilgrim,146,Fairchild Y1C-24
+56,Fairchild 100 Pilgrim,147,Pilgrim 100
+56,Fairchild 100 Pilgrim,148,Fairchild 100
+56,Fairchild 100 Pilgrim,149,Fairchild C-24
+56,Fairchild 100 Pilgrim,150,Fairchild Pilgrim
+56,Fairchild 100 Pilgrim,151,Pilgrim aircraft family
+104,Fiat R.2,152,S.I.A. R.2
+373,Martin XB-27,153,XB-27
+377,Hurel-Dubois HD.31,154,HD-34
+377,Hurel-Dubois HD.31,155,HD.34
+381,Keystone XLB-3,156,Huff-Daland
+382,Kreider-Reisner XC-31,157,Fairchild XC-31
+382,Kreider-Reisner XC-31,158,XC-941
+531,Kellett XR-10,159,KD-2
+531,Kellett XR-10,160,Kellett KD-2
+531,Kellett XR-10,161,XR-10
+532,Caudron C.270 Luciole,162,C.270
+532,Caudron C.270 Luciole,163,Caudron C.270
+532,Caudron C.270 Luciole,164,Caudron Luciole
+394,McDonnell Doodlebug,165,Doodle Bug
+394,McDonnell Doodlebug,166,McDonnell Doodle Bug
+482,Russky Vityaz,167,Bolshoi Bal'tisky
+482,Russky Vityaz,168,Bolshoi Baltisky
+482,Russky Vityaz,169,Great Baltic
+482,Russky Vityaz,170,Russian Knight
+482,Russky Vityaz,171,Sikorsky Bolshoi Baltisky
+482,Russky Vityaz,172,Sikorsky Russky Vityaz
+236,Lunar Landing Research Vehicle,173,LLRV
+239,Dassault Étendard VI,174,Dassault Etendard VI
+240,Saunders-Roe SR.45 Princess,175,Princess flying boat
+240,Saunders-Roe SR.45 Princess,176,Saunders-Roe Princess
+283,Bristol Brabazon,177,Bristol 167
+672,Bristol Type 138,178,Bristol Type 138 High Altitude Monoplane
+363,F+W C-3605,179,Alpine Anteater
+363,F+W C-3605,180,Schlepp
+526,Coandă-1910,181,Coanda 1910
+528,Enstrom 480,182,TH-480
+252,Convair XFY Pogo,183,Pogo
+252,Convair XFY Pogo,184,F-7
+252,Convair XFY Pogo,185,Consolidated Aircraft F-7
+252,Convair XFY Pogo,186,Consolidated Aircraft Sea Dart
+252,Convair XFY Pogo,187,Consolidated Aircraft XFY-1
+252,Convair XFY Pogo,188,Convair XFY-1 Pogo
+252,Convair XFY Pogo,189,XFY-1
+258,Glaser-Dirks DG-400,190,DG-400
+515,Daimler L20,191,Klemm-Daimler L20
+622,Douglas XP-48,192,Douglas Model 312
+623,R.31,193,R31
+623,R.31,194,Renard R.31
+163,Ace K-1,195,K1
+163,Ace K-1,196,AEC Ace K-1
+163,Ace K-1,197,Aircraft Engineering Corp. Ace K-1
+163,Ace K-1,198,K1 aircraft
+170,Adcox Cloud Buster,199,Adcox A-100
+660,Amiot 110,200,Amiot-SECM 110
+668,Auster AOP6,201,AOP.6
+668,Auster AOP6,202,AOP6
+62,Grob Strato 2C,203,Grob G-850 Strato 2C
+82,Horten Ho VI,204,Horten H.VI
+84,hybrid airship,205,hybrid aircraft
+474,SOCATA TBM,206,TBM 930
+474,SOCATA TBM,207,TBM 900
+474,SOCATA TBM,208,SOCATA TBM 700
+474,SOCATA TBM,209,TBM 700
+474,SOCATA TBM,210,TBM 850
+474,SOCATA TBM,211,TBM 910
+289,NASA M2-F1,212,M2-F1
+451,Nord Norécrin,213,Nord Norecrin
+455,Bombardier Global 7500,214,Global 7500
+455,Bombardier Global 7500,215,BD700 Global 7500
+455,Bombardier Global 7500,216,GL7T
+456,NASA Paresev,217,Paresev
+212,Blériot III,218,Bleriot III
+212,Blériot III,219,Blériot IV
+216,Caudron C.600 Aiglon,220,Caudron Aiglon
+216,Caudron C.600 Aiglon,221,Caudron Aiglon Senior
+216,Caudron C.600 Aiglon,222,Caudron C.600
+216,Caudron C.600 Aiglon,223,Caudron C.601
+216,Caudron C.600 Aiglon,224,Caudron C.601 Aiglon
+216,Caudron C.600 Aiglon,225,Caudron C.601 Aiglon Senior
+216,Caudron C.600 Aiglon,226,Caudron C.610
+216,Caudron C.600 Aiglon,227,Caudron C.610 Aiglon
+216,Caudron C.600 Aiglon,228,Caudron KXC
+416,Northrop YC-125 Raider,229,C-125
+416,Northrop YC-125 Raider,230,Northrop Raider
+416,Northrop YC-125 Raider,231,YC-125
+416,Northrop YC-125 Raider,232,YC-125 Raider
+417,Bernard 190,233,Oiseau Canari
+423,Polikarpov SPB,234,SPB (D)
+424,Potez 32,235,Potez 33
+407,Rare Bear,236,F8F Bearcat Rare Bear
+408,Royal Aircraft Factory R.E.7,237,RAF R.E.7
+413,SNCAC NC-600,238,NC.600
+769,Sud-Ouest Corse II,239,SNCASO SO.93 Corse II
+769,Sud-Ouest Corse II,240,Sud-Ouest SO.95 Corse
+772,Gloster E.1/44,241,E1/144
+773,Grumman XTB2F,242,G-55
+773,Grumman XTB2F,243,G-55 XTB2F
+773,Grumman XTB2F,244,Grumman G-55
+773,Grumman XTB2F,245,Grumman G-55 XTB2F
+773,Grumman XTB2F,246,TB2F
+773,Grumman XTB2F,247,XTB2F
+773,Grumman XTB2F,248,XTB2F-1
+775,Spartan Executive,249,Spartan 7W Executive
+467,AMD Alarus,250,CH 2000
+469,Arado SC I,251,Category:Arado SC I
+300,BVL-12,252,Engineering Division BVL-12
+300,BVL-12,253,Pomilio BVL-12
+313,Putilov Stal-11,254,Stal-11
+314,Putilov Stal-5,255,Stal-5
+495,Rand Robinson KR-1,256,KR-2
+891,Ryan S-C,257,Ryan Sport Coupe
+894,SITAR GY-100 Bagheera,258,Gardan GY-100 Bagheera
+1076,Sikorsky S-60,259,S-60
+610,Hansa-Brandenburg C.I,260,C.I (Hansa-Brandenburg)
+610,Hansa-Brandenburg C.I,261,Hansa-Brandenburg LDD
+610,Hansa-Brandenburg C.I,262,Type LDD
+612,Kawasaki Ki-64,263,Rob
+612,Kawasaki Ki-64,264,Ki-64
+614,Caproni Ca.335,265,Caproni Ca 335 Maestrale
+854,Chase YCG-14,266,Chase MS.1
+854,Chase YCG-14,267,YG-14A
+387,Hafner Rotabuggy,268,Hafner AFEE 10/42 Rotabuggy
+387,Hafner Rotabuggy,269,M.L. 10/42 Flying Jeep
+387,Hafner Rotabuggy,270,Malcolm Rotaplane
+400,Gourdou-Leseurre GL.2,271,Gourdou-Leseurre Type B
+872,14-bis,272,14-Bis
+879,PZL Kania,273,Kania helicopter
+879,PZL Kania,274,PZL Kitty Hawk
+344,Avro 643 Cadet,275,Avian IVM Cadet 631
+640,Aériane Swift,276,Aeriane Swift
+656,Breda A.7,277,Ba.16
+659,Breda-Zappata BZ.308,278,B.Z.308
+784,Kamov Ka-20,279,Harp
+784,Kamov Ka-20,280,Ka-20
+786,Caproni-AV.I.S. C.4,281,AVIS C.4
+789,Ca.11,282,Caproni 11
+789,Ca.11,283,Caproni Ca.11
+790,Ca.12,284,Caproni 12
+790,Ca.12,285,Caproni Ca.12
+1012,Caproni Vizzola Ventura,286,Caproni Vizzola C22 Ventura
+627,De Havilland DH.29 Doncaster,287,DH.29 Doncaster
+628,De Havilland DH.42 Dormouse,288,DH.42 Dormouse
+633,De Havilland DH.81 Swallow Moth,289,DH.81 Swallow Moth
+840,Peña Joker,290,Super Joker
+767,González Gil-Pazó GP-1,291,GP-4
+1563,Bf 110 operational history part 2,292,Messerschmitt Bf 110 operational history part 2
+1537,OK-REQ,293,Airbus A319 c/n 4713
+1537,OK-REQ,294,D-AVYS
+1538,OK-HEU,295,Airbus A320 c/n 1885
+1478,RA-85684,296,RA-85684 (aircraft)
+1481,German government aircraft,297,Federal government aircraft
+1489,Fleet 10G,298,Fleet Model 10G
+1887,Boeing VC-25B Bridge,299,Qatargate
+1887,Boeing VC-25B Bridge,300,A7-HBJ
+1887,Boeing VC-25B Bridge,301,A7-HJA
+1887,Boeing VC-25B Bridge,302,P4-HBJ
+1887,Boeing VC-25B Bridge,303,N7478D
+1887,Boeing VC-25B Bridge,304,25-3300
+1891,BPV-500-B,305,БПВ-500-Б
+1892,Airbus A321-271N,306,A321-271neo
+1892,Airbus A321-271N,307,Airbus A321-271neo
+1892,Airbus A321-271N,308,A321-271N
+1893,OK-WAA,309,EX-35005
+1893,OK-WAA,310,EP-DZB
+1893,OK-WAA,311,EP-MNX
+1894,OK-WAB,312,EP-MNV
+1894,OK-WAB,313,EX-35003
+1896,"Aircraft Caproni Ca 33 of M. R. Štefánik, M. R. Štefánik Airport",314,"Lietadlo Caproni Ca 33 M. R. Štefánika, Letisko M. R. Štefánika"
+980,Sikorsky XV-2,315,Sikorsky S-57
+1032,Yokosuka E6Y,316,Yokosho 2-Go
+808,Bayraktar Mini UAV,317,Bayraktar Mini
+809,Bell 201,318,Bell XH-13F
+809,Bell 201,319,Model 201
+809,Bell 201,320,XH-13F
+811,CK.1,321,CK1
+811,CK.1,322,CH3
+811,CK.1,323,CHIII
+811,CK.1,324,Cicaré CH-3 - Colibrí
+811,CK.1,325,Cicaré CK1
+1109,Turbay T-3,326,Turbay T-3A
+2280,Kaman SH-2G Super Seasprite,327,SH-2G Seasprite
+2280,Kaman SH-2G Super Seasprite,328,SH-2G Super Seasprite
+2281,Do 29,329,Dornier Do 29
+2283,Sido S-1,330,Sido S.1
+1377,TF-SIF,331,Sif
+685,Spartan C3,332,Spartan biplane
+685,Spartan C3,333,Spartan C-3
+685,Spartan C3,334,Spartan Challenger
+707,Stearman C2,335,C2
+707,Stearman C2,336,C-2
+707,Stearman C2,337,C2A
+707,Stearman C2,338,Stearman C-2
+707,Stearman C2,339,Stearman C-2A
+707,Stearman C2,340,Stearman C-2B
+707,Stearman C2,341,Stearman C-2C
+707,Stearman C2,342,Stearman C-2H
+707,Stearman C2,343,Stearman C-2K
+707,Stearman C2,344,Stearman C-2M
+707,Stearman C2,345,Stearman C2A
+707,Stearman C2,346,Stearman C2B
+707,Stearman C2,347,Stearman C2C
+707,Stearman C2,348,Stearman C2H
+707,Stearman C2,349,Stearman C2K
+707,Stearman C2,350,Stearman C2M
+958,Spitfire Mk 26,351,Mark 26
+958,Spitfire Mk 26,352,Supermarine Spitfire Mk 26
+969,T-X,353,T-X Advanced Pilot Training program
+969,T-X,354,T-X program
+2157,W.A.R. Focke-Wulf 190,355,W.A.R. FW-190
+1306,Wright F2W,356,F2W-1
+1306,Wright F2W,357,Wright F2W-1
+1306,Wright F2W,358,Wright Fighter Design 2 Series 1
+1417,Flaris Lar 1,359,Flaris LAR01
+1428,AVIC AG600,360,AG600
+1428,AVIC AG600,361,TA-600
+1246,Northrop M2-F3,362,M2-F3
+1247,AeroVironment RQ-20 Puma,363,AeroVironment RQ-20
+1247,AeroVironment RQ-20 Puma,364,RQ-20
+1247,AeroVironment RQ-20 Puma,365,RQ-20 Puma
+1247,AeroVironment RQ-20 Puma,366,RQ20 Puma
+1838,Flare,367,Fusee
+1840,DAR-8,368,DAR 8
+2280,Kaman SH-2G Super Seasprite,369,SH-2 Super Seasprite
+1118,An-34,370,Ан-34
+1121,Mil Mi-42,371,Mi-42
+986,Temco T-35 Buckaroo,372,Buckaroo
+986,Temco T-35 Buckaroo,373,TE-1
+986,Temco T-35 Buckaroo,374,Buckaroo trainer
+986,Temco T-35 Buckaroo,375,Model TE-1
+986,Temco T-35 Buckaroo,376,T-35 Buckaroo
+986,Temco T-35 Buckaroo,377,T-35A Buckaroo
+986,Temco T-35 Buckaroo,378,T35 Buckaroo
+986,Temco T-35 Buckaroo,379,Temco Buckaroo
+986,Temco T-35 Buckaroo,380,Temco TE-1
+986,Temco T-35 Buckaroo,381,YT-35 Buckaroo
+1232,Thermoplan,382,ALA-40
+1233,Turbolet,383,Turbolyot
+1235,Frigate Ecojet,384,Freejet
+1235,Frigate Ecojet,385,Tupolev Tu-304
+1244,Yakovlev Yak-8,386,Crib
+1244,Yakovlev Yak-8,387,Yak-8
+1260,Morane-Saulnier AN,388,Morane-Saulnier ANB
+1260,Morane-Saulnier AN,389,Morane-Saulnier ANL
+1260,Morane-Saulnier AN,390,Morane-Saulnier ANR
+1260,Morane-Saulnier AN,391,Morane-Saulnier ANS
+1260,Morane-Saulnier AN,392,Morane-Saulnier MS.31
+1260,Morane-Saulnier AN,393,Morane-Saulnier MS.32
+1260,Morane-Saulnier AN,394,Morane-Saulnier MS.33
+1260,Morane-Saulnier AN,395,Morane-Saulnier MS.34
+1260,Morane-Saulnier AN,396,Morane-Saulnier MS.XXXI
+1260,Morane-Saulnier AN,397,Morane-Saulnier MS.XXXII
+1260,Morane-Saulnier AN,398,Morane-Saulnier MS.XXXIII
+1260,Morane-Saulnier AN,399,Morane-Saulnier MS.XXXIV
+1261,Morane-Saulnier AC,400,Morane-Saulnier MS.23
+1261,Morane-Saulnier AC,401,Morane-Saulnier MS.XXIII
+1263,A2 CZ Ellipse Spirit,402,Elipse Spirit
+1263,A2 CZ Ellipse Spirit,403,Ellipse Spirit
+1264,BAC/Dassault AFVG,404,AFVG
+1264,BAC/Dassault AFVG,405,Anglo-French Variable Geometry
+1264,BAC/Dassault AFVG,406,BAC-Dassault AFVG
+1503,Bristol Buckmaster,407,Buckmaster
+1503,Bristol Buckmaster,408,Br. Buckmaster
+1524,Aeromarine AM-1,409,AM-3
+1524,Aeromarine AM-1,410,AM-1
+1524,Aeromarine AM-1,411,Aeromarine AM-2
+1524,Aeromarine AM-1,412,Aeromarine AM-3
+1524,Aeromarine AM-1,413,AM-2
+2012,Alpi Syton AH 130,414,AH-130
+1577,Antoinette V,415,Levasseur Antoinette V
+1578,Antoinette VI,416,Levasseur Antoinette VI
+2068,Aéro Services Guépard Guépe,417,Aero Services Guepard Guepe
+2070,Aéro Services Guépard Guépy,418,Aero Services Guepard Guepy
+2071,BAaer BA-5 Gurí,419,BAaer Guri
+2071,BAaer BA-5 Gurí,420,BAaer Gurí
+2082,Barr 6,421,Barr 06
+2082,Barr 6,422,Barr Six
+2084,Bartlett Zephyr,423,Bartlett LC-13A Zephyr 150
+2087,Beagle Husky,424,OGMA/Auster D.5
+2217,Sopwith Snapper,425,Snapper
+2219,Bharat Swati,426,BHEL Swati
+1922,Breda Ba.79S,427,Ba 79S
+1922,Breda Ba.79S,428,Ba.79S
+1923,Breguet Br.26T,429,Br.26T
+1923,Breguet Br.26T,430,Bréguet 26T
+1923,Breguet Br.26T,431,Bréguet Br.XXVIT
+1924,Breguet Br.280T,432,Bréguet 280T
+1680,Nieuport-Macchi Parasol,433,Macchi Parasol
+1686,Korolyov SK-4,434,SK-4
+1686,Korolyov SK-4,435,Korolev SK-4
+1687,KkAZ ViS-3,436,ViS ViS-3
+2094,OQ-16,437,TD3D
+2094,OQ-16,438,Frankfort Sailplane Company TD3D
+2094,OQ-16,439,TD3D-1
+1876,Hummel Ultracruiser,440,UltraCruiser
+1959,DOME Microserver,441,DOME MicroDataCenter
+2346,Yokosuka K2Y,442,Avro 504
+2346,Yokosuka K2Y,443,K2Y trainer
+2352,Akaflieg Karlsruhe AK-5b,444,AK-5b
+2352,Akaflieg Karlsruhe AK-5b,445,Karlsruhe AK-5b
+2353,Kookaburra,446,Kookaburra (aircraft)
+1789,Aerochute International Dual,447,Two Seater
+2041,Caudron C.27,448,Caudron C.XXVII
+2044,Caudron C.33,449,Caudron C.XXXIII
+2194,Caudron C.39,450,Caudron C.XXXIX
+1991,Chyeranovskii BICh-14,451,BICh-14
+1991,Chyeranovskii BICh-14,452,TsKB-10
+1998,Tecnam P-Jet,453,Tecnma P-Jet
+2227,Air Force 3701,454,3701
+2227,Air Force 3701,455,ROCAF 3701
+2244,Heinkel He 275,456,He 275
+2244,Heinkel He 275,457,Heinkel 275
+2482,Rutan Grizzly,458,Rutan Model 72 Grizzly
+2657,Miles & Atwood Special,459,Miles and Atwood Special
+2662,The Airplane Factory Sling 4,460,Sling 4
+2668,Wise GT-400,461,"Wise GT-400 ""Snort"""
+2412,Airbus THOR,462,Test of Hi-tech Objectives in Reality
+2418,Nord 1700 Norélic,463,SNCAN N.1700 Norélic
+2423,SNCAO 700,464,CAO.700
+2424,Farman HF.14,465,Farman HF.XIV
+2380,NBMR-1,466,NATO Basic Military Requirement 1
+2607,Mi-8MSB,467,Mi-8MSB-1
+2610,WZ-10,468,AVIC Cloud Shadow
+2610,WZ-10,469,Chengdu WZ-10
+2610,WZ-10,470,AVIC Wind Shadow
+719,Swing Stratus,471,Stratus
+721,Vulcanair Mission,472,Vulcanair VF600W Mission
+600,Sikorsky S-2,473,BIS № 2
+601,Sikorsky S-1,474,BIS № 1
+556,Breguet Br.25,475,Bréguet 25
+556,Breguet Br.25,476,Bréguet Br.XXV
+564,Sikorsky HLH,477,HLH
+564,Sikorsky HLH,478,Heavy Lift Helicopter (1970 Sikorsky project)
+564,Sikorsky HLH,479,S-73
+564,Sikorsky HLH,480,Sikorsky Heavy Lift Helicopter (1970 project)
+564,Sikorsky HLH,481,Sikorsky Model 73
+1924,Breguet Br.280T,482,Bréguet 281T
+1924,Breguet Br.280T,483,Bréguet 284T
+1924,Breguet Br.280T,484,Bréguet Br.281T
+1924,Breguet Br.280T,485,Bréguet Br.284T
+2259,Waco CG-15,486,Transport Glider Design 15
+2271,Chengdu Pterodactyl I,487,翼龙-1
+1821,Clutton-Tabenor Easy Too,488,E.C.2
+2066,Custom Flight Lite Star,489,Light Star
+2310,D'Apuzzo Senior Aero Sport,490,Parsons-Jocelyn PJ-260
+2597,Ekolot KR-030 Topaz,491,KR-030 Topaz
+2742,Enhanced Tactical Fighter,492,ETF
+2293,Falconar SAL Mustang,493,2/3 Mustang
+2293,Falconar SAL Mustang,494,SAL P-51D Mustang
+2299,Fauvel AV.22,495,Fauvel AV-22
+2308,Fleet 50,496,Fleet 46
+2308,Fleet 50,497,Fleet 46 Freighter
+2308,Fleet 50,498,Fleet 46K
+2308,Fleet 50,499,Fleet 50 Freighter
+2308,Fleet 50,500,Fleet 50K
+2308,Fleet 50,501,Fleet Freighter
+2524,Fleet 80 Canuck,502,Canuck
+2524,Fleet 80 Canuck,503,Fleet Canuck
+2524,Fleet 80 Canuck,504,Fleet Model 80 Canuck
+2526,Fleet 60 Fort,505,Fleet 60
+2526,Fleet 60 Fort,506,Fleet Fort
+2526,Fleet 60 Fort,507,Fleet Model 60K Fort
+2565,GippsAero Airvan 10,508,GippsAero GA10 Airvan
+2565,GippsAero Airvan 10,509,Gippsland GA10 Airvan
+2566,GippsAero GA200,510,Gippsland GA200
+2575,Golden Car F30,511,Golden Avio F30 ULM
+2489,Grumman G-118,512,Grumman XF12F
+2490,Grumman G-63 Kitten,513,G-63
+2490,Grumman G-63 Kitten,514,G-72
+564,Sikorsky HLH,515,Sikorsky S-73
+568,Aurora D8,516,D8 airliner
+579,VRT 300,517,ВРТ-300
+913,testbed aircraft,518,research aircraft
+913,testbed aircraft,519,flying testbed
+918,OQ-17,520,Radioplane Company TD4D
+918,OQ-17,521,TD4D
+936,Naval Aircraft Factory XOSN,522,Naval Aircraft Factory XOSN-1
+936,Naval Aircraft Factory XOSN,523,XOSN-1
+939,Zalewski W.Z.XI Kogutek,524,Zalewski W.Z.XI Kogutek I
+940,Aeros ANT,525,Aeros Nanolight Trike
+1464,OK-MEK,526,2-ACSB
+1464,OK-MEK,527,D-AVWL
+1465,T-5 Brave Eagle,528,AT-5
+1465,T-5 Brave Eagle,529,AT5
+1465,T-5 Brave Eagle,530,AIDC AT-5
+1465,T-5 Brave Eagle,531,AIDC T-5 Brave Eagle
+1465,T-5 Brave Eagle,532,AIDC XAT-5
+1465,T-5 Brave Eagle,533,AIDC XAT-5 Blue Magpie
+1465,T-5 Brave Eagle,534,XAT-5 Blue Magpie
+1465,T-5 Brave Eagle,535,XAT5
+1199,ITS-8,536,"ITS-8W, ITS-8M"
+1623,Airbus A319neo,537,A319neo
+1624,Airbus A320neo,538,A20N
+1624,Airbus A320neo,539,A320neo
+1630,Praga E.214,540,E-214
+1630,Praga E.214,541,Praga E-214
+1631,Ny-4,542,"N-y, Ny-4bis"
+1631,Ny-4,543,Nowotny N-y 4bis
+1632,Salmson 3,544,Sal 3 C.1
+1633,A65-124,545,A65-124 (aircraft)
+1633,A65-124,546,Douglas DC-3 Dakota (RAAF)
+1635,D-ABYT,547,D-ABYT (Boeing 747-8)
+1636,Voisin XII,548,Voisin 12
+1636,Voisin XII,549,Voisin XII Bn.2
+1103,D-ABTA,550,D-ABTA (aircraft)
+1105,OK-NEM,551,D-AVYB
+1038,Voisin VII,552,Voisin 7
+1042,Airbus A321-271NX,553,A321-271NX
+1043,Airbus A321-251NX,554,A321-251neo
+1043,Airbus A321-251NX,555,A321-251NX
+1043,Airbus A321-251NX,556,Airbus A321-251neo
+1044,Airbus A321-253N,557,A321-253N
+2490,Grumman G-63 Kitten,558,G-63 Kitten
+2490,Grumman G-63 Kitten,559,G-72 Kitten
+2490,Grumman G-63 Kitten,560,Grumman G-63
+2490,Grumman G-63 Kitten,561,Grumman G-72
+2490,Grumman G-63 Kitten,562,Grumman G-72 Kitten II
+2490,Grumman G-63 Kitten,563,Grumman Kitten
+2490,Grumman G-63 Kitten,564,Hepcat Kitten
+2490,Grumman G-63 Kitten,565,Kitten airplane
+2490,Grumman G-63 Kitten,566,Kitten II airplane
+2491,Guerchais-Roche Émouchet,567,Guerchais-Roche Emouchet
+2726,Kamov Ka-90,568,Ка-90
+2726,Kamov Ka-90,569,Ка-100
+2637,Spijker V.3,570,Spyker V.3
+2637,Spijker V.3,571,Spyker V.4
+2691,MAI Kvant,572,MAI-SKB-3PM
+2763,Miss Veedol,573,American Nurse
+2763,Miss Veedol,574,The American Nurse
+2778,Mustang Aeronautics Midget Mustang,575,MM-1
+2778,Mustang Aeronautics Midget Mustang,576,Long Midget
+2778,Mustang Aeronautics Midget Mustang,577,Long Midget Mustang
+2778,Mustang Aeronautics Midget Mustang,578,Midget Mustang
+2779,Mustang Aeronautics Mustang II,579,Mustang II
+2779,Mustang Aeronautics Mustang II,580,Bushby Mustang II
+2783,Blériot XXVII,581,Bleriot XXVII
+1044,Airbus A321-253N,582,A321-253neo
+1044,Airbus A321-253N,583,Airbus A321-253neo
+1045,Airbus A321-272N,584,A321-272N
+1045,Airbus A321-272N,585,A321-272neo
+1045,Airbus A321-272N,586,Airbus A321-272neo
+1046,O-2,587,Offierski O.2
+1056,Airbus A320-251N,588,A320-251N
+1056,Airbus A320-251N,589,A320-251neo
+1056,Airbus A320-251N,590,Airbus A320-251neo
+1057,Airbus A320-271N,591,A320-271N
+1057,Airbus A320-271N,592,A320-271neo
+1057,Airbus A320-271N,593,Airbus A320-271neo
+1386,OK-TVO,594,N1786B
+1386,OK-TVO,595,PR-GOK
+1388,Hiro H3H1,596,Hiro H3H
+1398,"Boeing 737-400 (msn 28494, ln 2839)",597,B-18677
+1398,"Boeing 737-400 (msn 28494, ln 2839)",598,HA-FAU
+1398,"Boeing 737-400 (msn 28494, ln 2839)",599,N462PR
+1398,"Boeing 737-400 (msn 28494, ln 2839)",600,OK-BGQ
+1398,"Boeing 737-400 (msn 28494, ln 2839)",601,SX-BTN
+1398,"Boeing 737-400 (msn 28494, ln 2839)",602,VQ-BCS
+1399,OK-FAN,603,N901AS
+1400,OK-FIT,604,C-FGCN
+1400,OK-FIT,605,N1787B
+1400,OK-FIT,606,PR-WJL
+1400,OK-FIT,607,SP-FVO
+1400,OK-FIT,608,SP-LME
+1138,N787BA,609,ZA001
+1143,Mummert Mini-plane,610,Mummert Miniplane
+1143,Mummert Mini-plane,611,Mummert plane
+1145,Volocopter VoloConnect,612,VoloConnect
+1147,Lavaud S. Paulo,613,São Paulo (aircraft)
+1148,RA-96023,614,Ilyushin IL-96-300 (RA-96023)
+1157,Airbus A319-115(CJ) P4-MIS,615,484495
+1533,3B-SGT,616,3BSGT
